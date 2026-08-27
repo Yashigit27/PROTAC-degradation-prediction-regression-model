@@ -1,0 +1,41 @@
+{
+  "round": 2,
+  "backend": "sklearn_cpu",
+  "seed": 42,
+  "n_trials": 1000,
+  "best_cv_rmse": 0.787659221746462,
+  "best_params": {
+    "n_estimators": 500,
+    "max_depth": 10,
+    "min_samples_split": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.3,
+    "max_samples": 0.9,
+    "bootstrap": true,
+    "n_jobs": -1,
+    "random_state": 42
+  },
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.46321726258859974,
+      "mae_log10": 0.3576472176814635,
+      "r2": 0.8221298894956691,
+      "spearman": 0.9182962847619666
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.9220856977990576,
+      "mae_log10": 0.7228712134751513,
+      "r2": 0.3746190271725519,
+      "spearman": 0.6161034572086337
+    },
+    {
+      "split": "test",
+      "rmse_log10": 0.9541722734212681,
+      "mae_log10": 0.7010472562345961,
+      "r2": 0.4050424884274533,
+      "spearman": 0.6152836829952906
+    }
+  ]
+}

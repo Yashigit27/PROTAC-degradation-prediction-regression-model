@@ -5,3 +5,17 @@ __pycache__/
 .~lock.*
 .DS_Store
 .python-version
+
+# Keep manuscripts local; do not track on GitHub
+docs/
+
+# Chat export
+cursor_protac_v2_pipeline_tasks.md
+
+# GitHub rejects files over 100 MB — these stay on disk only
+data/merged/
+data/merged_clean/
+data/ml/preprocessed/ml_matrix_poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr.csv
+data/ml/preprocessed/ml_matrix_poi_esm2__e3_esm2__ligand_molformer__linker_geom__protac_molclr.csv
+data/ml/preprocessed/preprocessed_poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr.csv
+data/ml/preprocessed/preprocessed_poi_esm2__e3_esm2__ligand_molformer__linker_geom__protac_molclr.csv

@@ -1,0 +1,15 @@
+E3FP 3D fingerprints (Axen 2017)
+n_bits: 1024
+level: 5
+radius_multiplier: 1.718
+stereo: True
+conformer_seed: 42
+protac_assay_rows: 2217
+unique_warheads: 740 (42 failed conf/fp)
+unique_anchors: 341 (16 failed conf/fp)
+row_id_column: protac_row_id
+labels: degradation_labeled_dataset.csv
+warhead_fp (per-row): e3fp_warhead_fingerprints.csv
+anchor_fp  (per-row): e3fp_anchor_fingerprints.csv
+warhead_fp (unique):  e3fp_warhead_fingerprints_unique.csv
+anchor_fp  (unique):  e3fp_anchor_fingerprints_unique.csv

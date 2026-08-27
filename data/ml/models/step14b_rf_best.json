@@ -1,0 +1,39 @@
+{
+  "backend": "rf_14b_ohe_cell",
+  "best_cv_rmse": 0.7884737290117977,
+  "best_params": {
+    "n_estimators": 510,
+    "max_depth": 10,
+    "min_samples_split": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.05,
+    "max_samples": 0.9,
+    "bootstrap": true,
+    "n_jobs": -1,
+    "random_state": 42
+  },
+  "n_features": 5207,
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.4991323640973299,
+      "mae_log10": 0.3857914898281567,
+      "r2": 0.7934786454579554,
+      "spearman": 0.9034292725401256
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.9232365647840595,
+      "mae_log10": 0.7210562221182197,
+      "r2": 0.3730569609379003,
+      "spearman": 0.627992858384287
+    },
+    {
+      "split": "test",
+      "rmse_log10": 0.9552258575331155,
+      "mae_log10": 0.7020611074567475,
+      "r2": 0.4037278749728703,
+      "spearman": 0.6162026860357119
+    }
+  ]
+}

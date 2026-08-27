@@ -1,0 +1,43 @@
+{
+  "round": 2,
+  "backend": "lightgbm",
+  "best_cv_rmse": 0.7552127504883203,
+  "best_params": {
+    "n_estimators": 1000,
+    "learning_rate": 0.03,
+    "num_leaves": 44,
+    "max_depth": 6,
+    "min_child_samples": 7,
+    "subsample": 0.7,
+    "colsample_bytree": 0.5,
+    "reg_alpha": 2,
+    "reg_lambda": 30,
+    "objective": "regression",
+    "random_state": 42,
+    "verbosity": -1,
+    "n_jobs": -1
+  },
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.23597656262828298,
+      "mae_log10": 0.16551544238047972,
+      "r2": 0.9538394213116835,
+      "spearman": 0.9742049575321321
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.880021279593377,
+      "mae_log10": 0.685402712596306,
+      "r2": 0.43037578942732324,
+      "spearman": 0.6503654888096073
+    },
+    {
+      "split": "test",
+      "rmse_log10": 0.9558038051393991,
+      "mae_log10": 0.653505768994403,
+      "r2": 0.4030061225268473,
+      "spearman": 0.6197463221007218
+    }
+  ]
+}

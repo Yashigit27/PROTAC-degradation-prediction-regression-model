@@ -1,0 +1,10 @@
+Full PROTAC GNN embeddings (SimpleMolGNN, RDKit graph)
+embed_dim: 128
+protac_assay_rows: 2217
+unique_protac_smiles: 1651
+rows_with_gnn: 2217
+row_id_column: protac_row_id
+embeddings (per-row): protac_gnn_embeddings.csv
+embeddings (unique):  protac_gnn_embeddings_unique.csv
+merged (labels + emb): degradation_protac_gnn_features.csv
+weights: models/protac_gnn/encoder.pt

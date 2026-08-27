@@ -1,0 +1,44 @@
+{
+  "backend": "xgb_14b_ohe_cell",
+  "best_cv_rmse": 0.7667459031747708,
+  "best_params": {
+    "n_estimators": 860,
+    "learning_rate": 0.1,
+    "max_depth": 7,
+    "min_child_weight": 5,
+    "gamma": 1,
+    "subsample": 0.7,
+    "colsample_bytree": 0.5,
+    "reg_alpha": 2,
+    "reg_lambda": 8,
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "device": "cuda",
+    "random_state": 42,
+    "verbosity": 0
+  },
+  "n_features": 5207,
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.3857741456698676,
+      "mae_log10": 0.29356178823100876,
+      "r2": 0.8766327909720887,
+      "spearman": 0.933234783128474
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.9060600207653892,
+      "mae_log10": 0.7164566688280792,
+      "r2": 0.396168134680163,
+      "spearman": 0.6401655948331365
+    },
+    {
+      "split": "test",
+      "rmse_log10": 0.9474989069944657,
+      "mae_log10": 0.6653382045819444,
+      "r2": 0.4133355094035448,
+      "spearman": 0.6338936629414096
+    }
+  ]
+}

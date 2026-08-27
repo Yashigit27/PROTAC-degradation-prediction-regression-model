@@ -1,0 +1,46 @@
+{
+  "prep_csv": "/media/user/282895b1-543c-4689-9ced-b38fcef5e554/PROTAC_YASHI (2)/PROTAC_V2/data/ml/preprocessed/preprocessed_poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr.csv",
+  "seed": 42,
+  "n_train": 1198,
+  "n_val": 271,
+  "n_test": 251,
+  "n_features": 5144,
+  "metrics": [
+    {
+      "model": "Ridge/val",
+      "rmse_log10": 1.133915980892992,
+      "mae_log10": 0.8519077349193398,
+      "spearman": 0.5391265994099438
+    },
+    {
+      "model": "Ridge/test",
+      "rmse_log10": 1.25923265433832,
+      "mae_log10": 0.899384865007531,
+      "spearman": 0.4821187726798463
+    },
+    {
+      "model": "RF/val",
+      "rmse_log10": 0.9140447927539125,
+      "mae_log10": 0.7160760758487072,
+      "spearman": 0.6166116659942072
+    },
+    {
+      "model": "RF/test",
+      "rmse_log10": 0.9654637524476837,
+      "mae_log10": 0.6908793615696335,
+      "spearman": 0.5972421932599696
+    },
+    {
+      "model": "XGB/val",
+      "rmse_log10": 0.87078856629492,
+      "mae_log10": 0.6732052918614961,
+      "spearman": 0.6588985899846755
+    },
+    {
+      "model": "XGB/test",
+      "rmse_log10": 0.9856153710235307,
+      "mae_log10": 0.6650373861318681,
+      "spearman": 0.5981628795049515
+    }
+  ]
+}

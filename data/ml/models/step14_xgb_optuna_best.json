@@ -1,0 +1,50 @@
+{
+  "lean_csv": "/media/user/282895b1-543c-4689-9ced-b38fcef5e554/PROTAC_YASHI (2)/PROTAC_V2/data/ml/preprocessed/ml_matrix_poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr.csv",
+  "backend": "xgboost_gpu",
+  "kernel_env": "gpu_xgb",
+  "seed": 42,
+  "n_trials": 1000,
+  "n_cv_folds": 5,
+  "optuna_time_min": 874.8,
+  "sec_per_trial": 52.5,
+  "best_cv_rmse": 0.7574,
+  "best_params": {
+    "n_estimators": 827,
+    "learning_rate": 0.05,
+    "max_depth": 11,
+    "min_child_weight": 5,
+    "gamma": 1,
+    "subsample": 0.5,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 3,
+    "reg_lambda": 7,
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "device": "cuda",
+    "random_state": 42,
+    "verbosity": 0
+  },
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.38937457662801706,
+      "mae_log10": 0.29708441605641195,
+      "r2": 0.8743192722083373,
+      "spearman": 0.9322366093084817
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.8982335295954911,
+      "mae_log10": 0.6932920075401331,
+      "r2": 0.4065548059869002,
+      "spearman": 0.6198762046707771
+    },
+    {
+      "split": "test",
+      "rmse_log10": 0.9932230518856942,
+      "mae_log10": 0.6834216614445037,
+      "r2": 0.35534708896905487,
+      "spearman": 0.5829279117042182
+    }
+  ]
+}

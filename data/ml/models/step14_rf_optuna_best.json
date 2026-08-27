@@ -1,0 +1,41 @@
+{
+  "lean_csv": "/media/user/282895b1-543c-4689-9ced-b38fcef5e554/PROTAC_YASHI (2)/PROTAC_V2/data/ml/preprocessed/ml_matrix_poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr.csv",
+  "backend": "sklearn_cpu",
+  "seed": 42,
+  "n_trials": 1000,
+  "n_cv_folds": 5,
+  "best_cv_rmse": 0.76618624290947,
+  "best_params": {
+    "bootstrap": false,
+    "n_estimators": 536,
+    "max_depth": 18,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.3,
+    "n_jobs": -1,
+    "random_state": 42
+  },
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.10601220281293079,
+      "mae_log10": 0.04601018197366612,
+      "r2": 0.9906836623354,
+      "spearman": 0.9942325178676714
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.9051926475381954,
+      "mae_log10": 0.6960365027385015,
+      "r2": 0.39732368042625554,
+      "spearman": 0.629073024013323
+    },
+    {
+      "split": "test",
+      "rmse_log10": 0.9421189576450821,
+      "mae_log10": 0.6451480719689301,
+      "r2": 0.41997881973052376,
+      "spearman": 0.6317070700848678
+    }
+  ]
+}

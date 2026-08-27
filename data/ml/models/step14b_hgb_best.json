@@ -1,0 +1,38 @@
+{
+  "backend": "hgb_14b_ohe_cell",
+  "best_cv_rmse": 0.7613116629441719,
+  "best_params": {
+    "max_iter": 450,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "min_samples_leaf": 8,
+    "l2_regularization": 5.8017255582855904,
+    "max_bins": 255,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "n_features": 5207,
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.2135598554192468,
+      "mae_log10": 0.13849004610540822,
+      "r2": 0.9621929545221445,
+      "spearman": 0.9766568326215556
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.9042104700904569,
+      "mae_log10": 0.6962827948089665,
+      "r2": 0.39863083631621077,
+      "spearman": 0.6142331311401659
+    },
+    {
+      "split": "test",
+      "rmse_log10": 1.0017949713200907,
+      "mae_log10": 0.6972706569432433,
+      "r2": 0.3441718383644594,
+      "spearman": 0.5872288109727646
+    }
+  ]
+}

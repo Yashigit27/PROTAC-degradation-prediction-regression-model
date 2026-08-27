@@ -1,0 +1,11 @@
+model: /media/user/282895b1-543c-4689-9ced-b38fcef5e554/PROTAC_YASHI (2)/PROTAC_YASHI/models/ChemBERTa-zinc-base-v1
+protac_assay_rows: 2217
+unique_warheads: 740
+unique_anchors: 341
+embedding_dim: 768
+row_id_column: protac_row_id
+labels: degradation_labeled_dataset.csv
+warhead_desc (per-row): chemberta_warhead_embeddings.csv
+anchor_desc  (per-row): chemberta_anchor_embeddings.csv
+warhead_desc (unique):  chemberta_warhead_embeddings_unique.csv
+anchor_desc  (unique):  chemberta_anchor_embeddings_unique.csv

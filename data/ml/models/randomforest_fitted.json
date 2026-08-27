@@ -1,0 +1,21 @@
+{
+  "model": "RandomForest",
+  "source_notebook": "14_hp_randomized.ipynb",
+  "best_cv_mae_log10": 0.5867,
+  "best_params": {
+    "n_estimators": 109,
+    "min_samples_split": 2,
+    "min_samples_leaf": 2,
+    "max_depth": 15
+  },
+  "train": {
+    "mae_log10": 0.25621166081393715,
+    "r2": 0.9102709233134749,
+    "mae_nM": 297.4357096227403
+  },
+  "val": {
+    "mae_log10": 0.5687684082459818,
+    "r2": 0.5382488401842869,
+    "mae_nM": 586.275912125198
+  }
+}

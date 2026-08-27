@@ -1,0 +1,46 @@
+{
+  "round": 2,
+  "backend": "xgboost_gpu",
+  "seed": 42,
+  "n_trials": 1000,
+  "best_cv_rmse": 0.7617298051056938,
+  "best_params": {
+    "n_estimators": 750,
+    "learning_rate": 0.03,
+    "max_depth": 7,
+    "min_child_weight": 6,
+    "gamma": 1,
+    "subsample": 0.7,
+    "colsample_bytree": 0.5,
+    "reg_alpha": 1,
+    "reg_lambda": 8,
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "device": "cuda",
+    "random_state": 42,
+    "verbosity": 0
+  },
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.38165090749375336,
+      "mae_log10": 0.28970812059729073,
+      "r2": 0.8792558490019868,
+      "spearman": 0.9363761790609857
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.8907740422391558,
+      "mae_log10": 0.6932005174015285,
+      "r2": 0.41637055065676754,
+      "spearman": 0.6323924222810994
+    },
+    {
+      "split": "test",
+      "rmse_log10": 0.9714537748613437,
+      "mae_log10": 0.6823413475721206,
+      "r2": 0.38329616760578544,
+      "spearman": 0.6034096968241885
+    }
+  ]
+}

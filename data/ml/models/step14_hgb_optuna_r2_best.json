@@ -1,0 +1,38 @@
+{
+  "round": 2,
+  "backend": "hist_gradient_boosting",
+  "best_cv_rmse": 0.7474579808017772,
+  "best_params": {
+    "max_iter": 300,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "min_samples_leaf": 7,
+    "l2_regularization": 0.3039547716345869,
+    "max_bins": 255,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.19439382973683952,
+      "mae_log10": 0.13282615718127336,
+      "r2": 0.9686744680189115,
+      "spearman": 0.982199570180958
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.876665556027623,
+      "mae_log10": 0.6726444819558598,
+      "r2": 0.434711722964484,
+      "spearman": 0.6459710705559584
+    },
+    {
+      "split": "test",
+      "rmse_log10": 0.9777985785670409,
+      "mae_log10": 0.6726952889195159,
+      "r2": 0.3752141717268499,
+      "spearman": 0.6021064139793187
+    }
+  ]
+}
