@@ -1,0 +1,4 @@
+data/merged/merge_poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr.csv filter=lfs diff=lfs merge=lfs -text
+data/merged/merge_poi_esm2__e3_esm2__ligand_molformer__linker_geom__protac_molclr.csv filter=lfs diff=lfs merge=lfs -text
+data/merged_clean/clean_poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr.csv filter=lfs diff=lfs merge=lfs -text
+data/merged_clean/clean_poi_esm2__e3_esm2__ligand_molformer__linker_geom__protac_molclr.csv filter=lfs diff=lfs merge=lfs -text
