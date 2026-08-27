@@ -1,0 +1,39 @@
+[CV] END model__max_depth=8, model__min_samples_leaf=3, model__min_samples_split=8, model__n_estimators=150; total time= 1.6min
+Best CV MAE: 0.5867 | params: {'model__n_estimators': 109, 'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_depth': 15} | 103.6 min
+  train  MAE(log10)=0.2562  R2=0.9103  MAE(nM)=297.44
+  val    MAE(log10)=0.5688  R2=0.5382  MAE(nM)=586.28
+
+
+Random Forest Evaluation (val)
+RMSE: 0.755
+MAE: 0.569
+R² Score: 0.538
+Pearson Correlation: 0.741
+
+  rf
+
+[CV] END model__max_delta_step=3, model__max_depth=14, model__min_child_weight=2, model__n_estimators=95; total time= 1.9min
+Best CV MAE: 0.5681 | params: {'model__n_estimators': 97, 'model__min_child_weight': 9, 'model__max_depth': 6, 'model__max_delta_step': 8} | 124.2 min
+  train  MAE(log10)=0.1037  R2=0.9807  MAE(nM)=90.28
+  val    MAE(log10)=0.5473  R2=0.5806  MAE(nM)=510.86
+
+
+XGBoost Evaluation (val)
+RMSE: 0.719
+MAE: 0.547
+R² Score: 0.581
+Pearson Correlation: 0.762
+
+  xgb
+
+
+ Best CV MAE: 0.5604 | params: {'model__n_estimators': 116, 'model__estimator__min_samples_split': 4, 
+ 'model__estimator__min_samples_leaf': 4, 'model__estimator__max_depth': 13}
+
+ AdaBoost Evaluation (val)
+RMSE: 0.763
+MAE: 0.578
+R² Score: 0.528
+Pearson Correlation: 0.728
+
+AdaBoost
