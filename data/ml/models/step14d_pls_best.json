@@ -1,0 +1,39 @@
+{
+  "backend": "pls_14d_ohe_cell",
+  "combo": "poi_esm2__e3_esm2__ligand_chemberta__linker_geom__protac_molclr",
+  "split_json": "/media/user/282895b1-543c-4689-9ced-b38fcef5e554/PROTAC_YASHI (2)/PROTAC_V2/data/ml/splits/group_split_poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr.json",
+  "lock_combo": "poi_esm2__e3_esm2__ligand_e3fp__linker_geom__protac_molclr",
+  "best_cv_rmse": 0.827277928178412,
+  "best_params": {
+    "n_components": 9
+  },
+  "n_features": 4695,
+  "n_rows": {
+    "train": 1198,
+    "val": 271,
+    "test": 251
+  },
+  "metrics": [
+    {
+      "split": "train",
+      "rmse_log10": 0.6615793818186609,
+      "mae_log10": 0.5183477725021679,
+      "r2": 0.6371748134514621,
+      "spearman": 0.7725155799102567
+    },
+    {
+      "split": "val",
+      "rmse_log10": 0.9321463396661276,
+      "mae_log10": 0.7190596697799871,
+      "r2": 0.36089783452059476,
+      "spearman": 0.6193619809809192
+    },
+    {
+      "split": "test",
+      "rmse_log10": 1.043487938359146,
+      "mae_log10": 0.7697233517907245,
+      "r2": 0.28844703320148557,
+      "spearman": 0.5510905988412589
+    }
+  ]
+}

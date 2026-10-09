@@ -1,0 +1,4696 @@
+feature,mean_abs_shap,block
+poi_esm2_d1063,0.07184578782202015,POI ESM-2
+poi_esm2_d272,0.06830039448748124,POI ESM-2
+poi_esm2_d904,0.06786824222658165,POI ESM-2
+poi_esm2_d294,0.0661231271488931,POI ESM-2
+poi_esm2_d1276,0.05778992298492403,POI ESM-2
+poi_esm2_d1073,0.05604701671298921,POI ESM-2
+poi_esm2_d789,0.0548230642804878,POI ESM-2
+poi_esm2_d703,0.05238100821501723,POI ESM-2
+poi_esm2_d1177,0.048710622461111894,POI ESM-2
+cb_an_d171,0.047425280547084975,Anchor ChemBERTa
+mclr_d196,0.04552806781880477,MolCLR
+poi_esm2_d604,0.044012485465293544,POI ESM-2
+cb_an_d474,0.04388273023167421,Anchor ChemBERTa
+poi_esm2_d1228,0.04147280439219403,POI ESM-2
+poi_esm2_d540,0.041338236995575484,POI ESM-2
+cb_wh_d516,0.0402596281229789,Warhead ChemBERTa
+cb_wh_d518,0.03946890924535317,Warhead ChemBERTa
+poi_esm2_d802,0.03812734952641365,POI ESM-2
+cb_wh_d123,0.03641494180354315,Warhead ChemBERTa
+poi_esm2_d916,0.03529374269862691,POI ESM-2
+poi_esm2_d613,0.03482441863344315,POI ESM-2
+cb_an_d205,0.034667051449558936,Anchor ChemBERTa
+cb_wh_d154,0.033897742750038706,Warhead ChemBERTa
+mclr_d93,0.03345016406339265,MolCLR
+poi_esm2_d1158,0.03263188637353834,POI ESM-2
+cb_wh_d145,0.03206261927157324,Warhead ChemBERTa
+cb_an_d536,0.031572916461599425,Anchor ChemBERTa
+mclr_d479,0.03088899466984081,MolCLR
+cb_wh_d710,0.030344966872933327,Warhead ChemBERTa
+cb_wh_d504,0.03012506215785001,Warhead ChemBERTa
+cb_wh_d39,0.02996827703271239,Warhead ChemBERTa
+mclr_d174,0.02993892822909848,MolCLR
+mclr_d260,0.02957679728803495,MolCLR
+poi_esm2_d257,0.0290691797400006,POI ESM-2
+poi_esm2_d662,0.02865375522804957,POI ESM-2
+mclr_d178,0.02838946382784433,MolCLR
+mclr_d475,0.027923196311390227,MolCLR
+cb_wh_d689,0.027823801154699766,Warhead ChemBERTa
+cb_wh_d531,0.027278573157270797,Warhead ChemBERTa
+cb_wh_d501,0.027129593368802465,Warhead ChemBERTa
+poi_esm2_d210,0.027129207776657907,POI ESM-2
+mclr_d443,0.02688949645806922,MolCLR
+poi_esm2_d444,0.026473364530620228,POI ESM-2
+poi_esm2_d1254,0.026334993794280028,POI ESM-2
+cell__VCaP,0.025825398239394226,Cell line
+lg_exit_vec_angle_mean,0.025562933112345185,Linker geometry
+poi_esm2_d889,0.025555133151330546,POI ESM-2
+cb_wh_d192,0.025333282716533647,Warhead ChemBERTa
+cell__A375,0.02528842326612326,Cell line
+cb_an_d737,0.02472575863501035,Anchor ChemBERTa
+poi_esm2_d66,0.0243376385839193,POI ESM-2
+cb_wh_d265,0.023976631311557757,Warhead ChemBERTa
+mclr_d410,0.023663846949323653,MolCLR
+poi_esm2_d350,0.02352633691424434,POI ESM-2
+poi_esm2_d869,0.023321938781404126,POI ESM-2
+poi_esm2_d835,0.023197215630014898,POI ESM-2
+cb_wh_d108,0.02315912091950091,Warhead ChemBERTa
+cb_wh_d174,0.023048923158705707,Warhead ChemBERTa
+poi_esm2_d284,0.022733846182802216,POI ESM-2
+cb_wh_d246,0.022629870735390516,Warhead ChemBERTa
+poi_esm2_d151,0.02257722926186347,POI ESM-2
+poi_esm2_d792,0.022237664683257424,POI ESM-2
+poi_esm2_d894,0.021514667084826113,POI ESM-2
+cb_wh_d543,0.021229480076956023,Warhead ChemBERTa
+cb_an_d167,0.021174336012321365,Anchor ChemBERTa
+poi_esm2_d674,0.020869104805253613,POI ESM-2
+mclr_d436,0.02051615092663951,MolCLR
+cb_wh_d509,0.020381634916519047,Warhead ChemBERTa
+cb_an_d477,0.020206751718918545,Anchor ChemBERTa
+cb_an_d492,0.019925926867413027,Anchor ChemBERTa
+cb_wh_d215,0.019882150234953825,Warhead ChemBERTa
+cb_wh_d708,0.019837061789979363,Warhead ChemBERTa
+poi_esm2_d491,0.019647792990538586,POI ESM-2
+cb_an_d695,0.019267896340108236,Anchor ChemBERTa
+cb_wh_d594,0.018990897830565984,Warhead ChemBERTa
+poi_esm2_d167,0.018007390518854218,POI ESM-2
+cb_wh_d184,0.017967137477861862,Warhead ChemBERTa
+cb_an_d633,0.017966901699465018,Anchor ChemBERTa
+mclr_d330,0.017823602484622416,MolCLR
+cb_wh_d362,0.017808043675937513,Warhead ChemBERTa
+cb_wh_d117,0.01777100957016545,Warhead ChemBERTa
+cb_wh_d382,0.01776236942611448,Warhead ChemBERTa
+cb_an_d762,0.01766168251927693,Anchor ChemBERTa
+cb_wh_d678,0.017473609186558547,Warhead ChemBERTa
+cell__HCT-116,0.017316809826091375,Cell line
+cb_an_d383,0.017261481802060837,Anchor ChemBERTa
+cb_wh_d639,0.016796969104478587,Warhead ChemBERTa
+poi_esm2_d822,0.016477821162721996,POI ESM-2
+cb_wh_d662,0.01643713062175013,Warhead ChemBERTa
+poi_esm2_d359,0.016428447841060734,POI ESM-2
+mclr_d98,0.016373020146607502,MolCLR
+poi_esm2_d771,0.016349112243438393,POI ESM-2
+mclr_d127,0.016145552399162568,MolCLR
+poi_esm2_d997,0.01604982142877832,POI ESM-2
+cb_wh_d77,0.015919545511901178,Warhead ChemBERTa
+mclr_d331,0.015739398072414406,MolCLR
+cell__22Rv1,0.01571916642625087,Cell line
+poi_esm2_d188,0.015624775993383447,POI ESM-2
+lg_asphericity_mean,0.015577582441706128,Linker geometry
+cb_an_d564,0.015392423570346949,Anchor ChemBERTa
+cb_wh_d207,0.015276339491073116,Warhead ChemBERTa
+mclr_d492,0.015230366896117007,MolCLR
+cb_wh_d6,0.015124876685904199,Warhead ChemBERTa
+cb_wh_d115,0.014842512465629622,Warhead ChemBERTa
+mclr_d236,0.01484060431129697,MolCLR
+cb_wh_d758,0.01477659671804762,Warhead ChemBERTa
+cb_wh_d612,0.014714011890076392,Warhead ChemBERTa
+cb_wh_d32,0.014629445011040552,Warhead ChemBERTa
+cb_wh_d421,0.014577509881274844,Warhead ChemBERTa
+poi_esm2_d994,0.01449476172916753,POI ESM-2
+poi_esm2_d1210,0.014455642477082054,POI ESM-2
+poi_esm2_d926,0.014386960632604969,POI ESM-2
+poi_esm2_d1156,0.014360373008577858,POI ESM-2
+poi_esm2_d520,0.014177747841988329,POI ESM-2
+poi_esm2_d110,0.014166179133425737,POI ESM-2
+cb_wh_d563,0.014134377944558999,Warhead ChemBERTa
+poi_esm2_d676,0.013964786508530065,POI ESM-2
+cb_an_d709,0.013958590458736308,Anchor ChemBERTa
+cb_an_d126,0.013936487051295533,Anchor ChemBERTa
+poi_esm2_d154,0.013899704780471317,POI ESM-2
+poi_esm2_d389,0.013888923279210652,POI ESM-2
+cb_wh_d539,0.013833491847541346,Warhead ChemBERTa
+cb_wh_d346,0.01363123809932891,Warhead ChemBERTa
+cb_wh_d143,0.013618988578736103,Warhead ChemBERTa
+cb_wh_d34,0.013413507215994654,Warhead ChemBERTa
+cb_wh_d128,0.013403969308985889,Warhead ChemBERTa
+cb_an_d581,0.013369900139695336,Anchor ChemBERTa
+poi_esm2_d65,0.013075840207330477,POI ESM-2
+cb_wh_d64,0.013073291484308639,Warhead ChemBERTa
+poi_esm2_d983,0.012948777377054695,POI ESM-2
+cb_wh_d409,0.012936765334055862,Warhead ChemBERTa
+mclr_d442,0.012874146280100385,MolCLR
+poi_esm2_d405,0.012671474306272289,POI ESM-2
+mclr_d377,0.012541884009920847,MolCLR
+poi_esm2_d743,0.012385093947035854,POI ESM-2
+cell__Mino,0.012320524365416195,Cell line
+cell__SW1573,0.012154567412613808,Cell line
+poi_esm2_d1221,0.011782446387044428,POI ESM-2
+cell__RS4_11,0.011650316064454535,Cell line
+cb_wh_d493,0.011617534313981307,Warhead ChemBERTa
+lg_contour_length_mean,0.011605982212079877,Linker geometry
+cb_wh_d628,0.011540963916129661,Warhead ChemBERTa
+cb_an_d385,0.01140000895141777,Anchor ChemBERTa
+cell__MV4_11,0.011384536363145379,Cell line
+cb_wh_d666,0.011365448285323257,Warhead ChemBERTa
+cb_an_d173,0.011277989709273642,Anchor ChemBERTa
+poi_esm2_d1182,0.011163498812432974,POI ESM-2
+cb_an_d437,0.010932192452739404,Anchor ChemBERTa
+mclr_d356,0.010798000448044055,MolCLR
+cb_wh_d95,0.010522944202649568,Warhead ChemBERTa
+poi_esm2_d1173,0.010393167256949026,POI ESM-2
+mclr_d465,0.01036462515099125,MolCLR
+e3_esm2_d652,0.010159535945693472,E3 ESM-2
+cb_an_d698,0.010101815374673456,Anchor ChemBERTa
+poi_esm2_d1037,0.010069036814072691,POI ESM-2
+cb_an_d646,0.009983651492103774,Anchor ChemBERTa
+cb_wh_d226,0.009936193484851277,Warhead ChemBERTa
+poi_esm2_d1233,0.009924596851107902,POI ESM-2
+poi_esm2_d709,0.009904653716226827,POI ESM-2
+poi_esm2_d1009,0.009647785030845355,POI ESM-2
+cb_wh_d684,0.00935015646298847,Warhead ChemBERTa
+cb_wh_d417,0.009344303291632496,Warhead ChemBERTa
+cb_an_d309,0.009335991247763211,Anchor ChemBERTa
+poi_esm2_d649,0.009324853977911083,POI ESM-2
+cb_wh_d269,0.009278310858966889,Warhead ChemBERTa
+mclr_d278,0.009242843447727361,MolCLR
+mclr_d180,0.009172783265092037,MolCLR
+cb_wh_d338,0.009078733731529065,Warhead ChemBERTa
+cb_an_d17,0.009043603552432871,Anchor ChemBERTa
+cb_wh_d274,0.009018869045418711,Warhead ChemBERTa
+poi_esm2_d191,0.009001748099970314,POI ESM-2
+cell__MDA-MB-231,0.008979297062350667,Cell line
+cb_an_d81,0.008913043053161786,Anchor ChemBERTa
+cb_wh_d248,0.008909915899971954,Warhead ChemBERTa
+e3_esm2_d163,0.00890278295484914,E3 ESM-2
+cb_an_d200,0.008875654019108696,Anchor ChemBERTa
+e3_esm2_d751,0.008588003329295685,E3 ESM-2
+cb_wh_d298,0.008280561055391754,Warhead ChemBERTa
+cb_wh_d47,0.008193531613836921,Warhead ChemBERTa
+mclr_d255,0.008066166868773804,MolCLR
+cb_wh_d256,0.008035887080683318,Warhead ChemBERTa
+cell__SW480,0.008024027767237691,Cell line
+cb_wh_d65,0.007910158712237192,Warhead ChemBERTa
+mclr_d199,0.0078110860874757585,MolCLR
+poi_esm2_d575,0.007745116277295736,POI ESM-2
+cell__LNCaP,0.007517034832956888,Cell line
+cb_wh_d240,0.007516955913350373,Warhead ChemBERTa
+poi_esm2_d64,0.007443509030197629,POI ESM-2
+lg_end_to_end_dist_mean,0.0073304223565834195,Linker geometry
+poi_esm2_d139,0.007267204154636935,POI ESM-2
+poi_esm2_d390,0.007050253764551042,POI ESM-2
+mclr_d275,0.006996629982451856,MolCLR
+cell__SRD15,0.00678372656896999,Cell line
+poi_esm2_d1053,0.006736408423070888,POI ESM-2
+cb_an_d690,0.0065521074070522736,Anchor ChemBERTa
+cb_wh_d299,0.006531688842909741,Warhead ChemBERTa
+poi_esm2_d57,0.0064089916904308,POI ESM-2
+cb_an_d155,0.006291880129890598,Anchor ChemBERTa
+mclr_d103,0.006269493625203693,MolCLR
+lg_contour_length_std,0.0062489133416376704,Linker geometry
+poi_esm2_d776,0.006133909883392827,POI ESM-2
+mclr_d224,0.006127374140967496,MolCLR
+poi_esm2_d688,0.0060673539003503465,POI ESM-2
+e3_esm2_d1256,0.00605224084953816,E3 ESM-2
+cb_wh_d171,0.006051088831856658,Warhead ChemBERTa
+cb_wh_d512,0.0059718869094760535,Warhead ChemBERTa
+mclr_d57,0.005955471857979613,MolCLR
+mclr_d364,0.005883437731324698,MolCLR
+e3_esm2_d98,0.005843152003769971,E3 ESM-2
+poi_esm2_d164,0.0058052159250457,POI ESM-2
+poi_esm2_d951,0.005790560435135452,POI ESM-2
+mclr_d383,0.005781546374872024,MolCLR
+cb_wh_d288,0.005737591789215613,Warhead ChemBERTa
+cb_an_d607,0.005440201053888407,Anchor ChemBERTa
+cb_an_d297,0.005436692799180253,Anchor ChemBERTa
+mclr_d448,0.005431555470797164,MolCLR
+poi_esm2_d497,0.005415979342300208,POI ESM-2
+mclr_d68,0.005382499900567005,MolCLR
+cb_an_d345,0.005345500712351092,Anchor ChemBERTa
+cell__Raji,0.00533497653534324,Cell line
+cell__TMD8,0.005315454202366541,Cell line
+poi_esm2_d38,0.005303914326540541,POI ESM-2
+e3_esm2_d297,0.0052892648926295815,E3 ESM-2
+cb_an_d507,0.0052365341157364,Anchor ChemBERTa
+mclr_d111,0.005233320816044406,MolCLR
+mclr_d28,0.0051336507102624175,MolCLR
+cb_wh_d280,0.0051239447390181905,Warhead ChemBERTa
+e3_esm2_d785,0.005119651190847358,E3 ESM-2
+cell__MV4-11_HiBiT-TTK,0.005117719915097118,Cell line
+e3_esm2_d1273,0.005085157877654519,E3 ESM-2
+poi_esm2_d596,0.005067167291804279,POI ESM-2
+cb_wh_d702,0.005046274676519786,Warhead ChemBERTa
+mclr_d87,0.004959116351665582,MolCLR
+poi_esm2_d885,0.004940740249518585,POI ESM-2
+cb_an_d473,0.004934514320817582,Anchor ChemBERTa
+cb_an_d242,0.004856525583493419,Anchor ChemBERTa
+cell__H358,0.004690657754708799,Cell line
+poi_esm2_d684,0.004607497599646054,POI ESM-2
+poi_esm2_d817,0.0044707118047575285,POI ESM-2
+mclr_d243,0.004246632194183437,MolCLR
+cb_an_d237,0.00417094830937264,Anchor ChemBERTa
+cb_wh_d618,0.004146434615338372,Warhead ChemBERTa
+cell__HEK293T,0.004142678463561641,Cell line
+poi_esm2_d791,0.0041302695355018935,POI ESM-2
+poi_esm2_d816,0.004125000653302849,POI ESM-2
+poi_esm2_d716,0.004118950529021887,POI ESM-2
+cb_wh_d319,0.0040176105065913926,Warhead ChemBERTa
+poi_esm2_d892,0.004004482564300234,POI ESM-2
+poi_esm2_d49,0.0039222613527751405,POI ESM-2
+cb_an_d595,0.003911459732844956,Anchor ChemBERTa
+cb_wh_d709,0.003852976015523574,Warhead ChemBERTa
+poi_esm2_d25,0.003751940788843447,POI ESM-2
+poi_esm2_d225,0.003740162771226974,POI ESM-2
+e3_esm2_d1191,0.0036776670826776576,E3 ESM-2
+mclr_d365,0.0036583529921870184,MolCLR
+mclr_d277,0.003656666113913836,MolCLR
+mclr_d75,0.0036454817578268077,MolCLR
+poi_esm2_d1178,0.0035771417827071567,POI ESM-2
+cb_an_d476,0.0035223860163800316,Anchor ChemBERTa
+cb_wh_d377,0.0034955917701865306,Warhead ChemBERTa
+cb_wh_d112,0.003492352000083172,Warhead ChemBERTa
+lg_npr1_mean,0.0034136930369630695,Linker geometry
+poi_esm2_d970,0.00331218134147251,POI ESM-2
+cb_an_d670,0.003249041443798592,Anchor ChemBERTa
+e3_esm2_d114,0.003207821833373811,E3 ESM-2
+cb_wh_d209,0.0031505353473354875,Warhead ChemBERTa
+cell__MOLT4,0.003138749926597721,Cell line
+poi_esm2_d529,0.0031184975582745516,POI ESM-2
+cb_an_d49,0.0031141309967023315,Anchor ChemBERTa
+cb_wh_d255,0.0030708726686436713,Warhead ChemBERTa
+cb_wh_d225,0.003026001250175747,Warhead ChemBERTa
+e3_esm2_d1145,0.0030220853843838285,E3 ESM-2
+cell__MCF-7,0.0029131256254935935,Cell line
+poi_esm2_d530,0.0028835969844060467,POI ESM-2
+poi_esm2_d190,0.0028691673343165854,POI ESM-2
+cb_wh_d45,0.0028608421130523394,Warhead ChemBERTa
+poi_esm2_d353,0.002775093807615152,POI ESM-2
+poi_esm2_d848,0.0026694727088656133,POI ESM-2
+poi_esm2_d609,0.0025401474158402394,POI ESM-2
+cb_an_d276,0.002512413402073215,Anchor ChemBERTa
+poi_esm2_d734,0.002504257503270053,POI ESM-2
+cb_wh_d683,0.0024645310822061853,Warhead ChemBERTa
+cb_wh_d144,0.0024580712266658623,Warhead ChemBERTa
+e3_esm2_d300,0.00230486904385324,E3 ESM-2
+e3_esm2_d183,0.0022171009890365988,E3 ESM-2
+e3_esm2_d1152,0.0022139589961461714,E3 ESM-2
+cb_an_d618,0.0022084152690734844,Anchor ChemBERTa
+cb_wh_d62,0.0020734160214796547,Warhead ChemBERTa
+mclr_d282,0.0020127711697565318,MolCLR
+cell__HCT116,0.001968911866267348,Cell line
+mclr_d389,0.0019405159592379023,MolCLR
+cell__MOLT-4,0.001901630599929613,Cell line
+cb_wh_d279,0.00185673140227171,Warhead ChemBERTa
+cb_wh_d736,0.0018054496004312121,Warhead ChemBERTa
+cb_an_d681,0.001801394596369181,Anchor ChemBERTa
+cell__SK-MEL-28,0.0017845009375631305,Cell line
+cb_wh_d232,0.0017627117348440688,Warhead ChemBERTa
+cb_an_d246,0.0016987720725596222,Anchor ChemBERTa
+poi_esm2_d864,0.0016492082187311247,POI ESM-2
+e3_esm2_d417,0.001558125250476972,E3 ESM-2
+cb_wh_d455,0.0015336842047612737,Warhead ChemBERTa
+cb_wh_d55,0.0014524577184210172,Warhead ChemBERTa
+cb_an_d28,0.0014445177102386242,Anchor ChemBERTa
+e3_esm2_d714,0.0014350709587366874,E3 ESM-2
+cb_wh_d757,0.0013930237735444682,Warhead ChemBERTa
+poi_esm2_d10,0.001377207730491732,POI ESM-2
+cb_wh_d381,0.0013104097718893073,Warhead ChemBERTa
+cb_wh_d68,0.0012743295871227498,Warhead ChemBERTa
+cell__Ramos,0.0012545750410983322,Cell line
+cell__HCC-827,0.0012534203893273073,Cell line
+cb_an_d432,0.0012025853903961316,Anchor ChemBERTa
+cb_an_d734,0.00118264165646313,Anchor ChemBERTa
+poi_esm2_d307,0.0011811193747936792,POI ESM-2
+cell__COLO-205,0.0011735039103229138,Cell line
+mclr_d76,0.0011490854909634802,MolCLR
+poi_esm2_d142,0.001136168882425685,POI ESM-2
+e3_esm2_d1271,0.001122915817878344,E3 ESM-2
+mclr_d463,0.0011036516480739187,MolCLR
+poi_esm2_d11,0.001088249484384054,POI ESM-2
+cell__HT1080_HiBiT,0.0010436790833839324,Cell line
+mclr_d486,0.0009884103655105722,MolCLR
+poi_esm2_d85,0.0009669657284705045,POI ESM-2
+lg_extension_ratio_mean,0.0009047016121082235,Linker geometry
+cell__Molm-16,0.0007946390577651037,Cell line
+cb_an_d37,0.0007846970285584737,Anchor ChemBERTa
+e3_esm2_d997,0.0007249121513970188,E3 ESM-2
+cell__PC3,0.0007176469939665016,Cell line
+poi_esm2_d265,0.0007142077297157952,POI ESM-2
+cb_wh_d472,0.0006962780046489765,Warhead ChemBERTa
+poi_esm2_d925,0.0006475627998404036,POI ESM-2
+cell__MV4-11_AURKA-HiBiT,0.0006283031017448261,Cell line
+cb_wh_d222,0.0005964161466857298,Warhead ChemBERTa
+e3_esm2_d1068,0.000565726748544486,E3 ESM-2
+cell__HT-29,0.0005238403743889937,Cell line
+e3_esm2_d876,0.0005102362008989408,E3 ESM-2
+cb_wh_d597,0.0005053846657847101,Warhead ChemBERTa
+poi_esm2_d958,0.0004400742098484475,POI ESM-2
+cb_an_d672,0.000382393869189741,Anchor ChemBERTa
+cell__OCI-Ly10,0.00035979189857130296,Cell line
+cb_wh_d38,0.00033817188251570506,Warhead ChemBERTa
+mclr_d476,0.00031561142146043766,MolCLR
+cb_an_d629,0.000270011793218644,Anchor ChemBERTa
+mclr_d22,0.00024274491760124014,MolCLR
+cell__KU812,0.00023724723656667735,Cell line
+cb_wh_d672,0.0002138929152018359,Warhead ChemBERTa
+mclr_d212,0.00018179910307151152,MolCLR
+mclr_d182,0.000132497368352639,MolCLR
+cb_wh_d366,3.5064957124894384e-05,Warhead ChemBERTa
+cell__HCC827,9.543671821078608e-18,Cell line
+cell__SR,1.8485465817317216e-18,Cell line
+cell__THP-1,6.721532625890599e-19,Cell line
+cell__MM.1S,6.476891561057897e-19,Cell line
+lg_n_conformers,1.8931629025980207e-19,Linker geometry
+cb_wh_d550,0.0,Warhead ChemBERTa
+cb_wh_d551,0.0,Warhead ChemBERTa
+cb_an_d108,0.0,Anchor ChemBERTa
+cb_an_d98,0.0,Anchor ChemBERTa
+cb_wh_d552,0.0,Warhead ChemBERTa
+cb_an_d96,0.0,Anchor ChemBERTa
+cb_wh_d536,0.0,Warhead ChemBERTa
+cb_wh_d553,0.0,Warhead ChemBERTa
+cb_an_d109,0.0,Anchor ChemBERTa
+cb_wh_d535,0.0,Warhead ChemBERTa
+cb_wh_d554,0.0,Warhead ChemBERTa
+cb_wh_d555,0.0,Warhead ChemBERTa
+cb_an_d97,0.0,Anchor ChemBERTa
+cb_an_d103,0.0,Anchor ChemBERTa
+cb_wh_d541,0.0,Warhead ChemBERTa
+cb_wh_d542,0.0,Warhead ChemBERTa
+cb_an_d104,0.0,Anchor ChemBERTa
+cb_an_d102,0.0,Anchor ChemBERTa
+cb_an_d95,0.0,Anchor ChemBERTa
+cb_wh_d540,0.0,Warhead ChemBERTa
+cb_wh_d544,0.0,Warhead ChemBERTa
+cb_an_d105,0.0,Anchor ChemBERTa
+cb_an_d101,0.0,Anchor ChemBERTa
+cb_wh_d534,0.0,Warhead ChemBERTa
+cb_an_d106,0.0,Anchor ChemBERTa
+cb_wh_d537,0.0,Warhead ChemBERTa
+cb_wh_d545,0.0,Warhead ChemBERTa
+cb_wh_d546,0.0,Warhead ChemBERTa
+cb_an_d100,0.0,Anchor ChemBERTa
+cb_wh_d547,0.0,Warhead ChemBERTa
+cb_wh_d548,0.0,Warhead ChemBERTa
+cb_an_d99,0.0,Anchor ChemBERTa
+cb_an_d107,0.0,Anchor ChemBERTa
+cb_wh_d549,0.0,Warhead ChemBERTa
+cb_wh_d538,0.0,Warhead ChemBERTa
+cb_wh_d575,0.0,Warhead ChemBERTa
+cb_wh_d576,0.0,Warhead ChemBERTa
+cb_an_d85,0.0,Anchor ChemBERTa
+cb_an_d84,0.0,Anchor ChemBERTa
+cb_wh_d577,0.0,Warhead ChemBERTa
+cb_wh_d578,0.0,Warhead ChemBERTa
+cb_wh_d579,0.0,Warhead ChemBERTa
+cb_wh_d580,0.0,Warhead ChemBERTa
+cb_wh_d581,0.0,Warhead ChemBERTa
+cb_wh_d582,0.0,Warhead ChemBERTa
+cb_wh_d583,0.0,Warhead ChemBERTa
+cb_an_d83,0.0,Anchor ChemBERTa
+cb_an_d89,0.0,Anchor ChemBERTa
+cb_an_d80,0.0,Anchor ChemBERTa
+cb_wh_d584,0.0,Warhead ChemBERTa
+cb_wh_d585,0.0,Warhead ChemBERTa
+cb_wh_d586,0.0,Warhead ChemBERTa
+cb_an_d79,0.0,Anchor ChemBERTa
+cb_an_d78,0.0,Anchor ChemBERTa
+cb_wh_d587,0.0,Warhead ChemBERTa
+cb_wh_d588,0.0,Warhead ChemBERTa
+cb_wh_d589,0.0,Warhead ChemBERTa
+cb_wh_d590,0.0,Warhead ChemBERTa
+cb_an_d77,0.0,Anchor ChemBERTa
+cb_an_d76,0.0,Anchor ChemBERTa
+cb_wh_d591,0.0,Warhead ChemBERTa
+cb_an_d82,0.0,Anchor ChemBERTa
+cb_wh_d556,0.0,Warhead ChemBERTa
+cb_wh_d557,0.0,Warhead ChemBERTa
+cb_wh_d558,0.0,Warhead ChemBERTa
+cb_an_d94,0.0,Anchor ChemBERTa
+cb_an_d93,0.0,Anchor ChemBERTa
+cb_wh_d559,0.0,Warhead ChemBERTa
+cb_an_d92,0.0,Anchor ChemBERTa
+cb_an_d91,0.0,Anchor ChemBERTa
+cb_wh_d560,0.0,Warhead ChemBERTa
+cb_wh_d561,0.0,Warhead ChemBERTa
+cb_wh_d562,0.0,Warhead ChemBERTa
+cb_an_d90,0.0,Anchor ChemBERTa
+cb_an_d86,0.0,Anchor ChemBERTa
+cb_wh_d564,0.0,Warhead ChemBERTa
+cb_wh_d565,0.0,Warhead ChemBERTa
+cb_wh_d566,0.0,Warhead ChemBERTa
+cb_wh_d567,0.0,Warhead ChemBERTa
+cb_wh_d568,0.0,Warhead ChemBERTa
+cb_wh_d569,0.0,Warhead ChemBERTa
+cb_an_d88,0.0,Anchor ChemBERTa
+cb_an_d87,0.0,Anchor ChemBERTa
+cb_wh_d570,0.0,Warhead ChemBERTa
+cb_wh_d571,0.0,Warhead ChemBERTa
+cb_wh_d572,0.0,Warhead ChemBERTa
+cb_wh_d573,0.0,Warhead ChemBERTa
+cb_wh_d574,0.0,Warhead ChemBERTa
+cb_an_d110,0.0,Anchor ChemBERTa
+cb_wh_d478,0.0,Warhead ChemBERTa
+cb_wh_d479,0.0,Warhead ChemBERTa
+cb_wh_d480,0.0,Warhead ChemBERTa
+cb_wh_d481,0.0,Warhead ChemBERTa
+cb_an_d142,0.0,Anchor ChemBERTa
+cb_wh_d482,0.0,Warhead ChemBERTa
+cb_an_d141,0.0,Anchor ChemBERTa
+cb_wh_d483,0.0,Warhead ChemBERTa
+cb_an_d140,0.0,Anchor ChemBERTa
+cb_wh_d484,0.0,Warhead ChemBERTa
+cb_wh_d485,0.0,Warhead ChemBERTa
+cb_wh_d486,0.0,Warhead ChemBERTa
+cb_wh_d525,0.0,Warhead ChemBERTa
+cb_an_d138,0.0,Anchor ChemBERTa
+cb_wh_d487,0.0,Warhead ChemBERTa
+cb_wh_d488,0.0,Warhead ChemBERTa
+cb_an_d137,0.0,Anchor ChemBERTa
+cb_wh_d489,0.0,Warhead ChemBERTa
+cb_wh_d490,0.0,Warhead ChemBERTa
+cb_an_d136,0.0,Anchor ChemBERTa
+cb_wh_d491,0.0,Warhead ChemBERTa
+cb_wh_d492,0.0,Warhead ChemBERTa
+cb_an_d135,0.0,Anchor ChemBERTa
+cb_an_d134,0.0,Anchor ChemBERTa
+cb_an_d133,0.0,Anchor ChemBERTa
+cb_an_d139,0.0,Anchor ChemBERTa
+cb_wh_d454,0.0,Warhead ChemBERTa
+cb_an_d148,0.0,Anchor ChemBERTa
+cb_wh_d456,0.0,Warhead ChemBERTa
+cb_wh_d457,0.0,Warhead ChemBERTa
+cb_wh_d458,0.0,Warhead ChemBERTa
+cb_wh_d459,0.0,Warhead ChemBERTa
+cb_wh_d460,0.0,Warhead ChemBERTa
+cb_wh_d461,0.0,Warhead ChemBERTa
+cb_wh_d462,0.0,Warhead ChemBERTa
+cb_wh_d463,0.0,Warhead ChemBERTa
+cb_wh_d464,0.0,Warhead ChemBERTa
+cb_wh_d465,0.0,Warhead ChemBERTa
+cb_wh_d477,0.0,Warhead ChemBERTa
+cb_wh_d467,0.0,Warhead ChemBERTa
+cb_an_d146,0.0,Anchor ChemBERTa
+cb_wh_d468,0.0,Warhead ChemBERTa
+cb_an_d145,0.0,Anchor ChemBERTa
+cb_wh_d469,0.0,Warhead ChemBERTa
+cb_an_d144,0.0,Anchor ChemBERTa
+cb_wh_d470,0.0,Warhead ChemBERTa
+cb_wh_d471,0.0,Warhead ChemBERTa
+cb_wh_d473,0.0,Warhead ChemBERTa
+cb_wh_d474,0.0,Warhead ChemBERTa
+cb_an_d143,0.0,Anchor ChemBERTa
+cb_wh_d475,0.0,Warhead ChemBERTa
+cb_wh_d476,0.0,Warhead ChemBERTa
+cb_wh_d466,0.0,Warhead ChemBERTa
+cb_wh_d515,0.0,Warhead ChemBERTa
+cb_an_d120,0.0,Anchor ChemBERTa
+cb_an_d119,0.0,Anchor ChemBERTa
+cb_wh_d517,0.0,Warhead ChemBERTa
+cb_an_d118,0.0,Anchor ChemBERTa
+cb_wh_d519,0.0,Warhead ChemBERTa
+cb_wh_d520,0.0,Warhead ChemBERTa
+cb_wh_d521,0.0,Warhead ChemBERTa
+cb_an_d117,0.0,Anchor ChemBERTa
+cb_an_d116,0.0,Anchor ChemBERTa
+cb_wh_d522,0.0,Warhead ChemBERTa
+cb_wh_d523,0.0,Warhead ChemBERTa
+cb_wh_d494,0.0,Warhead ChemBERTa
+cb_wh_d592,0.0,Warhead ChemBERTa
+cb_wh_d526,0.0,Warhead ChemBERTa
+cb_an_d115,0.0,Anchor ChemBERTa
+cb_wh_d527,0.0,Warhead ChemBERTa
+cb_wh_d528,0.0,Warhead ChemBERTa
+cb_wh_d529,0.0,Warhead ChemBERTa
+cb_wh_d530,0.0,Warhead ChemBERTa
+cb_an_d114,0.0,Anchor ChemBERTa
+cb_an_d113,0.0,Anchor ChemBERTa
+cb_an_d112,0.0,Anchor ChemBERTa
+cb_wh_d532,0.0,Warhead ChemBERTa
+cb_an_d111,0.0,Anchor ChemBERTa
+cb_wh_d533,0.0,Warhead ChemBERTa
+cb_wh_d524,0.0,Warhead ChemBERTa
+cb_wh_d495,0.0,Warhead ChemBERTa
+cb_wh_d496,0.0,Warhead ChemBERTa
+cb_an_d132,0.0,Anchor ChemBERTa
+cb_wh_d497,0.0,Warhead ChemBERTa
+cb_wh_d498,0.0,Warhead ChemBERTa
+cb_wh_d499,0.0,Warhead ChemBERTa
+cb_wh_d500,0.0,Warhead ChemBERTa
+cb_an_d131,0.0,Anchor ChemBERTa
+cb_wh_d502,0.0,Warhead ChemBERTa
+cb_wh_d503,0.0,Warhead ChemBERTa
+cb_an_d130,0.0,Anchor ChemBERTa
+cb_wh_d505,0.0,Warhead ChemBERTa
+cb_wh_d514,0.0,Warhead ChemBERTa
+cb_wh_d507,0.0,Warhead ChemBERTa
+cb_an_d129,0.0,Anchor ChemBERTa
+cb_wh_d508,0.0,Warhead ChemBERTa
+cb_an_d128,0.0,Anchor ChemBERTa
+cb_wh_d510,0.0,Warhead ChemBERTa
+cb_an_d127,0.0,Anchor ChemBERTa
+cb_wh_d511,0.0,Warhead ChemBERTa
+cb_an_d125,0.0,Anchor ChemBERTa
+cb_an_d124,0.0,Anchor ChemBERTa
+cb_an_d123,0.0,Anchor ChemBERTa
+cb_an_d122,0.0,Anchor ChemBERTa
+cb_wh_d513,0.0,Warhead ChemBERTa
+cb_an_d121,0.0,Anchor ChemBERTa
+cb_wh_d506,0.0,Warhead ChemBERTa
+cb_an_d8,0.0,Anchor ChemBERTa
+cb_an_d7,0.0,Anchor ChemBERTa
+cb_wh_d685,0.0,Warhead ChemBERTa
+cb_wh_d686,0.0,Warhead ChemBERTa
+cb_wh_d687,0.0,Warhead ChemBERTa
+cb_wh_d688,0.0,Warhead ChemBERTa
+cb_an_d6,0.0,Anchor ChemBERTa
+cb_an_d5,0.0,Anchor ChemBERTa
+cb_wh_d690,0.0,Warhead ChemBERTa
+cb_wh_d691,0.0,Warhead ChemBERTa
+cb_an_d4,0.0,Anchor ChemBERTa
+cb_wh_d692,0.0,Warhead ChemBERTa
+cb_wh_d693,0.0,Warhead ChemBERTa
+cb_wh_d599,0.0,Warhead ChemBERTa
+cb_wh_d694,0.0,Warhead ChemBERTa
+cb_an_d2,0.0,Anchor ChemBERTa
+cb_wh_d695,0.0,Warhead ChemBERTa
+cb_wh_d696,0.0,Warhead ChemBERTa
+cb_an_d1,0.0,Anchor ChemBERTa
+cb_wh_d697,0.0,Warhead ChemBERTa
+cb_wh_d698,0.0,Warhead ChemBERTa
+cb_an_d0,0.0,Anchor ChemBERTa
+cb_wh_d767,0.0,Warhead ChemBERTa
+cb_wh_d699,0.0,Warhead ChemBERTa
+cb_wh_d766,0.0,Warhead ChemBERTa
+cb_wh_d765,0.0,Warhead ChemBERTa
+cb_wh_d700,0.0,Warhead ChemBERTa
+cb_an_d3,0.0,Anchor ChemBERTa
+cb_wh_d665,0.0,Warhead ChemBERTa
+cb_an_d22,0.0,Anchor ChemBERTa
+cb_wh_d667,0.0,Warhead ChemBERTa
+cb_wh_d668,0.0,Warhead ChemBERTa
+cb_wh_d669,0.0,Warhead ChemBERTa
+cb_an_d21,0.0,Anchor ChemBERTa
+cb_an_d20,0.0,Anchor ChemBERTa
+cb_wh_d670,0.0,Warhead ChemBERTa
+cb_an_d19,0.0,Anchor ChemBERTa
+cb_an_d18,0.0,Anchor ChemBERTa
+cb_wh_d671,0.0,Warhead ChemBERTa
+cb_wh_d673,0.0,Warhead ChemBERTa
+cb_wh_d674,0.0,Warhead ChemBERTa
+cb_an_d9,0.0,Anchor ChemBERTa
+cb_wh_d675,0.0,Warhead ChemBERTa
+cb_wh_d676,0.0,Warhead ChemBERTa
+cb_wh_d677,0.0,Warhead ChemBERTa
+cb_an_d15,0.0,Anchor ChemBERTa
+cb_an_d14,0.0,Anchor ChemBERTa
+cb_an_d13,0.0,Anchor ChemBERTa
+cb_an_d12,0.0,Anchor ChemBERTa
+cb_wh_d679,0.0,Warhead ChemBERTa
+cb_wh_d680,0.0,Warhead ChemBERTa
+cb_wh_d681,0.0,Warhead ChemBERTa
+cb_wh_d682,0.0,Warhead ChemBERTa
+cb_an_d11,0.0,Anchor ChemBERTa
+cb_an_d10,0.0,Anchor ChemBERTa
+cb_an_d16,0.0,Anchor ChemBERTa
+cb_wh_d723,0.0,Warhead ChemBERTa
+cb_wh_d750,0.0,Warhead ChemBERTa
+cb_wh_d749,0.0,Warhead ChemBERTa
+cb_wh_d724,0.0,Warhead ChemBERTa
+cb_wh_d725,0.0,Warhead ChemBERTa
+cb_wh_d726,0.0,Warhead ChemBERTa
+cb_wh_d748,0.0,Warhead ChemBERTa
+cb_wh_d727,0.0,Warhead ChemBERTa
+cb_wh_d728,0.0,Warhead ChemBERTa
+cb_wh_d729,0.0,Warhead ChemBERTa
+cb_wh_d730,0.0,Warhead ChemBERTa
+cb_wh_d731,0.0,Warhead ChemBERTa
+cb_wh_d732,0.0,Warhead ChemBERTa
+cb_wh_d764,0.0,Warhead ChemBERTa
+cb_wh_d734,0.0,Warhead ChemBERTa
+cb_wh_d735,0.0,Warhead ChemBERTa
+cb_wh_d747,0.0,Warhead ChemBERTa
+cb_wh_d746,0.0,Warhead ChemBERTa
+cb_wh_d737,0.0,Warhead ChemBERTa
+cb_wh_d738,0.0,Warhead ChemBERTa
+cb_wh_d739,0.0,Warhead ChemBERTa
+cb_wh_d740,0.0,Warhead ChemBERTa
+cb_wh_d745,0.0,Warhead ChemBERTa
+cb_wh_d744,0.0,Warhead ChemBERTa
+cb_wh_d741,0.0,Warhead ChemBERTa
+cb_wh_d743,0.0,Warhead ChemBERTa
+cb_wh_d742,0.0,Warhead ChemBERTa
+cb_wh_d733,0.0,Warhead ChemBERTa
+cb_wh_d763,0.0,Warhead ChemBERTa
+cb_wh_d762,0.0,Warhead ChemBERTa
+cb_wh_d701,0.0,Warhead ChemBERTa
+cb_wh_d761,0.0,Warhead ChemBERTa
+cb_wh_d703,0.0,Warhead ChemBERTa
+cb_wh_d704,0.0,Warhead ChemBERTa
+cb_wh_d760,0.0,Warhead ChemBERTa
+cb_wh_d705,0.0,Warhead ChemBERTa
+cb_wh_d706,0.0,Warhead ChemBERTa
+cb_wh_d759,0.0,Warhead ChemBERTa
+cb_wh_d707,0.0,Warhead ChemBERTa
+cb_wh_d756,0.0,Warhead ChemBERTa
+cb_wh_d755,0.0,Warhead ChemBERTa
+cb_wh_d751,0.0,Warhead ChemBERTa
+cb_wh_d753,0.0,Warhead ChemBERTa
+cb_wh_d711,0.0,Warhead ChemBERTa
+cb_wh_d712,0.0,Warhead ChemBERTa
+cb_wh_d713,0.0,Warhead ChemBERTa
+cb_wh_d714,0.0,Warhead ChemBERTa
+cb_wh_d752,0.0,Warhead ChemBERTa
+cb_wh_d715,0.0,Warhead ChemBERTa
+cb_wh_d716,0.0,Warhead ChemBERTa
+cb_wh_d717,0.0,Warhead ChemBERTa
+cb_wh_d718,0.0,Warhead ChemBERTa
+cb_wh_d719,0.0,Warhead ChemBERTa
+cb_wh_d720,0.0,Warhead ChemBERTa
+cb_wh_d721,0.0,Warhead ChemBERTa
+cb_wh_d722,0.0,Warhead ChemBERTa
+cb_wh_d754,0.0,Warhead ChemBERTa
+cb_wh_d610,0.0,Warhead ChemBERTa
+cb_an_d60,0.0,Anchor ChemBERTa
+cb_an_d59,0.0,Anchor ChemBERTa
+cb_wh_d611,0.0,Warhead ChemBERTa
+cb_an_d58,0.0,Anchor ChemBERTa
+cb_wh_d613,0.0,Warhead ChemBERTa
+cb_wh_d614,0.0,Warhead ChemBERTa
+cb_an_d57,0.0,Anchor ChemBERTa
+cb_an_d56,0.0,Anchor ChemBERTa
+cb_an_d55,0.0,Anchor ChemBERTa
+cb_an_d54,0.0,Anchor ChemBERTa
+cb_an_d53,0.0,Anchor ChemBERTa
+cb_wh_d615,0.0,Warhead ChemBERTa
+cb_wh_d664,0.0,Warhead ChemBERTa
+cb_an_d51,0.0,Anchor ChemBERTa
+cb_an_d50,0.0,Anchor ChemBERTa
+cb_wh_d616,0.0,Warhead ChemBERTa
+cb_wh_d617,0.0,Warhead ChemBERTa
+cb_an_d48,0.0,Anchor ChemBERTa
+cb_an_d47,0.0,Anchor ChemBERTa
+cb_an_d46,0.0,Anchor ChemBERTa
+cb_an_d45,0.0,Anchor ChemBERTa
+cb_wh_d619,0.0,Warhead ChemBERTa
+cb_wh_d620,0.0,Warhead ChemBERTa
+cb_wh_d621,0.0,Warhead ChemBERTa
+cb_wh_d622,0.0,Warhead ChemBERTa
+cb_an_d44,0.0,Anchor ChemBERTa
+cb_an_d52,0.0,Anchor ChemBERTa
+cb_wh_d593,0.0,Warhead ChemBERTa
+cb_an_d75,0.0,Anchor ChemBERTa
+cb_wh_d595,0.0,Warhead ChemBERTa
+cb_an_d74,0.0,Anchor ChemBERTa
+cb_an_d73,0.0,Anchor ChemBERTa
+cb_wh_d596,0.0,Warhead ChemBERTa
+cb_wh_d598,0.0,Warhead ChemBERTa
+cb_an_d72,0.0,Anchor ChemBERTa
+cb_wh_d600,0.0,Warhead ChemBERTa
+cb_an_d71,0.0,Anchor ChemBERTa
+cb_an_d70,0.0,Anchor ChemBERTa
+cb_an_d69,0.0,Anchor ChemBERTa
+cb_an_d68,0.0,Anchor ChemBERTa
+cb_wh_d609,0.0,Warhead ChemBERTa
+cb_wh_d601,0.0,Warhead ChemBERTa
+cb_an_d66,0.0,Anchor ChemBERTa
+cb_wh_d602,0.0,Warhead ChemBERTa
+cb_wh_d603,0.0,Warhead ChemBERTa
+cb_wh_d604,0.0,Warhead ChemBERTa
+cb_an_d65,0.0,Anchor ChemBERTa
+cb_an_d64,0.0,Anchor ChemBERTa
+cb_an_d63,0.0,Anchor ChemBERTa
+cb_wh_d605,0.0,Warhead ChemBERTa
+cb_an_d62,0.0,Anchor ChemBERTa
+cb_wh_d606,0.0,Warhead ChemBERTa
+cb_an_d61,0.0,Anchor ChemBERTa
+cb_wh_d607,0.0,Warhead ChemBERTa
+cb_wh_d608,0.0,Warhead ChemBERTa
+cb_an_d67,0.0,Anchor ChemBERTa
+cb_an_d34,0.0,Anchor ChemBERTa
+cb_wh_d647,0.0,Warhead ChemBERTa
+cb_wh_d648,0.0,Warhead ChemBERTa
+cb_an_d33,0.0,Anchor ChemBERTa
+cb_wh_d649,0.0,Warhead ChemBERTa
+cb_wh_d650,0.0,Warhead ChemBERTa
+cb_an_d32,0.0,Anchor ChemBERTa
+cb_an_d31,0.0,Anchor ChemBERTa
+cb_an_d30,0.0,Anchor ChemBERTa
+cb_wh_d651,0.0,Warhead ChemBERTa
+cb_wh_d652,0.0,Warhead ChemBERTa
+cb_wh_d653,0.0,Warhead ChemBERTa
+cb_wh_d654,0.0,Warhead ChemBERTa
+cb_wh_d623,0.0,Warhead ChemBERTa
+cb_an_d29,0.0,Anchor ChemBERTa
+cb_wh_d656,0.0,Warhead ChemBERTa
+cb_wh_d657,0.0,Warhead ChemBERTa
+cb_an_d27,0.0,Anchor ChemBERTa
+cb_an_d26,0.0,Anchor ChemBERTa
+cb_wh_d658,0.0,Warhead ChemBERTa
+cb_wh_d659,0.0,Warhead ChemBERTa
+cb_wh_d660,0.0,Warhead ChemBERTa
+cb_an_d25,0.0,Anchor ChemBERTa
+cb_wh_d661,0.0,Warhead ChemBERTa
+cb_an_d24,0.0,Anchor ChemBERTa
+cb_an_d23,0.0,Anchor ChemBERTa
+cb_wh_d663,0.0,Warhead ChemBERTa
+cb_wh_d655,0.0,Warhead ChemBERTa
+cb_an_d43,0.0,Anchor ChemBERTa
+cb_wh_d624,0.0,Warhead ChemBERTa
+cb_wh_d625,0.0,Warhead ChemBERTa
+cb_an_d42,0.0,Anchor ChemBERTa
+cb_wh_d626,0.0,Warhead ChemBERTa
+cb_wh_d627,0.0,Warhead ChemBERTa
+cb_an_d41,0.0,Anchor ChemBERTa
+cb_wh_d629,0.0,Warhead ChemBERTa
+cb_an_d40,0.0,Anchor ChemBERTa
+cb_wh_d630,0.0,Warhead ChemBERTa
+cb_an_d39,0.0,Anchor ChemBERTa
+cb_wh_d631,0.0,Warhead ChemBERTa
+cb_wh_d632,0.0,Warhead ChemBERTa
+cb_wh_d646,0.0,Warhead ChemBERTa
+cb_an_d38,0.0,Anchor ChemBERTa
+cb_wh_d634,0.0,Warhead ChemBERTa
+cb_wh_d635,0.0,Warhead ChemBERTa
+cb_wh_d636,0.0,Warhead ChemBERTa
+cb_wh_d637,0.0,Warhead ChemBERTa
+cb_wh_d638,0.0,Warhead ChemBERTa
+cb_an_d36,0.0,Anchor ChemBERTa
+cb_wh_d640,0.0,Warhead ChemBERTa
+cb_wh_d641,0.0,Warhead ChemBERTa
+cb_wh_d642,0.0,Warhead ChemBERTa
+cb_an_d35,0.0,Anchor ChemBERTa
+cb_wh_d643,0.0,Warhead ChemBERTa
+cb_wh_d644,0.0,Warhead ChemBERTa
+cb_wh_d645,0.0,Warhead ChemBERTa
+cb_wh_d633,0.0,Warhead ChemBERTa
+cb_wh_d42,0.0,Warhead ChemBERTa
+cb_wh_d41,0.0,Warhead ChemBERTa
+cb_wh_d40,0.0,Warhead ChemBERTa
+cb_wh_d37,0.0,Warhead ChemBERTa
+cb_wh_d36,0.0,Warhead ChemBERTa
+cb_wh_d35,0.0,Warhead ChemBERTa
+cb_wh_d33,0.0,Warhead ChemBERTa
+cb_an_d147,0.0,Anchor ChemBERTa
+cb_wh_d30,0.0,Warhead ChemBERTa
+cb_wh_d29,0.0,Warhead ChemBERTa
+cb_wh_d28,0.0,Warhead ChemBERTa
+cb_wh_d27,0.0,Warhead ChemBERTa
+cb_wh_d26,0.0,Warhead ChemBERTa
+cb_wh_d25,0.0,Warhead ChemBERTa
+cb_wh_d24,0.0,Warhead ChemBERTa
+cb_wh_d23,0.0,Warhead ChemBERTa
+cb_wh_d31,0.0,Warhead ChemBERTa
+cb_wh_d63,0.0,Warhead ChemBERTa
+cb_wh_d61,0.0,Warhead ChemBERTa
+cb_wh_d60,0.0,Warhead ChemBERTa
+cb_wh_d59,0.0,Warhead ChemBERTa
+cb_wh_d58,0.0,Warhead ChemBERTa
+cb_wh_d57,0.0,Warhead ChemBERTa
+cb_wh_d56,0.0,Warhead ChemBERTa
+cb_wh_d43,0.0,Warhead ChemBERTa
+cb_wh_d53,0.0,Warhead ChemBERTa
+cb_wh_d52,0.0,Warhead ChemBERTa
+cb_wh_d51,0.0,Warhead ChemBERTa
+cb_wh_d50,0.0,Warhead ChemBERTa
+cb_wh_d49,0.0,Warhead ChemBERTa
+cb_wh_d48,0.0,Warhead ChemBERTa
+cb_wh_d46,0.0,Warhead ChemBERTa
+cb_wh_d44,0.0,Warhead ChemBERTa
+cb_wh_d54,0.0,Warhead ChemBERTa
+cb_wh_d3,0.0,Warhead ChemBERTa
+cb_wh_d2,0.0,Warhead ChemBERTa
+cb_wh_d1,0.0,Warhead ChemBERTa
+cb_wh_d0,0.0,Warhead ChemBERTa
+e3_esm2_d1279,0.0,E3 ESM-2
+e3_esm2_d1278,0.0,E3 ESM-2
+e3_esm2_d1277,0.0,E3 ESM-2
+cb_wh_d22,0.0,Warhead ChemBERTa
+e3_esm2_d1275,0.0,E3 ESM-2
+e3_esm2_d1274,0.0,E3 ESM-2
+e3_esm2_d1272,0.0,E3 ESM-2
+e3_esm2_d1270,0.0,E3 ESM-2
+e3_esm2_d1269,0.0,E3 ESM-2
+e3_esm2_d1268,0.0,E3 ESM-2
+e3_esm2_d1267,0.0,E3 ESM-2
+e3_esm2_d1266,0.0,E3 ESM-2
+e3_esm2_d1276,0.0,E3 ESM-2
+cb_wh_d21,0.0,Warhead ChemBERTa
+cb_wh_d20,0.0,Warhead ChemBERTa
+cb_wh_d19,0.0,Warhead ChemBERTa
+cb_wh_d18,0.0,Warhead ChemBERTa
+cb_wh_d17,0.0,Warhead ChemBERTa
+cb_wh_d16,0.0,Warhead ChemBERTa
+cb_wh_d15,0.0,Warhead ChemBERTa
+cb_wh_d4,0.0,Warhead ChemBERTa
+cb_wh_d13,0.0,Warhead ChemBERTa
+cb_wh_d12,0.0,Warhead ChemBERTa
+cb_wh_d11,0.0,Warhead ChemBERTa
+cb_wh_d10,0.0,Warhead ChemBERTa
+cb_wh_d9,0.0,Warhead ChemBERTa
+cb_wh_d8,0.0,Warhead ChemBERTa
+cb_wh_d7,0.0,Warhead ChemBERTa
+cb_wh_d5,0.0,Warhead ChemBERTa
+cb_wh_d14,0.0,Warhead ChemBERTa
+cb_wh_d124,0.0,Warhead ChemBERTa
+cb_wh_d122,0.0,Warhead ChemBERTa
+cb_wh_d121,0.0,Warhead ChemBERTa
+cb_wh_d120,0.0,Warhead ChemBERTa
+cb_wh_d119,0.0,Warhead ChemBERTa
+cb_wh_d118,0.0,Warhead ChemBERTa
+cb_wh_d116,0.0,Warhead ChemBERTa
+cb_wh_d66,0.0,Warhead ChemBERTa
+cb_wh_d113,0.0,Warhead ChemBERTa
+cb_wh_d111,0.0,Warhead ChemBERTa
+cb_wh_d110,0.0,Warhead ChemBERTa
+cb_wh_d109,0.0,Warhead ChemBERTa
+cb_wh_d107,0.0,Warhead ChemBERTa
+cb_wh_d106,0.0,Warhead ChemBERTa
+cb_wh_d105,0.0,Warhead ChemBERTa
+cb_wh_d104,0.0,Warhead ChemBERTa
+cb_wh_d114,0.0,Warhead ChemBERTa
+cb_wh_d142,0.0,Warhead ChemBERTa
+cb_wh_d141,0.0,Warhead ChemBERTa
+cb_wh_d140,0.0,Warhead ChemBERTa
+cb_wh_d139,0.0,Warhead ChemBERTa
+cb_wh_d138,0.0,Warhead ChemBERTa
+cb_wh_d137,0.0,Warhead ChemBERTa
+cb_wh_d136,0.0,Warhead ChemBERTa
+cb_wh_d125,0.0,Warhead ChemBERTa
+cb_wh_d134,0.0,Warhead ChemBERTa
+cb_wh_d133,0.0,Warhead ChemBERTa
+cb_wh_d132,0.0,Warhead ChemBERTa
+cb_wh_d131,0.0,Warhead ChemBERTa
+cb_wh_d130,0.0,Warhead ChemBERTa
+cb_wh_d129,0.0,Warhead ChemBERTa
+cb_wh_d127,0.0,Warhead ChemBERTa
+cb_wh_d126,0.0,Warhead ChemBERTa
+cb_wh_d135,0.0,Warhead ChemBERTa
+cb_wh_d84,0.0,Warhead ChemBERTa
+cb_wh_d83,0.0,Warhead ChemBERTa
+cb_wh_d82,0.0,Warhead ChemBERTa
+cb_wh_d81,0.0,Warhead ChemBERTa
+cb_wh_d80,0.0,Warhead ChemBERTa
+cb_wh_d79,0.0,Warhead ChemBERTa
+cb_wh_d78,0.0,Warhead ChemBERTa
+cb_wh_d103,0.0,Warhead ChemBERTa
+cb_wh_d75,0.0,Warhead ChemBERTa
+cb_wh_d74,0.0,Warhead ChemBERTa
+cb_wh_d73,0.0,Warhead ChemBERTa
+cb_wh_d72,0.0,Warhead ChemBERTa
+cb_wh_d71,0.0,Warhead ChemBERTa
+cb_wh_d70,0.0,Warhead ChemBERTa
+cb_wh_d69,0.0,Warhead ChemBERTa
+cb_wh_d67,0.0,Warhead ChemBERTa
+cb_wh_d76,0.0,Warhead ChemBERTa
+cb_wh_d102,0.0,Warhead ChemBERTa
+cb_wh_d101,0.0,Warhead ChemBERTa
+cb_wh_d100,0.0,Warhead ChemBERTa
+cb_wh_d99,0.0,Warhead ChemBERTa
+cb_wh_d98,0.0,Warhead ChemBERTa
+cb_wh_d97,0.0,Warhead ChemBERTa
+cb_wh_d96,0.0,Warhead ChemBERTa
+cb_wh_d85,0.0,Warhead ChemBERTa
+cb_wh_d93,0.0,Warhead ChemBERTa
+cb_wh_d92,0.0,Warhead ChemBERTa
+cb_wh_d91,0.0,Warhead ChemBERTa
+cb_wh_d90,0.0,Warhead ChemBERTa
+cb_wh_d89,0.0,Warhead ChemBERTa
+cb_wh_d88,0.0,Warhead ChemBERTa
+cb_wh_d87,0.0,Warhead ChemBERTa
+cb_wh_d86,0.0,Warhead ChemBERTa
+cb_wh_d94,0.0,Warhead ChemBERTa
+e3_esm2_d1177,0.0,E3 ESM-2
+e3_esm2_d1176,0.0,E3 ESM-2
+e3_esm2_d1175,0.0,E3 ESM-2
+e3_esm2_d1174,0.0,E3 ESM-2
+e3_esm2_d1173,0.0,E3 ESM-2
+e3_esm2_d1172,0.0,E3 ESM-2
+e3_esm2_d1171,0.0,E3 ESM-2
+e3_esm2_d1265,0.0,E3 ESM-2
+e3_esm2_d1169,0.0,E3 ESM-2
+e3_esm2_d1168,0.0,E3 ESM-2
+e3_esm2_d1167,0.0,E3 ESM-2
+e3_esm2_d1166,0.0,E3 ESM-2
+e3_esm2_d1165,0.0,E3 ESM-2
+e3_esm2_d1164,0.0,E3 ESM-2
+e3_esm2_d1163,0.0,E3 ESM-2
+e3_esm2_d1162,0.0,E3 ESM-2
+e3_esm2_d1170,0.0,E3 ESM-2
+e3_esm2_d1195,0.0,E3 ESM-2
+e3_esm2_d1194,0.0,E3 ESM-2
+e3_esm2_d1193,0.0,E3 ESM-2
+e3_esm2_d1192,0.0,E3 ESM-2
+e3_esm2_d1190,0.0,E3 ESM-2
+e3_esm2_d1189,0.0,E3 ESM-2
+e3_esm2_d1188,0.0,E3 ESM-2
+e3_esm2_d1178,0.0,E3 ESM-2
+e3_esm2_d1186,0.0,E3 ESM-2
+e3_esm2_d1185,0.0,E3 ESM-2
+e3_esm2_d1184,0.0,E3 ESM-2
+e3_esm2_d1183,0.0,E3 ESM-2
+e3_esm2_d1182,0.0,E3 ESM-2
+e3_esm2_d1181,0.0,E3 ESM-2
+e3_esm2_d1180,0.0,E3 ESM-2
+e3_esm2_d1179,0.0,E3 ESM-2
+e3_esm2_d1187,0.0,E3 ESM-2
+e3_esm2_d1141,0.0,E3 ESM-2
+e3_esm2_d1140,0.0,E3 ESM-2
+e3_esm2_d1139,0.0,E3 ESM-2
+e3_esm2_d1138,0.0,E3 ESM-2
+e3_esm2_d1137,0.0,E3 ESM-2
+e3_esm2_d1136,0.0,E3 ESM-2
+e3_esm2_d1135,0.0,E3 ESM-2
+e3_esm2_d1161,0.0,E3 ESM-2
+e3_esm2_d1133,0.0,E3 ESM-2
+e3_esm2_d1132,0.0,E3 ESM-2
+e3_esm2_d1131,0.0,E3 ESM-2
+e3_esm2_d1130,0.0,E3 ESM-2
+e3_esm2_d1129,0.0,E3 ESM-2
+e3_esm2_d1128,0.0,E3 ESM-2
+e3_esm2_d1127,0.0,E3 ESM-2
+e3_esm2_d1125,0.0,E3 ESM-2
+e3_esm2_d1134,0.0,E3 ESM-2
+e3_esm2_d1160,0.0,E3 ESM-2
+e3_esm2_d1159,0.0,E3 ESM-2
+e3_esm2_d1158,0.0,E3 ESM-2
+e3_esm2_d1157,0.0,E3 ESM-2
+e3_esm2_d1156,0.0,E3 ESM-2
+e3_esm2_d1155,0.0,E3 ESM-2
+e3_esm2_d1154,0.0,E3 ESM-2
+e3_esm2_d1142,0.0,E3 ESM-2
+e3_esm2_d1151,0.0,E3 ESM-2
+e3_esm2_d1150,0.0,E3 ESM-2
+e3_esm2_d1149,0.0,E3 ESM-2
+e3_esm2_d1148,0.0,E3 ESM-2
+e3_esm2_d1147,0.0,E3 ESM-2
+e3_esm2_d1146,0.0,E3 ESM-2
+e3_esm2_d1144,0.0,E3 ESM-2
+e3_esm2_d1143,0.0,E3 ESM-2
+e3_esm2_d1153,0.0,E3 ESM-2
+e3_esm2_d1246,0.0,E3 ESM-2
+e3_esm2_d1245,0.0,E3 ESM-2
+e3_esm2_d1244,0.0,E3 ESM-2
+e3_esm2_d1243,0.0,E3 ESM-2
+e3_esm2_d1242,0.0,E3 ESM-2
+e3_esm2_d1241,0.0,E3 ESM-2
+e3_esm2_d1240,0.0,E3 ESM-2
+e3_esm2_d1196,0.0,E3 ESM-2
+e3_esm2_d1238,0.0,E3 ESM-2
+e3_esm2_d1237,0.0,E3 ESM-2
+e3_esm2_d1236,0.0,E3 ESM-2
+e3_esm2_d1235,0.0,E3 ESM-2
+e3_esm2_d1234,0.0,E3 ESM-2
+e3_esm2_d1233,0.0,E3 ESM-2
+e3_esm2_d1232,0.0,E3 ESM-2
+e3_esm2_d1231,0.0,E3 ESM-2
+e3_esm2_d1239,0.0,E3 ESM-2
+e3_esm2_d1264,0.0,E3 ESM-2
+e3_esm2_d1263,0.0,E3 ESM-2
+e3_esm2_d1262,0.0,E3 ESM-2
+e3_esm2_d1261,0.0,E3 ESM-2
+e3_esm2_d1260,0.0,E3 ESM-2
+e3_esm2_d1259,0.0,E3 ESM-2
+e3_esm2_d1258,0.0,E3 ESM-2
+e3_esm2_d1247,0.0,E3 ESM-2
+e3_esm2_d1255,0.0,E3 ESM-2
+e3_esm2_d1254,0.0,E3 ESM-2
+e3_esm2_d1253,0.0,E3 ESM-2
+e3_esm2_d1252,0.0,E3 ESM-2
+e3_esm2_d1251,0.0,E3 ESM-2
+e3_esm2_d1250,0.0,E3 ESM-2
+e3_esm2_d1249,0.0,E3 ESM-2
+e3_esm2_d1248,0.0,E3 ESM-2
+e3_esm2_d1257,0.0,E3 ESM-2
+e3_esm2_d1212,0.0,E3 ESM-2
+e3_esm2_d1211,0.0,E3 ESM-2
+e3_esm2_d1210,0.0,E3 ESM-2
+e3_esm2_d1209,0.0,E3 ESM-2
+e3_esm2_d1208,0.0,E3 ESM-2
+e3_esm2_d1207,0.0,E3 ESM-2
+e3_esm2_d1206,0.0,E3 ESM-2
+e3_esm2_d1230,0.0,E3 ESM-2
+e3_esm2_d1204,0.0,E3 ESM-2
+e3_esm2_d1203,0.0,E3 ESM-2
+e3_esm2_d1202,0.0,E3 ESM-2
+e3_esm2_d1201,0.0,E3 ESM-2
+e3_esm2_d1200,0.0,E3 ESM-2
+e3_esm2_d1199,0.0,E3 ESM-2
+e3_esm2_d1198,0.0,E3 ESM-2
+e3_esm2_d1197,0.0,E3 ESM-2
+e3_esm2_d1205,0.0,E3 ESM-2
+e3_esm2_d1229,0.0,E3 ESM-2
+e3_esm2_d1228,0.0,E3 ESM-2
+e3_esm2_d1227,0.0,E3 ESM-2
+e3_esm2_d1226,0.0,E3 ESM-2
+e3_esm2_d1225,0.0,E3 ESM-2
+e3_esm2_d1224,0.0,E3 ESM-2
+e3_esm2_d1223,0.0,E3 ESM-2
+e3_esm2_d1213,0.0,E3 ESM-2
+e3_esm2_d1221,0.0,E3 ESM-2
+e3_esm2_d1220,0.0,E3 ESM-2
+e3_esm2_d1219,0.0,E3 ESM-2
+e3_esm2_d1218,0.0,E3 ESM-2
+e3_esm2_d1217,0.0,E3 ESM-2
+e3_esm2_d1216,0.0,E3 ESM-2
+e3_esm2_d1215,0.0,E3 ESM-2
+e3_esm2_d1214,0.0,E3 ESM-2
+e3_esm2_d1222,0.0,E3 ESM-2
+cb_wh_d360,0.0,Warhead ChemBERTa
+cb_wh_d359,0.0,Warhead ChemBERTa
+cb_wh_d358,0.0,Warhead ChemBERTa
+cb_wh_d357,0.0,Warhead ChemBERTa
+cb_wh_d356,0.0,Warhead ChemBERTa
+cb_wh_d355,0.0,Warhead ChemBERTa
+cb_wh_d354,0.0,Warhead ChemBERTa
+cb_wh_d146,0.0,Warhead ChemBERTa
+cb_wh_d352,0.0,Warhead ChemBERTa
+cb_wh_d351,0.0,Warhead ChemBERTa
+cb_wh_d350,0.0,Warhead ChemBERTa
+cb_wh_d349,0.0,Warhead ChemBERTa
+cb_wh_d348,0.0,Warhead ChemBERTa
+cb_wh_d347,0.0,Warhead ChemBERTa
+cb_wh_d345,0.0,Warhead ChemBERTa
+cb_wh_d344,0.0,Warhead ChemBERTa
+cb_wh_d353,0.0,Warhead ChemBERTa
+cb_wh_d380,0.0,Warhead ChemBERTa
+cb_wh_d379,0.0,Warhead ChemBERTa
+cb_wh_d378,0.0,Warhead ChemBERTa
+cb_wh_d376,0.0,Warhead ChemBERTa
+cb_wh_d375,0.0,Warhead ChemBERTa
+cb_wh_d374,0.0,Warhead ChemBERTa
+cb_wh_d373,0.0,Warhead ChemBERTa
+cb_wh_d361,0.0,Warhead ChemBERTa
+cb_wh_d371,0.0,Warhead ChemBERTa
+cb_wh_d370,0.0,Warhead ChemBERTa
+cb_wh_d369,0.0,Warhead ChemBERTa
+cb_wh_d368,0.0,Warhead ChemBERTa
+cb_wh_d367,0.0,Warhead ChemBERTa
+cb_wh_d365,0.0,Warhead ChemBERTa
+cb_wh_d364,0.0,Warhead ChemBERTa
+cb_wh_d363,0.0,Warhead ChemBERTa
+cb_wh_d372,0.0,Warhead ChemBERTa
+cb_wh_d324,0.0,Warhead ChemBERTa
+cb_wh_d323,0.0,Warhead ChemBERTa
+cb_wh_d322,0.0,Warhead ChemBERTa
+cb_wh_d321,0.0,Warhead ChemBERTa
+cb_wh_d320,0.0,Warhead ChemBERTa
+cb_wh_d318,0.0,Warhead ChemBERTa
+cb_wh_d317,0.0,Warhead ChemBERTa
+cb_wh_d343,0.0,Warhead ChemBERTa
+cb_wh_d315,0.0,Warhead ChemBERTa
+cb_wh_d314,0.0,Warhead ChemBERTa
+cb_wh_d313,0.0,Warhead ChemBERTa
+cb_wh_d312,0.0,Warhead ChemBERTa
+cb_wh_d311,0.0,Warhead ChemBERTa
+cb_wh_d310,0.0,Warhead ChemBERTa
+cb_wh_d309,0.0,Warhead ChemBERTa
+cb_wh_d308,0.0,Warhead ChemBERTa
+cb_wh_d316,0.0,Warhead ChemBERTa
+cb_wh_d342,0.0,Warhead ChemBERTa
+cb_wh_d341,0.0,Warhead ChemBERTa
+cb_wh_d340,0.0,Warhead ChemBERTa
+cb_wh_d339,0.0,Warhead ChemBERTa
+cb_wh_d337,0.0,Warhead ChemBERTa
+cb_wh_d336,0.0,Warhead ChemBERTa
+cb_wh_d335,0.0,Warhead ChemBERTa
+cb_wh_d325,0.0,Warhead ChemBERTa
+cb_wh_d333,0.0,Warhead ChemBERTa
+cb_wh_d332,0.0,Warhead ChemBERTa
+cb_wh_d331,0.0,Warhead ChemBERTa
+cb_wh_d330,0.0,Warhead ChemBERTa
+cb_wh_d329,0.0,Warhead ChemBERTa
+cb_wh_d328,0.0,Warhead ChemBERTa
+cb_wh_d327,0.0,Warhead ChemBERTa
+cb_wh_d326,0.0,Warhead ChemBERTa
+cb_wh_d334,0.0,Warhead ChemBERTa
+cb_wh_d436,0.0,Warhead ChemBERTa
+cb_wh_d435,0.0,Warhead ChemBERTa
+cb_wh_d434,0.0,Warhead ChemBERTa
+cb_wh_d433,0.0,Warhead ChemBERTa
+cb_wh_d432,0.0,Warhead ChemBERTa
+cb_wh_d431,0.0,Warhead ChemBERTa
+cb_wh_d430,0.0,Warhead ChemBERTa
+cb_wh_d383,0.0,Warhead ChemBERTa
+cb_wh_d428,0.0,Warhead ChemBERTa
+cb_wh_d427,0.0,Warhead ChemBERTa
+cb_wh_d426,0.0,Warhead ChemBERTa
+cb_wh_d425,0.0,Warhead ChemBERTa
+cb_wh_d424,0.0,Warhead ChemBERTa
+cb_wh_d423,0.0,Warhead ChemBERTa
+cb_wh_d422,0.0,Warhead ChemBERTa
+cb_wh_d420,0.0,Warhead ChemBERTa
+cb_wh_d429,0.0,Warhead ChemBERTa
+cb_wh_d453,0.0,Warhead ChemBERTa
+cb_wh_d452,0.0,Warhead ChemBERTa
+cb_wh_d451,0.0,Warhead ChemBERTa
+cb_wh_d450,0.0,Warhead ChemBERTa
+cb_wh_d449,0.0,Warhead ChemBERTa
+cb_wh_d448,0.0,Warhead ChemBERTa
+cb_wh_d447,0.0,Warhead ChemBERTa
+cb_wh_d437,0.0,Warhead ChemBERTa
+cb_wh_d445,0.0,Warhead ChemBERTa
+cb_wh_d444,0.0,Warhead ChemBERTa
+cb_wh_d443,0.0,Warhead ChemBERTa
+cb_wh_d442,0.0,Warhead ChemBERTa
+cb_wh_d441,0.0,Warhead ChemBERTa
+cb_wh_d440,0.0,Warhead ChemBERTa
+cb_wh_d439,0.0,Warhead ChemBERTa
+cb_wh_d438,0.0,Warhead ChemBERTa
+cb_wh_d446,0.0,Warhead ChemBERTa
+cb_wh_d399,0.0,Warhead ChemBERTa
+cb_wh_d398,0.0,Warhead ChemBERTa
+cb_wh_d397,0.0,Warhead ChemBERTa
+cb_wh_d396,0.0,Warhead ChemBERTa
+cb_wh_d395,0.0,Warhead ChemBERTa
+cb_wh_d394,0.0,Warhead ChemBERTa
+cb_wh_d393,0.0,Warhead ChemBERTa
+cb_wh_d419,0.0,Warhead ChemBERTa
+cb_wh_d391,0.0,Warhead ChemBERTa
+cb_wh_d390,0.0,Warhead ChemBERTa
+cb_wh_d389,0.0,Warhead ChemBERTa
+cb_wh_d388,0.0,Warhead ChemBERTa
+cb_wh_d387,0.0,Warhead ChemBERTa
+cb_wh_d386,0.0,Warhead ChemBERTa
+cb_wh_d385,0.0,Warhead ChemBERTa
+cb_wh_d384,0.0,Warhead ChemBERTa
+cb_wh_d392,0.0,Warhead ChemBERTa
+cb_wh_d418,0.0,Warhead ChemBERTa
+cb_wh_d416,0.0,Warhead ChemBERTa
+cb_wh_d415,0.0,Warhead ChemBERTa
+cb_wh_d414,0.0,Warhead ChemBERTa
+cb_wh_d413,0.0,Warhead ChemBERTa
+cb_wh_d412,0.0,Warhead ChemBERTa
+cb_wh_d411,0.0,Warhead ChemBERTa
+cb_wh_d400,0.0,Warhead ChemBERTa
+cb_wh_d408,0.0,Warhead ChemBERTa
+cb_wh_d407,0.0,Warhead ChemBERTa
+cb_wh_d406,0.0,Warhead ChemBERTa
+cb_wh_d405,0.0,Warhead ChemBERTa
+cb_wh_d404,0.0,Warhead ChemBERTa
+cb_wh_d403,0.0,Warhead ChemBERTa
+cb_wh_d402,0.0,Warhead ChemBERTa
+cb_wh_d401,0.0,Warhead ChemBERTa
+cb_wh_d410,0.0,Warhead ChemBERTa
+cb_wh_d201,0.0,Warhead ChemBERTa
+cb_wh_d200,0.0,Warhead ChemBERTa
+cb_wh_d199,0.0,Warhead ChemBERTa
+cb_wh_d198,0.0,Warhead ChemBERTa
+cb_wh_d197,0.0,Warhead ChemBERTa
+cb_wh_d196,0.0,Warhead ChemBERTa
+cb_wh_d195,0.0,Warhead ChemBERTa
+cb_wh_d307,0.0,Warhead ChemBERTa
+cb_wh_d193,0.0,Warhead ChemBERTa
+cb_wh_d191,0.0,Warhead ChemBERTa
+cb_wh_d190,0.0,Warhead ChemBERTa
+cb_wh_d189,0.0,Warhead ChemBERTa
+cb_wh_d188,0.0,Warhead ChemBERTa
+cb_wh_d187,0.0,Warhead ChemBERTa
+cb_wh_d186,0.0,Warhead ChemBERTa
+cb_wh_d185,0.0,Warhead ChemBERTa
+cb_wh_d194,0.0,Warhead ChemBERTa
+cb_wh_d221,0.0,Warhead ChemBERTa
+cb_wh_d220,0.0,Warhead ChemBERTa
+cb_wh_d219,0.0,Warhead ChemBERTa
+cb_wh_d218,0.0,Warhead ChemBERTa
+cb_wh_d217,0.0,Warhead ChemBERTa
+cb_wh_d216,0.0,Warhead ChemBERTa
+cb_wh_d214,0.0,Warhead ChemBERTa
+cb_wh_d202,0.0,Warhead ChemBERTa
+cb_wh_d212,0.0,Warhead ChemBERTa
+cb_wh_d211,0.0,Warhead ChemBERTa
+cb_wh_d210,0.0,Warhead ChemBERTa
+cb_wh_d208,0.0,Warhead ChemBERTa
+cb_wh_d206,0.0,Warhead ChemBERTa
+cb_wh_d205,0.0,Warhead ChemBERTa
+cb_wh_d204,0.0,Warhead ChemBERTa
+cb_wh_d203,0.0,Warhead ChemBERTa
+cb_wh_d213,0.0,Warhead ChemBERTa
+cb_wh_d163,0.0,Warhead ChemBERTa
+cb_wh_d162,0.0,Warhead ChemBERTa
+cb_wh_d161,0.0,Warhead ChemBERTa
+cb_wh_d160,0.0,Warhead ChemBERTa
+cb_wh_d159,0.0,Warhead ChemBERTa
+cb_wh_d158,0.0,Warhead ChemBERTa
+cb_wh_d157,0.0,Warhead ChemBERTa
+cb_wh_d183,0.0,Warhead ChemBERTa
+cb_wh_d155,0.0,Warhead ChemBERTa
+cb_wh_d153,0.0,Warhead ChemBERTa
+cb_wh_d152,0.0,Warhead ChemBERTa
+cb_wh_d151,0.0,Warhead ChemBERTa
+cb_wh_d150,0.0,Warhead ChemBERTa
+cb_wh_d149,0.0,Warhead ChemBERTa
+cb_wh_d148,0.0,Warhead ChemBERTa
+cb_wh_d147,0.0,Warhead ChemBERTa
+cb_wh_d156,0.0,Warhead ChemBERTa
+cb_wh_d182,0.0,Warhead ChemBERTa
+cb_wh_d181,0.0,Warhead ChemBERTa
+cb_wh_d180,0.0,Warhead ChemBERTa
+cb_wh_d179,0.0,Warhead ChemBERTa
+cb_wh_d178,0.0,Warhead ChemBERTa
+cb_wh_d177,0.0,Warhead ChemBERTa
+cb_wh_d176,0.0,Warhead ChemBERTa
+cb_wh_d164,0.0,Warhead ChemBERTa
+cb_wh_d173,0.0,Warhead ChemBERTa
+cb_wh_d172,0.0,Warhead ChemBERTa
+cb_wh_d170,0.0,Warhead ChemBERTa
+cb_wh_d169,0.0,Warhead ChemBERTa
+cb_wh_d168,0.0,Warhead ChemBERTa
+cb_wh_d167,0.0,Warhead ChemBERTa
+cb_wh_d166,0.0,Warhead ChemBERTa
+cb_wh_d165,0.0,Warhead ChemBERTa
+cb_wh_d175,0.0,Warhead ChemBERTa
+cb_wh_d286,0.0,Warhead ChemBERTa
+cb_wh_d285,0.0,Warhead ChemBERTa
+cb_wh_d284,0.0,Warhead ChemBERTa
+cb_wh_d283,0.0,Warhead ChemBERTa
+cb_wh_d282,0.0,Warhead ChemBERTa
+cb_wh_d281,0.0,Warhead ChemBERTa
+cb_wh_d278,0.0,Warhead ChemBERTa
+cb_wh_d223,0.0,Warhead ChemBERTa
+cb_wh_d276,0.0,Warhead ChemBERTa
+cb_wh_d275,0.0,Warhead ChemBERTa
+cb_wh_d273,0.0,Warhead ChemBERTa
+cb_wh_d272,0.0,Warhead ChemBERTa
+cb_wh_d271,0.0,Warhead ChemBERTa
+cb_wh_d270,0.0,Warhead ChemBERTa
+cb_wh_d268,0.0,Warhead ChemBERTa
+cb_wh_d267,0.0,Warhead ChemBERTa
+cb_wh_d277,0.0,Warhead ChemBERTa
+cb_wh_d306,0.0,Warhead ChemBERTa
+cb_wh_d305,0.0,Warhead ChemBERTa
+cb_wh_d304,0.0,Warhead ChemBERTa
+cb_wh_d303,0.0,Warhead ChemBERTa
+cb_wh_d302,0.0,Warhead ChemBERTa
+cb_wh_d301,0.0,Warhead ChemBERTa
+cb_wh_d300,0.0,Warhead ChemBERTa
+cb_wh_d287,0.0,Warhead ChemBERTa
+cb_wh_d296,0.0,Warhead ChemBERTa
+cb_wh_d295,0.0,Warhead ChemBERTa
+cb_wh_d294,0.0,Warhead ChemBERTa
+cb_wh_d293,0.0,Warhead ChemBERTa
+cb_wh_d292,0.0,Warhead ChemBERTa
+cb_wh_d291,0.0,Warhead ChemBERTa
+cb_wh_d290,0.0,Warhead ChemBERTa
+cb_wh_d289,0.0,Warhead ChemBERTa
+cb_wh_d297,0.0,Warhead ChemBERTa
+cb_wh_d243,0.0,Warhead ChemBERTa
+cb_wh_d242,0.0,Warhead ChemBERTa
+cb_wh_d241,0.0,Warhead ChemBERTa
+cb_wh_d239,0.0,Warhead ChemBERTa
+cb_wh_d238,0.0,Warhead ChemBERTa
+cb_wh_d237,0.0,Warhead ChemBERTa
+cb_wh_d236,0.0,Warhead ChemBERTa
+cb_wh_d266,0.0,Warhead ChemBERTa
+cb_wh_d234,0.0,Warhead ChemBERTa
+cb_wh_d233,0.0,Warhead ChemBERTa
+cb_wh_d231,0.0,Warhead ChemBERTa
+cb_wh_d230,0.0,Warhead ChemBERTa
+cb_wh_d229,0.0,Warhead ChemBERTa
+cb_wh_d228,0.0,Warhead ChemBERTa
+cb_wh_d227,0.0,Warhead ChemBERTa
+cb_wh_d224,0.0,Warhead ChemBERTa
+cb_wh_d235,0.0,Warhead ChemBERTa
+cb_wh_d264,0.0,Warhead ChemBERTa
+cb_wh_d263,0.0,Warhead ChemBERTa
+cb_wh_d262,0.0,Warhead ChemBERTa
+cb_wh_d261,0.0,Warhead ChemBERTa
+cb_wh_d260,0.0,Warhead ChemBERTa
+cb_wh_d259,0.0,Warhead ChemBERTa
+cb_wh_d258,0.0,Warhead ChemBERTa
+cb_wh_d244,0.0,Warhead ChemBERTa
+cb_wh_d254,0.0,Warhead ChemBERTa
+cb_wh_d253,0.0,Warhead ChemBERTa
+cb_wh_d252,0.0,Warhead ChemBERTa
+cb_wh_d251,0.0,Warhead ChemBERTa
+cb_wh_d250,0.0,Warhead ChemBERTa
+cb_wh_d249,0.0,Warhead ChemBERTa
+cb_wh_d247,0.0,Warhead ChemBERTa
+cb_wh_d245,0.0,Warhead ChemBERTa
+cb_wh_d257,0.0,Warhead ChemBERTa
+mclr_d134,0.0,MolCLR
+mclr_d135,0.0,MolCLR
+mclr_d136,0.0,MolCLR
+mclr_d137,0.0,MolCLR
+mclr_d138,0.0,MolCLR
+mclr_d139,0.0,MolCLR
+mclr_d140,0.0,MolCLR
+mclr_d141,0.0,MolCLR
+mclr_d142,0.0,MolCLR
+mclr_d143,0.0,MolCLR
+mclr_d144,0.0,MolCLR
+mclr_d145,0.0,MolCLR
+mclr_d146,0.0,MolCLR
+mclr_d147,0.0,MolCLR
+mclr_d148,0.0,MolCLR
+e3_esm2_d1126,0.0,E3 ESM-2
+mclr_d165,0.0,MolCLR
+mclr_d164,0.0,MolCLR
+mclr_d163,0.0,MolCLR
+mclr_d162,0.0,MolCLR
+mclr_d161,0.0,MolCLR
+mclr_d160,0.0,MolCLR
+mclr_d159,0.0,MolCLR
+mclr_d149,0.0,MolCLR
+mclr_d157,0.0,MolCLR
+mclr_d156,0.0,MolCLR
+mclr_d155,0.0,MolCLR
+mclr_d154,0.0,MolCLR
+mclr_d153,0.0,MolCLR
+mclr_d152,0.0,MolCLR
+mclr_d151,0.0,MolCLR
+mclr_d150,0.0,MolCLR
+mclr_d158,0.0,MolCLR
+mclr_d114,0.0,MolCLR
+mclr_d113,0.0,MolCLR
+mclr_d112,0.0,MolCLR
+mclr_d110,0.0,MolCLR
+mclr_d109,0.0,MolCLR
+mclr_d108,0.0,MolCLR
+mclr_d107,0.0,MolCLR
+mclr_d133,0.0,MolCLR
+mclr_d105,0.0,MolCLR
+mclr_d104,0.0,MolCLR
+mclr_d102,0.0,MolCLR
+mclr_d101,0.0,MolCLR
+mclr_d100,0.0,MolCLR
+mclr_d99,0.0,MolCLR
+mclr_d97,0.0,MolCLR
+mclr_d96,0.0,MolCLR
+mclr_d106,0.0,MolCLR
+mclr_d132,0.0,MolCLR
+mclr_d131,0.0,MolCLR
+mclr_d130,0.0,MolCLR
+mclr_d129,0.0,MolCLR
+mclr_d128,0.0,MolCLR
+mclr_d126,0.0,MolCLR
+mclr_d125,0.0,MolCLR
+mclr_d115,0.0,MolCLR
+mclr_d123,0.0,MolCLR
+mclr_d122,0.0,MolCLR
+mclr_d121,0.0,MolCLR
+mclr_d120,0.0,MolCLR
+mclr_d119,0.0,MolCLR
+mclr_d118,0.0,MolCLR
+mclr_d117,0.0,MolCLR
+mclr_d116,0.0,MolCLR
+mclr_d124,0.0,MolCLR
+mclr_d223,0.0,MolCLR
+mclr_d222,0.0,MolCLR
+mclr_d221,0.0,MolCLR
+mclr_d220,0.0,MolCLR
+mclr_d219,0.0,MolCLR
+mclr_d218,0.0,MolCLR
+mclr_d217,0.0,MolCLR
+mclr_d166,0.0,MolCLR
+mclr_d215,0.0,MolCLR
+mclr_d214,0.0,MolCLR
+mclr_d213,0.0,MolCLR
+mclr_d211,0.0,MolCLR
+mclr_d210,0.0,MolCLR
+mclr_d209,0.0,MolCLR
+mclr_d208,0.0,MolCLR
+mclr_d207,0.0,MolCLR
+mclr_d216,0.0,MolCLR
+mclr_d242,0.0,MolCLR
+mclr_d241,0.0,MolCLR
+mclr_d240,0.0,MolCLR
+mclr_d239,0.0,MolCLR
+mclr_d238,0.0,MolCLR
+mclr_d237,0.0,MolCLR
+mclr_d235,0.0,MolCLR
+mclr_d225,0.0,MolCLR
+mclr_d233,0.0,MolCLR
+mclr_d232,0.0,MolCLR
+mclr_d231,0.0,MolCLR
+mclr_d230,0.0,MolCLR
+mclr_d229,0.0,MolCLR
+mclr_d228,0.0,MolCLR
+mclr_d227,0.0,MolCLR
+mclr_d226,0.0,MolCLR
+mclr_d234,0.0,MolCLR
+mclr_d186,0.0,MolCLR
+mclr_d185,0.0,MolCLR
+mclr_d184,0.0,MolCLR
+mclr_d183,0.0,MolCLR
+mclr_d181,0.0,MolCLR
+mclr_d179,0.0,MolCLR
+mclr_d177,0.0,MolCLR
+mclr_d206,0.0,MolCLR
+mclr_d175,0.0,MolCLR
+mclr_d173,0.0,MolCLR
+mclr_d172,0.0,MolCLR
+mclr_d171,0.0,MolCLR
+mclr_d170,0.0,MolCLR
+mclr_d169,0.0,MolCLR
+mclr_d168,0.0,MolCLR
+mclr_d167,0.0,MolCLR
+mclr_d176,0.0,MolCLR
+mclr_d205,0.0,MolCLR
+mclr_d204,0.0,MolCLR
+mclr_d203,0.0,MolCLR
+mclr_d202,0.0,MolCLR
+mclr_d201,0.0,MolCLR
+mclr_d200,0.0,MolCLR
+mclr_d198,0.0,MolCLR
+mclr_d187,0.0,MolCLR
+mclr_d195,0.0,MolCLR
+mclr_d194,0.0,MolCLR
+mclr_d193,0.0,MolCLR
+mclr_d192,0.0,MolCLR
+mclr_d191,0.0,MolCLR
+mclr_d190,0.0,MolCLR
+mclr_d189,0.0,MolCLR
+mclr_d188,0.0,MolCLR
+mclr_d197,0.0,MolCLR
+mclr_d1,0.0,MolCLR
+mclr_d0,0.0,MolCLR
+lg_npr2_std,0.0,Linker geometry
+lg_npr2_mean,0.0,Linker geometry
+lg_npr1_std,0.0,Linker geometry
+lg_eccentricity_std,0.0,Linker geometry
+lg_eccentricity_mean,0.0,Linker geometry
+mclr_d95,0.0,MolCLR
+lg_radius_of_gyration_std,0.0,Linker geometry
+lg_radius_of_gyration_mean,0.0,Linker geometry
+lg_exit_vec_angle_std,0.0,Linker geometry
+lg_extension_ratio_std,0.0,Linker geometry
+lg_end_to_end_dist_std,0.0,Linker geometry
+lg_n_rings,0.0,Linker geometry
+lg_n_heavy_atoms,0.0,Linker geometry
+lg_n_rotatable_bonds,0.0,Linker geometry
+lg_asphericity_std,0.0,Linker geometry
+mclr_d18,0.0,MolCLR
+mclr_d17,0.0,MolCLR
+mclr_d16,0.0,MolCLR
+mclr_d15,0.0,MolCLR
+mclr_d14,0.0,MolCLR
+mclr_d13,0.0,MolCLR
+mclr_d12,0.0,MolCLR
+mclr_d2,0.0,MolCLR
+mclr_d10,0.0,MolCLR
+mclr_d9,0.0,MolCLR
+mclr_d8,0.0,MolCLR
+mclr_d7,0.0,MolCLR
+mclr_d6,0.0,MolCLR
+mclr_d5,0.0,MolCLR
+mclr_d4,0.0,MolCLR
+mclr_d3,0.0,MolCLR
+mclr_d11,0.0,MolCLR
+cb_an_d748,0.0,Anchor ChemBERTa
+cb_an_d747,0.0,Anchor ChemBERTa
+cb_an_d746,0.0,Anchor ChemBERTa
+cb_an_d745,0.0,Anchor ChemBERTa
+cb_an_d744,0.0,Anchor ChemBERTa
+cb_an_d743,0.0,Anchor ChemBERTa
+cb_an_d742,0.0,Anchor ChemBERTa
+cb_an_d767,0.0,Anchor ChemBERTa
+cb_an_d740,0.0,Anchor ChemBERTa
+cb_an_d739,0.0,Anchor ChemBERTa
+cb_an_d738,0.0,Anchor ChemBERTa
+cb_an_d736,0.0,Anchor ChemBERTa
+cb_an_d735,0.0,Anchor ChemBERTa
+cb_an_d733,0.0,Anchor ChemBERTa
+cb_an_d732,0.0,Anchor ChemBERTa
+cb_an_d731,0.0,Anchor ChemBERTa
+cb_an_d741,0.0,Anchor ChemBERTa
+cb_an_d766,0.0,Anchor ChemBERTa
+cb_an_d765,0.0,Anchor ChemBERTa
+cb_an_d764,0.0,Anchor ChemBERTa
+cb_an_d763,0.0,Anchor ChemBERTa
+cb_an_d761,0.0,Anchor ChemBERTa
+cb_an_d760,0.0,Anchor ChemBERTa
+cb_an_d759,0.0,Anchor ChemBERTa
+cb_an_d749,0.0,Anchor ChemBERTa
+cb_an_d757,0.0,Anchor ChemBERTa
+cb_an_d756,0.0,Anchor ChemBERTa
+cb_an_d755,0.0,Anchor ChemBERTa
+cb_an_d754,0.0,Anchor ChemBERTa
+cb_an_d753,0.0,Anchor ChemBERTa
+cb_an_d752,0.0,Anchor ChemBERTa
+cb_an_d751,0.0,Anchor ChemBERTa
+cb_an_d750,0.0,Anchor ChemBERTa
+cb_an_d758,0.0,Anchor ChemBERTa
+mclr_d73,0.0,MolCLR
+mclr_d72,0.0,MolCLR
+mclr_d71,0.0,MolCLR
+mclr_d70,0.0,MolCLR
+mclr_d69,0.0,MolCLR
+mclr_d67,0.0,MolCLR
+mclr_d66,0.0,MolCLR
+mclr_d19,0.0,MolCLR
+mclr_d64,0.0,MolCLR
+mclr_d63,0.0,MolCLR
+mclr_d62,0.0,MolCLR
+mclr_d61,0.0,MolCLR
+mclr_d60,0.0,MolCLR
+mclr_d59,0.0,MolCLR
+mclr_d58,0.0,MolCLR
+mclr_d56,0.0,MolCLR
+mclr_d65,0.0,MolCLR
+mclr_d94,0.0,MolCLR
+mclr_d92,0.0,MolCLR
+mclr_d91,0.0,MolCLR
+mclr_d90,0.0,MolCLR
+mclr_d89,0.0,MolCLR
+mclr_d88,0.0,MolCLR
+mclr_d86,0.0,MolCLR
+mclr_d74,0.0,MolCLR
+mclr_d84,0.0,MolCLR
+mclr_d83,0.0,MolCLR
+mclr_d82,0.0,MolCLR
+mclr_d81,0.0,MolCLR
+mclr_d80,0.0,MolCLR
+mclr_d79,0.0,MolCLR
+mclr_d78,0.0,MolCLR
+mclr_d77,0.0,MolCLR
+mclr_d85,0.0,MolCLR
+mclr_d37,0.0,MolCLR
+mclr_d36,0.0,MolCLR
+mclr_d35,0.0,MolCLR
+mclr_d34,0.0,MolCLR
+mclr_d33,0.0,MolCLR
+mclr_d32,0.0,MolCLR
+mclr_d31,0.0,MolCLR
+mclr_d55,0.0,MolCLR
+mclr_d29,0.0,MolCLR
+mclr_d27,0.0,MolCLR
+mclr_d26,0.0,MolCLR
+mclr_d25,0.0,MolCLR
+mclr_d24,0.0,MolCLR
+mclr_d23,0.0,MolCLR
+mclr_d21,0.0,MolCLR
+mclr_d20,0.0,MolCLR
+mclr_d30,0.0,MolCLR
+mclr_d54,0.0,MolCLR
+mclr_d53,0.0,MolCLR
+mclr_d52,0.0,MolCLR
+mclr_d51,0.0,MolCLR
+mclr_d50,0.0,MolCLR
+mclr_d49,0.0,MolCLR
+mclr_d48,0.0,MolCLR
+mclr_d38,0.0,MolCLR
+mclr_d46,0.0,MolCLR
+mclr_d45,0.0,MolCLR
+mclr_d44,0.0,MolCLR
+mclr_d43,0.0,MolCLR
+mclr_d42,0.0,MolCLR
+mclr_d41,0.0,MolCLR
+mclr_d40,0.0,MolCLR
+mclr_d39,0.0,MolCLR
+mclr_d47,0.0,MolCLR
+mclr_d449,0.0,MolCLR
+mclr_d447,0.0,MolCLR
+mclr_d446,0.0,MolCLR
+mclr_d445,0.0,MolCLR
+mclr_d444,0.0,MolCLR
+mclr_d441,0.0,MolCLR
+mclr_d440,0.0,MolCLR
+mclr_d244,0.0,MolCLR
+mclr_d438,0.0,MolCLR
+mclr_d437,0.0,MolCLR
+mclr_d435,0.0,MolCLR
+mclr_d434,0.0,MolCLR
+mclr_d433,0.0,MolCLR
+mclr_d432,0.0,MolCLR
+mclr_d431,0.0,MolCLR
+mclr_d430,0.0,MolCLR
+mclr_d439,0.0,MolCLR
+mclr_d468,0.0,MolCLR
+mclr_d467,0.0,MolCLR
+mclr_d466,0.0,MolCLR
+mclr_d464,0.0,MolCLR
+mclr_d462,0.0,MolCLR
+mclr_d461,0.0,MolCLR
+mclr_d460,0.0,MolCLR
+mclr_d450,0.0,MolCLR
+mclr_d458,0.0,MolCLR
+mclr_d457,0.0,MolCLR
+mclr_d456,0.0,MolCLR
+mclr_d455,0.0,MolCLR
+mclr_d454,0.0,MolCLR
+mclr_d453,0.0,MolCLR
+mclr_d452,0.0,MolCLR
+mclr_d451,0.0,MolCLR
+mclr_d459,0.0,MolCLR
+mclr_d411,0.0,MolCLR
+mclr_d409,0.0,MolCLR
+mclr_d408,0.0,MolCLR
+mclr_d407,0.0,MolCLR
+mclr_d406,0.0,MolCLR
+mclr_d405,0.0,MolCLR
+mclr_d404,0.0,MolCLR
+mclr_d429,0.0,MolCLR
+mclr_d402,0.0,MolCLR
+mclr_d401,0.0,MolCLR
+mclr_d400,0.0,MolCLR
+mclr_d399,0.0,MolCLR
+mclr_d398,0.0,MolCLR
+mclr_d397,0.0,MolCLR
+mclr_d396,0.0,MolCLR
+mclr_d395,0.0,MolCLR
+mclr_d403,0.0,MolCLR
+mclr_d428,0.0,MolCLR
+mclr_d427,0.0,MolCLR
+mclr_d426,0.0,MolCLR
+mclr_d425,0.0,MolCLR
+mclr_d424,0.0,MolCLR
+mclr_d423,0.0,MolCLR
+mclr_d422,0.0,MolCLR
+mclr_d412,0.0,MolCLR
+mclr_d420,0.0,MolCLR
+mclr_d419,0.0,MolCLR
+mclr_d418,0.0,MolCLR
+mclr_d417,0.0,MolCLR
+mclr_d416,0.0,MolCLR
+mclr_d415,0.0,MolCLR
+mclr_d414,0.0,MolCLR
+mclr_d413,0.0,MolCLR
+mclr_d421,0.0,MolCLR
+cell__HepG2,0.0,Cell line
+cell__HeLa,0.0,Cell line
+cell__HT1080,0.0,Cell line
+cell__HGC-27,0.0,Cell line
+cell__HEK293,0.0,Cell line
+cell__H1975,0.0,Cell line
+cell__H1792_SMARCA4-WT,0.0,Cell line
+mclr_d469,0.0,MolCLR
+cell__BT474,0.0,Cell line
+cell__AsPC-1,0.0,Cell line
+cell__A549,0.0,Cell line
+cell__A2780,0.0,Cell line
+cell__293T,0.0,Cell line
+mclr_d511,0.0,MolCLR
+mclr_d510,0.0,MolCLR
+mclr_d509,0.0,MolCLR
+cell__other,0.0,Cell line
+cell__U251,0.0,Cell line
+cell__STAT3_HiBiT_KI_HeLa,0.0,Cell line
+cell__SKNO1,0.0,Cell line
+cell__SH-SY5Y,0.0,Cell line
+cell__PC3-S1,0.0,Cell line
+cell__NCI-H358,0.0,Cell line
+cell__NAMALWA,0.0,Cell line
+cell__JeKo-1,0.0,Cell line
+cell__MV4-11_AURKB-HiBiT,0.0,Cell line
+cell__MV4-11_(WDR5-HiBiT),0.0,Cell line
+cell__MV-4-11,0.0,Cell line
+poi_esm2_d1,0.0,POI ESM-2
+cell__LNCaP_(AR_T878A),0.0,Cell line
+cell__KOPT-K1,0.0,Cell line
+cell__KATO_III,0.0,Cell line
+cell__Jurkat,0.0,Cell line
+poi_esm2_d0,0.0,POI ESM-2
+mclr_d489,0.0,MolCLR
+mclr_d488,0.0,MolCLR
+mclr_d487,0.0,MolCLR
+mclr_d485,0.0,MolCLR
+mclr_d484,0.0,MolCLR
+mclr_d483,0.0,MolCLR
+mclr_d482,0.0,MolCLR
+mclr_d508,0.0,MolCLR
+mclr_d480,0.0,MolCLR
+mclr_d478,0.0,MolCLR
+mclr_d477,0.0,MolCLR
+mclr_d474,0.0,MolCLR
+mclr_d473,0.0,MolCLR
+mclr_d472,0.0,MolCLR
+mclr_d471,0.0,MolCLR
+mclr_d470,0.0,MolCLR
+mclr_d481,0.0,MolCLR
+mclr_d507,0.0,MolCLR
+mclr_d506,0.0,MolCLR
+mclr_d505,0.0,MolCLR
+mclr_d504,0.0,MolCLR
+mclr_d503,0.0,MolCLR
+mclr_d502,0.0,MolCLR
+mclr_d501,0.0,MolCLR
+mclr_d490,0.0,MolCLR
+mclr_d499,0.0,MolCLR
+mclr_d498,0.0,MolCLR
+mclr_d497,0.0,MolCLR
+mclr_d496,0.0,MolCLR
+mclr_d495,0.0,MolCLR
+mclr_d494,0.0,MolCLR
+mclr_d493,0.0,MolCLR
+mclr_d491,0.0,MolCLR
+mclr_d500,0.0,MolCLR
+mclr_d300,0.0,MolCLR
+mclr_d299,0.0,MolCLR
+mclr_d298,0.0,MolCLR
+mclr_d297,0.0,MolCLR
+mclr_d296,0.0,MolCLR
+mclr_d295,0.0,MolCLR
+mclr_d294,0.0,MolCLR
+mclr_d394,0.0,MolCLR
+mclr_d292,0.0,MolCLR
+mclr_d291,0.0,MolCLR
+mclr_d290,0.0,MolCLR
+mclr_d289,0.0,MolCLR
+mclr_d288,0.0,MolCLR
+mclr_d287,0.0,MolCLR
+mclr_d286,0.0,MolCLR
+mclr_d285,0.0,MolCLR
+mclr_d293,0.0,MolCLR
+mclr_d317,0.0,MolCLR
+mclr_d316,0.0,MolCLR
+mclr_d315,0.0,MolCLR
+mclr_d314,0.0,MolCLR
+mclr_d313,0.0,MolCLR
+mclr_d312,0.0,MolCLR
+mclr_d311,0.0,MolCLR
+mclr_d301,0.0,MolCLR
+mclr_d309,0.0,MolCLR
+mclr_d308,0.0,MolCLR
+mclr_d307,0.0,MolCLR
+mclr_d306,0.0,MolCLR
+mclr_d305,0.0,MolCLR
+mclr_d304,0.0,MolCLR
+mclr_d303,0.0,MolCLR
+mclr_d302,0.0,MolCLR
+mclr_d310,0.0,MolCLR
+mclr_d262,0.0,MolCLR
+mclr_d261,0.0,MolCLR
+mclr_d259,0.0,MolCLR
+mclr_d258,0.0,MolCLR
+mclr_d257,0.0,MolCLR
+mclr_d256,0.0,MolCLR
+mclr_d254,0.0,MolCLR
+mclr_d284,0.0,MolCLR
+mclr_d252,0.0,MolCLR
+mclr_d251,0.0,MolCLR
+mclr_d250,0.0,MolCLR
+mclr_d249,0.0,MolCLR
+mclr_d248,0.0,MolCLR
+mclr_d247,0.0,MolCLR
+mclr_d246,0.0,MolCLR
+mclr_d245,0.0,MolCLR
+mclr_d253,0.0,MolCLR
+mclr_d283,0.0,MolCLR
+mclr_d281,0.0,MolCLR
+mclr_d280,0.0,MolCLR
+mclr_d279,0.0,MolCLR
+mclr_d276,0.0,MolCLR
+mclr_d274,0.0,MolCLR
+mclr_d273,0.0,MolCLR
+mclr_d263,0.0,MolCLR
+mclr_d271,0.0,MolCLR
+mclr_d270,0.0,MolCLR
+mclr_d269,0.0,MolCLR
+mclr_d268,0.0,MolCLR
+mclr_d267,0.0,MolCLR
+mclr_d266,0.0,MolCLR
+mclr_d265,0.0,MolCLR
+mclr_d264,0.0,MolCLR
+mclr_d272,0.0,MolCLR
+mclr_d373,0.0,MolCLR
+mclr_d372,0.0,MolCLR
+mclr_d371,0.0,MolCLR
+mclr_d370,0.0,MolCLR
+mclr_d369,0.0,MolCLR
+mclr_d368,0.0,MolCLR
+mclr_d367,0.0,MolCLR
+mclr_d318,0.0,MolCLR
+mclr_d363,0.0,MolCLR
+mclr_d362,0.0,MolCLR
+mclr_d361,0.0,MolCLR
+mclr_d360,0.0,MolCLR
+mclr_d359,0.0,MolCLR
+mclr_d358,0.0,MolCLR
+mclr_d357,0.0,MolCLR
+mclr_d355,0.0,MolCLR
+mclr_d366,0.0,MolCLR
+mclr_d393,0.0,MolCLR
+mclr_d392,0.0,MolCLR
+mclr_d391,0.0,MolCLR
+mclr_d390,0.0,MolCLR
+mclr_d388,0.0,MolCLR
+mclr_d387,0.0,MolCLR
+mclr_d386,0.0,MolCLR
+mclr_d374,0.0,MolCLR
+mclr_d384,0.0,MolCLR
+mclr_d382,0.0,MolCLR
+mclr_d381,0.0,MolCLR
+mclr_d380,0.0,MolCLR
+mclr_d379,0.0,MolCLR
+mclr_d378,0.0,MolCLR
+mclr_d376,0.0,MolCLR
+mclr_d375,0.0,MolCLR
+mclr_d385,0.0,MolCLR
+mclr_d336,0.0,MolCLR
+mclr_d335,0.0,MolCLR
+mclr_d334,0.0,MolCLR
+mclr_d333,0.0,MolCLR
+mclr_d332,0.0,MolCLR
+mclr_d329,0.0,MolCLR
+mclr_d328,0.0,MolCLR
+mclr_d354,0.0,MolCLR
+mclr_d326,0.0,MolCLR
+mclr_d325,0.0,MolCLR
+mclr_d324,0.0,MolCLR
+mclr_d323,0.0,MolCLR
+mclr_d322,0.0,MolCLR
+mclr_d321,0.0,MolCLR
+mclr_d320,0.0,MolCLR
+mclr_d319,0.0,MolCLR
+mclr_d327,0.0,MolCLR
+mclr_d353,0.0,MolCLR
+mclr_d352,0.0,MolCLR
+mclr_d351,0.0,MolCLR
+mclr_d350,0.0,MolCLR
+mclr_d349,0.0,MolCLR
+mclr_d348,0.0,MolCLR
+mclr_d347,0.0,MolCLR
+mclr_d337,0.0,MolCLR
+mclr_d345,0.0,MolCLR
+mclr_d344,0.0,MolCLR
+mclr_d343,0.0,MolCLR
+mclr_d342,0.0,MolCLR
+mclr_d341,0.0,MolCLR
+mclr_d340,0.0,MolCLR
+mclr_d339,0.0,MolCLR
+mclr_d338,0.0,MolCLR
+mclr_d346,0.0,MolCLR
+cb_an_d331,0.0,Anchor ChemBERTa
+cb_an_d332,0.0,Anchor ChemBERTa
+cb_an_d333,0.0,Anchor ChemBERTa
+cb_an_d334,0.0,Anchor ChemBERTa
+cb_an_d335,0.0,Anchor ChemBERTa
+cb_an_d336,0.0,Anchor ChemBERTa
+cb_an_d337,0.0,Anchor ChemBERTa
+cb_an_d338,0.0,Anchor ChemBERTa
+cb_an_d339,0.0,Anchor ChemBERTa
+cb_an_d340,0.0,Anchor ChemBERTa
+cb_an_d341,0.0,Anchor ChemBERTa
+cb_an_d342,0.0,Anchor ChemBERTa
+cb_an_d343,0.0,Anchor ChemBERTa
+cb_an_d344,0.0,Anchor ChemBERTa
+cb_an_d346,0.0,Anchor ChemBERTa
+cb_an_d730,0.0,Anchor ChemBERTa
+cb_an_d363,0.0,Anchor ChemBERTa
+cb_an_d362,0.0,Anchor ChemBERTa
+cb_an_d361,0.0,Anchor ChemBERTa
+cb_an_d360,0.0,Anchor ChemBERTa
+cb_an_d359,0.0,Anchor ChemBERTa
+cb_an_d358,0.0,Anchor ChemBERTa
+cb_an_d357,0.0,Anchor ChemBERTa
+cb_an_d347,0.0,Anchor ChemBERTa
+cb_an_d355,0.0,Anchor ChemBERTa
+cb_an_d354,0.0,Anchor ChemBERTa
+cb_an_d353,0.0,Anchor ChemBERTa
+cb_an_d352,0.0,Anchor ChemBERTa
+cb_an_d351,0.0,Anchor ChemBERTa
+cb_an_d350,0.0,Anchor ChemBERTa
+cb_an_d349,0.0,Anchor ChemBERTa
+cb_an_d348,0.0,Anchor ChemBERTa
+cb_an_d356,0.0,Anchor ChemBERTa
+cb_an_d312,0.0,Anchor ChemBERTa
+cb_an_d311,0.0,Anchor ChemBERTa
+cb_an_d310,0.0,Anchor ChemBERTa
+cb_an_d308,0.0,Anchor ChemBERTa
+cb_an_d307,0.0,Anchor ChemBERTa
+cb_an_d306,0.0,Anchor ChemBERTa
+cb_an_d305,0.0,Anchor ChemBERTa
+cb_an_d330,0.0,Anchor ChemBERTa
+cb_an_d303,0.0,Anchor ChemBERTa
+cb_an_d302,0.0,Anchor ChemBERTa
+cb_an_d301,0.0,Anchor ChemBERTa
+cb_an_d300,0.0,Anchor ChemBERTa
+cb_an_d299,0.0,Anchor ChemBERTa
+cb_an_d298,0.0,Anchor ChemBERTa
+cb_an_d296,0.0,Anchor ChemBERTa
+cb_an_d295,0.0,Anchor ChemBERTa
+cb_an_d304,0.0,Anchor ChemBERTa
+cb_an_d329,0.0,Anchor ChemBERTa
+cb_an_d328,0.0,Anchor ChemBERTa
+cb_an_d327,0.0,Anchor ChemBERTa
+cb_an_d326,0.0,Anchor ChemBERTa
+cb_an_d325,0.0,Anchor ChemBERTa
+cb_an_d324,0.0,Anchor ChemBERTa
+cb_an_d323,0.0,Anchor ChemBERTa
+cb_an_d313,0.0,Anchor ChemBERTa
+cb_an_d321,0.0,Anchor ChemBERTa
+cb_an_d320,0.0,Anchor ChemBERTa
+cb_an_d319,0.0,Anchor ChemBERTa
+cb_an_d318,0.0,Anchor ChemBERTa
+cb_an_d317,0.0,Anchor ChemBERTa
+cb_an_d316,0.0,Anchor ChemBERTa
+cb_an_d315,0.0,Anchor ChemBERTa
+cb_an_d314,0.0,Anchor ChemBERTa
+cb_an_d322,0.0,Anchor ChemBERTa
+cb_an_d416,0.0,Anchor ChemBERTa
+cb_an_d415,0.0,Anchor ChemBERTa
+cb_an_d414,0.0,Anchor ChemBERTa
+cb_an_d413,0.0,Anchor ChemBERTa
+cb_an_d412,0.0,Anchor ChemBERTa
+cb_an_d411,0.0,Anchor ChemBERTa
+cb_an_d410,0.0,Anchor ChemBERTa
+cb_an_d364,0.0,Anchor ChemBERTa
+cb_an_d408,0.0,Anchor ChemBERTa
+cb_an_d407,0.0,Anchor ChemBERTa
+cb_an_d406,0.0,Anchor ChemBERTa
+cb_an_d405,0.0,Anchor ChemBERTa
+cb_an_d404,0.0,Anchor ChemBERTa
+cb_an_d403,0.0,Anchor ChemBERTa
+cb_an_d402,0.0,Anchor ChemBERTa
+cb_an_d401,0.0,Anchor ChemBERTa
+cb_an_d409,0.0,Anchor ChemBERTa
+cb_an_d434,0.0,Anchor ChemBERTa
+cb_an_d433,0.0,Anchor ChemBERTa
+cb_an_d431,0.0,Anchor ChemBERTa
+cb_an_d430,0.0,Anchor ChemBERTa
+cb_an_d429,0.0,Anchor ChemBERTa
+cb_an_d428,0.0,Anchor ChemBERTa
+cb_an_d427,0.0,Anchor ChemBERTa
+cb_an_d417,0.0,Anchor ChemBERTa
+cb_an_d425,0.0,Anchor ChemBERTa
+cb_an_d424,0.0,Anchor ChemBERTa
+cb_an_d423,0.0,Anchor ChemBERTa
+cb_an_d422,0.0,Anchor ChemBERTa
+cb_an_d421,0.0,Anchor ChemBERTa
+cb_an_d420,0.0,Anchor ChemBERTa
+cb_an_d419,0.0,Anchor ChemBERTa
+cb_an_d418,0.0,Anchor ChemBERTa
+cb_an_d426,0.0,Anchor ChemBERTa
+cb_an_d380,0.0,Anchor ChemBERTa
+cb_an_d379,0.0,Anchor ChemBERTa
+cb_an_d378,0.0,Anchor ChemBERTa
+cb_an_d377,0.0,Anchor ChemBERTa
+cb_an_d376,0.0,Anchor ChemBERTa
+cb_an_d375,0.0,Anchor ChemBERTa
+cb_an_d374,0.0,Anchor ChemBERTa
+cb_an_d400,0.0,Anchor ChemBERTa
+cb_an_d372,0.0,Anchor ChemBERTa
+cb_an_d371,0.0,Anchor ChemBERTa
+cb_an_d370,0.0,Anchor ChemBERTa
+cb_an_d369,0.0,Anchor ChemBERTa
+cb_an_d368,0.0,Anchor ChemBERTa
+cb_an_d367,0.0,Anchor ChemBERTa
+cb_an_d366,0.0,Anchor ChemBERTa
+cb_an_d365,0.0,Anchor ChemBERTa
+cb_an_d373,0.0,Anchor ChemBERTa
+cb_an_d399,0.0,Anchor ChemBERTa
+cb_an_d398,0.0,Anchor ChemBERTa
+cb_an_d397,0.0,Anchor ChemBERTa
+cb_an_d396,0.0,Anchor ChemBERTa
+cb_an_d395,0.0,Anchor ChemBERTa
+cb_an_d394,0.0,Anchor ChemBERTa
+cb_an_d393,0.0,Anchor ChemBERTa
+cb_an_d381,0.0,Anchor ChemBERTa
+cb_an_d391,0.0,Anchor ChemBERTa
+cb_an_d390,0.0,Anchor ChemBERTa
+cb_an_d389,0.0,Anchor ChemBERTa
+cb_an_d388,0.0,Anchor ChemBERTa
+cb_an_d387,0.0,Anchor ChemBERTa
+cb_an_d386,0.0,Anchor ChemBERTa
+cb_an_d384,0.0,Anchor ChemBERTa
+cb_an_d382,0.0,Anchor ChemBERTa
+cb_an_d392,0.0,Anchor ChemBERTa
+cb_an_d203,0.0,Anchor ChemBERTa
+cb_an_d202,0.0,Anchor ChemBERTa
+cb_an_d201,0.0,Anchor ChemBERTa
+cb_an_d199,0.0,Anchor ChemBERTa
+cb_an_d198,0.0,Anchor ChemBERTa
+cb_an_d197,0.0,Anchor ChemBERTa
+cb_an_d196,0.0,Anchor ChemBERTa
+cb_an_d294,0.0,Anchor ChemBERTa
+cb_an_d194,0.0,Anchor ChemBERTa
+cb_an_d193,0.0,Anchor ChemBERTa
+cb_an_d192,0.0,Anchor ChemBERTa
+cb_an_d191,0.0,Anchor ChemBERTa
+cb_an_d190,0.0,Anchor ChemBERTa
+cb_an_d189,0.0,Anchor ChemBERTa
+cb_an_d188,0.0,Anchor ChemBERTa
+cb_an_d187,0.0,Anchor ChemBERTa
+cb_an_d195,0.0,Anchor ChemBERTa
+cb_an_d221,0.0,Anchor ChemBERTa
+cb_an_d220,0.0,Anchor ChemBERTa
+cb_an_d219,0.0,Anchor ChemBERTa
+cb_an_d218,0.0,Anchor ChemBERTa
+cb_an_d217,0.0,Anchor ChemBERTa
+cb_an_d216,0.0,Anchor ChemBERTa
+cb_an_d215,0.0,Anchor ChemBERTa
+cb_an_d204,0.0,Anchor ChemBERTa
+cb_an_d213,0.0,Anchor ChemBERTa
+cb_an_d212,0.0,Anchor ChemBERTa
+cb_an_d211,0.0,Anchor ChemBERTa
+cb_an_d210,0.0,Anchor ChemBERTa
+cb_an_d209,0.0,Anchor ChemBERTa
+cb_an_d208,0.0,Anchor ChemBERTa
+cb_an_d207,0.0,Anchor ChemBERTa
+cb_an_d206,0.0,Anchor ChemBERTa
+cb_an_d214,0.0,Anchor ChemBERTa
+cb_an_d165,0.0,Anchor ChemBERTa
+cb_an_d164,0.0,Anchor ChemBERTa
+cb_an_d163,0.0,Anchor ChemBERTa
+cb_an_d162,0.0,Anchor ChemBERTa
+cb_an_d161,0.0,Anchor ChemBERTa
+cb_an_d160,0.0,Anchor ChemBERTa
+cb_an_d159,0.0,Anchor ChemBERTa
+cb_an_d186,0.0,Anchor ChemBERTa
+cb_an_d157,0.0,Anchor ChemBERTa
+cb_an_d156,0.0,Anchor ChemBERTa
+cb_an_d154,0.0,Anchor ChemBERTa
+cb_an_d153,0.0,Anchor ChemBERTa
+cb_an_d152,0.0,Anchor ChemBERTa
+cb_an_d151,0.0,Anchor ChemBERTa
+cb_an_d150,0.0,Anchor ChemBERTa
+cb_an_d149,0.0,Anchor ChemBERTa
+cb_an_d158,0.0,Anchor ChemBERTa
+cb_an_d185,0.0,Anchor ChemBERTa
+cb_an_d184,0.0,Anchor ChemBERTa
+cb_an_d183,0.0,Anchor ChemBERTa
+cb_an_d182,0.0,Anchor ChemBERTa
+cb_an_d181,0.0,Anchor ChemBERTa
+cb_an_d180,0.0,Anchor ChemBERTa
+cb_an_d179,0.0,Anchor ChemBERTa
+cb_an_d166,0.0,Anchor ChemBERTa
+cb_an_d177,0.0,Anchor ChemBERTa
+cb_an_d176,0.0,Anchor ChemBERTa
+cb_an_d175,0.0,Anchor ChemBERTa
+cb_an_d174,0.0,Anchor ChemBERTa
+cb_an_d172,0.0,Anchor ChemBERTa
+cb_an_d170,0.0,Anchor ChemBERTa
+cb_an_d169,0.0,Anchor ChemBERTa
+cb_an_d168,0.0,Anchor ChemBERTa
+cb_an_d178,0.0,Anchor ChemBERTa
+cb_an_d275,0.0,Anchor ChemBERTa
+cb_an_d274,0.0,Anchor ChemBERTa
+cb_an_d273,0.0,Anchor ChemBERTa
+cb_an_d272,0.0,Anchor ChemBERTa
+cb_an_d271,0.0,Anchor ChemBERTa
+cb_an_d270,0.0,Anchor ChemBERTa
+cb_an_d269,0.0,Anchor ChemBERTa
+cb_an_d222,0.0,Anchor ChemBERTa
+cb_an_d267,0.0,Anchor ChemBERTa
+cb_an_d266,0.0,Anchor ChemBERTa
+cb_an_d265,0.0,Anchor ChemBERTa
+cb_an_d264,0.0,Anchor ChemBERTa
+cb_an_d263,0.0,Anchor ChemBERTa
+cb_an_d262,0.0,Anchor ChemBERTa
+cb_an_d261,0.0,Anchor ChemBERTa
+cb_an_d260,0.0,Anchor ChemBERTa
+cb_an_d268,0.0,Anchor ChemBERTa
+cb_an_d293,0.0,Anchor ChemBERTa
+cb_an_d292,0.0,Anchor ChemBERTa
+cb_an_d291,0.0,Anchor ChemBERTa
+cb_an_d290,0.0,Anchor ChemBERTa
+cb_an_d289,0.0,Anchor ChemBERTa
+cb_an_d288,0.0,Anchor ChemBERTa
+cb_an_d287,0.0,Anchor ChemBERTa
+cb_an_d277,0.0,Anchor ChemBERTa
+cb_an_d285,0.0,Anchor ChemBERTa
+cb_an_d284,0.0,Anchor ChemBERTa
+cb_an_d283,0.0,Anchor ChemBERTa
+cb_an_d282,0.0,Anchor ChemBERTa
+cb_an_d281,0.0,Anchor ChemBERTa
+cb_an_d280,0.0,Anchor ChemBERTa
+cb_an_d279,0.0,Anchor ChemBERTa
+cb_an_d278,0.0,Anchor ChemBERTa
+cb_an_d286,0.0,Anchor ChemBERTa
+cb_an_d239,0.0,Anchor ChemBERTa
+cb_an_d238,0.0,Anchor ChemBERTa
+cb_an_d236,0.0,Anchor ChemBERTa
+cb_an_d235,0.0,Anchor ChemBERTa
+cb_an_d234,0.0,Anchor ChemBERTa
+cb_an_d233,0.0,Anchor ChemBERTa
+cb_an_d232,0.0,Anchor ChemBERTa
+cb_an_d259,0.0,Anchor ChemBERTa
+cb_an_d230,0.0,Anchor ChemBERTa
+cb_an_d229,0.0,Anchor ChemBERTa
+cb_an_d228,0.0,Anchor ChemBERTa
+cb_an_d227,0.0,Anchor ChemBERTa
+cb_an_d226,0.0,Anchor ChemBERTa
+cb_an_d225,0.0,Anchor ChemBERTa
+cb_an_d224,0.0,Anchor ChemBERTa
+cb_an_d223,0.0,Anchor ChemBERTa
+cb_an_d231,0.0,Anchor ChemBERTa
+cb_an_d258,0.0,Anchor ChemBERTa
+cb_an_d257,0.0,Anchor ChemBERTa
+cb_an_d256,0.0,Anchor ChemBERTa
+cb_an_d255,0.0,Anchor ChemBERTa
+cb_an_d254,0.0,Anchor ChemBERTa
+cb_an_d253,0.0,Anchor ChemBERTa
+cb_an_d252,0.0,Anchor ChemBERTa
+cb_an_d240,0.0,Anchor ChemBERTa
+cb_an_d250,0.0,Anchor ChemBERTa
+cb_an_d249,0.0,Anchor ChemBERTa
+cb_an_d248,0.0,Anchor ChemBERTa
+cb_an_d247,0.0,Anchor ChemBERTa
+cb_an_d245,0.0,Anchor ChemBERTa
+cb_an_d244,0.0,Anchor ChemBERTa
+cb_an_d243,0.0,Anchor ChemBERTa
+cb_an_d241,0.0,Anchor ChemBERTa
+cb_an_d251,0.0,Anchor ChemBERTa
+cb_an_d636,0.0,Anchor ChemBERTa
+cb_an_d635,0.0,Anchor ChemBERTa
+cb_an_d634,0.0,Anchor ChemBERTa
+cb_an_d632,0.0,Anchor ChemBERTa
+cb_an_d631,0.0,Anchor ChemBERTa
+cb_an_d630,0.0,Anchor ChemBERTa
+cb_an_d628,0.0,Anchor ChemBERTa
+cb_an_d435,0.0,Anchor ChemBERTa
+cb_an_d626,0.0,Anchor ChemBERTa
+cb_an_d625,0.0,Anchor ChemBERTa
+cb_an_d624,0.0,Anchor ChemBERTa
+cb_an_d623,0.0,Anchor ChemBERTa
+cb_an_d622,0.0,Anchor ChemBERTa
+cb_an_d621,0.0,Anchor ChemBERTa
+cb_an_d620,0.0,Anchor ChemBERTa
+cb_an_d619,0.0,Anchor ChemBERTa
+cb_an_d627,0.0,Anchor ChemBERTa
+cb_an_d654,0.0,Anchor ChemBERTa
+cb_an_d653,0.0,Anchor ChemBERTa
+cb_an_d652,0.0,Anchor ChemBERTa
+cb_an_d651,0.0,Anchor ChemBERTa
+cb_an_d650,0.0,Anchor ChemBERTa
+cb_an_d649,0.0,Anchor ChemBERTa
+cb_an_d648,0.0,Anchor ChemBERTa
+cb_an_d637,0.0,Anchor ChemBERTa
+cb_an_d645,0.0,Anchor ChemBERTa
+cb_an_d644,0.0,Anchor ChemBERTa
+cb_an_d643,0.0,Anchor ChemBERTa
+cb_an_d642,0.0,Anchor ChemBERTa
+cb_an_d641,0.0,Anchor ChemBERTa
+cb_an_d640,0.0,Anchor ChemBERTa
+cb_an_d639,0.0,Anchor ChemBERTa
+cb_an_d638,0.0,Anchor ChemBERTa
+cb_an_d647,0.0,Anchor ChemBERTa
+cb_an_d598,0.0,Anchor ChemBERTa
+cb_an_d597,0.0,Anchor ChemBERTa
+cb_an_d596,0.0,Anchor ChemBERTa
+cb_an_d594,0.0,Anchor ChemBERTa
+cb_an_d593,0.0,Anchor ChemBERTa
+cb_an_d592,0.0,Anchor ChemBERTa
+cb_an_d591,0.0,Anchor ChemBERTa
+cb_an_d617,0.0,Anchor ChemBERTa
+cb_an_d589,0.0,Anchor ChemBERTa
+cb_an_d588,0.0,Anchor ChemBERTa
+cb_an_d587,0.0,Anchor ChemBERTa
+cb_an_d586,0.0,Anchor ChemBERTa
+cb_an_d585,0.0,Anchor ChemBERTa
+cb_an_d584,0.0,Anchor ChemBERTa
+cb_an_d583,0.0,Anchor ChemBERTa
+cb_an_d582,0.0,Anchor ChemBERTa
+cb_an_d590,0.0,Anchor ChemBERTa
+cb_an_d616,0.0,Anchor ChemBERTa
+cb_an_d615,0.0,Anchor ChemBERTa
+cb_an_d614,0.0,Anchor ChemBERTa
+cb_an_d613,0.0,Anchor ChemBERTa
+cb_an_d612,0.0,Anchor ChemBERTa
+cb_an_d611,0.0,Anchor ChemBERTa
+cb_an_d610,0.0,Anchor ChemBERTa
+cb_an_d599,0.0,Anchor ChemBERTa
+cb_an_d608,0.0,Anchor ChemBERTa
+cb_an_d606,0.0,Anchor ChemBERTa
+cb_an_d605,0.0,Anchor ChemBERTa
+cb_an_d604,0.0,Anchor ChemBERTa
+cb_an_d603,0.0,Anchor ChemBERTa
+cb_an_d602,0.0,Anchor ChemBERTa
+cb_an_d601,0.0,Anchor ChemBERTa
+cb_an_d600,0.0,Anchor ChemBERTa
+cb_an_d609,0.0,Anchor ChemBERTa
+cb_an_d712,0.0,Anchor ChemBERTa
+cb_an_d711,0.0,Anchor ChemBERTa
+cb_an_d710,0.0,Anchor ChemBERTa
+cb_an_d708,0.0,Anchor ChemBERTa
+cb_an_d707,0.0,Anchor ChemBERTa
+cb_an_d706,0.0,Anchor ChemBERTa
+cb_an_d705,0.0,Anchor ChemBERTa
+cb_an_d655,0.0,Anchor ChemBERTa
+cb_an_d703,0.0,Anchor ChemBERTa
+cb_an_d702,0.0,Anchor ChemBERTa
+cb_an_d701,0.0,Anchor ChemBERTa
+cb_an_d700,0.0,Anchor ChemBERTa
+cb_an_d699,0.0,Anchor ChemBERTa
+cb_an_d697,0.0,Anchor ChemBERTa
+cb_an_d696,0.0,Anchor ChemBERTa
+cb_an_d694,0.0,Anchor ChemBERTa
+cb_an_d704,0.0,Anchor ChemBERTa
+cb_an_d729,0.0,Anchor ChemBERTa
+cb_an_d728,0.0,Anchor ChemBERTa
+cb_an_d727,0.0,Anchor ChemBERTa
+cb_an_d726,0.0,Anchor ChemBERTa
+cb_an_d725,0.0,Anchor ChemBERTa
+cb_an_d724,0.0,Anchor ChemBERTa
+cb_an_d723,0.0,Anchor ChemBERTa
+cb_an_d713,0.0,Anchor ChemBERTa
+cb_an_d721,0.0,Anchor ChemBERTa
+cb_an_d720,0.0,Anchor ChemBERTa
+cb_an_d719,0.0,Anchor ChemBERTa
+cb_an_d718,0.0,Anchor ChemBERTa
+cb_an_d717,0.0,Anchor ChemBERTa
+cb_an_d716,0.0,Anchor ChemBERTa
+cb_an_d715,0.0,Anchor ChemBERTa
+cb_an_d714,0.0,Anchor ChemBERTa
+cb_an_d722,0.0,Anchor ChemBERTa
+cb_an_d673,0.0,Anchor ChemBERTa
+cb_an_d671,0.0,Anchor ChemBERTa
+cb_an_d669,0.0,Anchor ChemBERTa
+cb_an_d668,0.0,Anchor ChemBERTa
+cb_an_d667,0.0,Anchor ChemBERTa
+cb_an_d666,0.0,Anchor ChemBERTa
+cb_an_d665,0.0,Anchor ChemBERTa
+cb_an_d693,0.0,Anchor ChemBERTa
+cb_an_d663,0.0,Anchor ChemBERTa
+cb_an_d662,0.0,Anchor ChemBERTa
+cb_an_d661,0.0,Anchor ChemBERTa
+cb_an_d660,0.0,Anchor ChemBERTa
+cb_an_d659,0.0,Anchor ChemBERTa
+cb_an_d658,0.0,Anchor ChemBERTa
+cb_an_d657,0.0,Anchor ChemBERTa
+cb_an_d656,0.0,Anchor ChemBERTa
+cb_an_d664,0.0,Anchor ChemBERTa
+cb_an_d692,0.0,Anchor ChemBERTa
+cb_an_d691,0.0,Anchor ChemBERTa
+cb_an_d689,0.0,Anchor ChemBERTa
+cb_an_d688,0.0,Anchor ChemBERTa
+cb_an_d687,0.0,Anchor ChemBERTa
+cb_an_d686,0.0,Anchor ChemBERTa
+cb_an_d685,0.0,Anchor ChemBERTa
+cb_an_d674,0.0,Anchor ChemBERTa
+cb_an_d683,0.0,Anchor ChemBERTa
+cb_an_d682,0.0,Anchor ChemBERTa
+cb_an_d680,0.0,Anchor ChemBERTa
+cb_an_d679,0.0,Anchor ChemBERTa
+cb_an_d678,0.0,Anchor ChemBERTa
+cb_an_d677,0.0,Anchor ChemBERTa
+cb_an_d676,0.0,Anchor ChemBERTa
+cb_an_d675,0.0,Anchor ChemBERTa
+cb_an_d684,0.0,Anchor ChemBERTa
+cb_an_d490,0.0,Anchor ChemBERTa
+cb_an_d489,0.0,Anchor ChemBERTa
+cb_an_d488,0.0,Anchor ChemBERTa
+cb_an_d487,0.0,Anchor ChemBERTa
+cb_an_d486,0.0,Anchor ChemBERTa
+cb_an_d485,0.0,Anchor ChemBERTa
+cb_an_d484,0.0,Anchor ChemBERTa
+cb_an_d580,0.0,Anchor ChemBERTa
+cb_an_d482,0.0,Anchor ChemBERTa
+cb_an_d481,0.0,Anchor ChemBERTa
+cb_an_d480,0.0,Anchor ChemBERTa
+cb_an_d479,0.0,Anchor ChemBERTa
+cb_an_d478,0.0,Anchor ChemBERTa
+cb_an_d475,0.0,Anchor ChemBERTa
+cb_an_d472,0.0,Anchor ChemBERTa
+cb_an_d471,0.0,Anchor ChemBERTa
+cb_an_d483,0.0,Anchor ChemBERTa
+cb_an_d509,0.0,Anchor ChemBERTa
+cb_an_d508,0.0,Anchor ChemBERTa
+cb_an_d506,0.0,Anchor ChemBERTa
+cb_an_d505,0.0,Anchor ChemBERTa
+cb_an_d504,0.0,Anchor ChemBERTa
+cb_an_d503,0.0,Anchor ChemBERTa
+cb_an_d502,0.0,Anchor ChemBERTa
+cb_an_d491,0.0,Anchor ChemBERTa
+cb_an_d500,0.0,Anchor ChemBERTa
+cb_an_d499,0.0,Anchor ChemBERTa
+cb_an_d498,0.0,Anchor ChemBERTa
+cb_an_d497,0.0,Anchor ChemBERTa
+cb_an_d496,0.0,Anchor ChemBERTa
+cb_an_d495,0.0,Anchor ChemBERTa
+cb_an_d494,0.0,Anchor ChemBERTa
+cb_an_d493,0.0,Anchor ChemBERTa
+cb_an_d501,0.0,Anchor ChemBERTa
+cb_an_d452,0.0,Anchor ChemBERTa
+cb_an_d451,0.0,Anchor ChemBERTa
+cb_an_d450,0.0,Anchor ChemBERTa
+cb_an_d449,0.0,Anchor ChemBERTa
+cb_an_d448,0.0,Anchor ChemBERTa
+cb_an_d447,0.0,Anchor ChemBERTa
+cb_an_d446,0.0,Anchor ChemBERTa
+cb_an_d470,0.0,Anchor ChemBERTa
+cb_an_d444,0.0,Anchor ChemBERTa
+cb_an_d443,0.0,Anchor ChemBERTa
+cb_an_d442,0.0,Anchor ChemBERTa
+cb_an_d441,0.0,Anchor ChemBERTa
+cb_an_d440,0.0,Anchor ChemBERTa
+cb_an_d439,0.0,Anchor ChemBERTa
+cb_an_d438,0.0,Anchor ChemBERTa
+cb_an_d436,0.0,Anchor ChemBERTa
+cb_an_d445,0.0,Anchor ChemBERTa
+cb_an_d469,0.0,Anchor ChemBERTa
+cb_an_d468,0.0,Anchor ChemBERTa
+cb_an_d467,0.0,Anchor ChemBERTa
+cb_an_d466,0.0,Anchor ChemBERTa
+cb_an_d465,0.0,Anchor ChemBERTa
+cb_an_d464,0.0,Anchor ChemBERTa
+cb_an_d463,0.0,Anchor ChemBERTa
+cb_an_d453,0.0,Anchor ChemBERTa
+cb_an_d461,0.0,Anchor ChemBERTa
+cb_an_d460,0.0,Anchor ChemBERTa
+cb_an_d459,0.0,Anchor ChemBERTa
+cb_an_d458,0.0,Anchor ChemBERTa
+cb_an_d457,0.0,Anchor ChemBERTa
+cb_an_d456,0.0,Anchor ChemBERTa
+cb_an_d455,0.0,Anchor ChemBERTa
+cb_an_d454,0.0,Anchor ChemBERTa
+cb_an_d462,0.0,Anchor ChemBERTa
+cb_an_d561,0.0,Anchor ChemBERTa
+cb_an_d560,0.0,Anchor ChemBERTa
+cb_an_d559,0.0,Anchor ChemBERTa
+cb_an_d558,0.0,Anchor ChemBERTa
+cb_an_d557,0.0,Anchor ChemBERTa
+cb_an_d556,0.0,Anchor ChemBERTa
+cb_an_d555,0.0,Anchor ChemBERTa
+cb_an_d510,0.0,Anchor ChemBERTa
+cb_an_d553,0.0,Anchor ChemBERTa
+cb_an_d552,0.0,Anchor ChemBERTa
+cb_an_d551,0.0,Anchor ChemBERTa
+cb_an_d550,0.0,Anchor ChemBERTa
+cb_an_d549,0.0,Anchor ChemBERTa
+cb_an_d548,0.0,Anchor ChemBERTa
+cb_an_d547,0.0,Anchor ChemBERTa
+cb_an_d546,0.0,Anchor ChemBERTa
+cb_an_d554,0.0,Anchor ChemBERTa
+cb_an_d579,0.0,Anchor ChemBERTa
+cb_an_d578,0.0,Anchor ChemBERTa
+cb_an_d577,0.0,Anchor ChemBERTa
+cb_an_d576,0.0,Anchor ChemBERTa
+cb_an_d575,0.0,Anchor ChemBERTa
+cb_an_d574,0.0,Anchor ChemBERTa
+cb_an_d573,0.0,Anchor ChemBERTa
+cb_an_d562,0.0,Anchor ChemBERTa
+cb_an_d571,0.0,Anchor ChemBERTa
+cb_an_d570,0.0,Anchor ChemBERTa
+cb_an_d569,0.0,Anchor ChemBERTa
+cb_an_d568,0.0,Anchor ChemBERTa
+cb_an_d567,0.0,Anchor ChemBERTa
+cb_an_d566,0.0,Anchor ChemBERTa
+cb_an_d565,0.0,Anchor ChemBERTa
+cb_an_d563,0.0,Anchor ChemBERTa
+cb_an_d572,0.0,Anchor ChemBERTa
+cb_an_d526,0.0,Anchor ChemBERTa
+cb_an_d525,0.0,Anchor ChemBERTa
+cb_an_d524,0.0,Anchor ChemBERTa
+cb_an_d523,0.0,Anchor ChemBERTa
+cb_an_d522,0.0,Anchor ChemBERTa
+cb_an_d521,0.0,Anchor ChemBERTa
+cb_an_d520,0.0,Anchor ChemBERTa
+cb_an_d545,0.0,Anchor ChemBERTa
+cb_an_d518,0.0,Anchor ChemBERTa
+cb_an_d517,0.0,Anchor ChemBERTa
+cb_an_d516,0.0,Anchor ChemBERTa
+cb_an_d515,0.0,Anchor ChemBERTa
+cb_an_d514,0.0,Anchor ChemBERTa
+cb_an_d513,0.0,Anchor ChemBERTa
+cb_an_d512,0.0,Anchor ChemBERTa
+cb_an_d511,0.0,Anchor ChemBERTa
+cb_an_d519,0.0,Anchor ChemBERTa
+cb_an_d544,0.0,Anchor ChemBERTa
+cb_an_d543,0.0,Anchor ChemBERTa
+cb_an_d542,0.0,Anchor ChemBERTa
+cb_an_d541,0.0,Anchor ChemBERTa
+cb_an_d540,0.0,Anchor ChemBERTa
+cb_an_d539,0.0,Anchor ChemBERTa
+cb_an_d538,0.0,Anchor ChemBERTa
+cb_an_d527,0.0,Anchor ChemBERTa
+cb_an_d535,0.0,Anchor ChemBERTa
+cb_an_d534,0.0,Anchor ChemBERTa
+cb_an_d533,0.0,Anchor ChemBERTa
+cb_an_d532,0.0,Anchor ChemBERTa
+cb_an_d531,0.0,Anchor ChemBERTa
+cb_an_d530,0.0,Anchor ChemBERTa
+cb_an_d529,0.0,Anchor ChemBERTa
+cb_an_d528,0.0,Anchor ChemBERTa
+cb_an_d537,0.0,Anchor ChemBERTa
+poi_esm2_d834,0.0,POI ESM-2
+poi_esm2_d833,0.0,POI ESM-2
+poi_esm2_d832,0.0,POI ESM-2
+poi_esm2_d831,0.0,POI ESM-2
+poi_esm2_d830,0.0,POI ESM-2
+poi_esm2_d829,0.0,POI ESM-2
+poi_esm2_d828,0.0,POI ESM-2
+e3_esm2_d1066,0.0,E3 ESM-2
+poi_esm2_d826,0.0,POI ESM-2
+poi_esm2_d825,0.0,POI ESM-2
+poi_esm2_d824,0.0,POI ESM-2
+poi_esm2_d823,0.0,POI ESM-2
+poi_esm2_d821,0.0,POI ESM-2
+poi_esm2_d820,0.0,POI ESM-2
+poi_esm2_d819,0.0,POI ESM-2
+poi_esm2_d818,0.0,POI ESM-2
+poi_esm2_d827,0.0,POI ESM-2
+poi_esm2_d854,0.0,POI ESM-2
+poi_esm2_d853,0.0,POI ESM-2
+poi_esm2_d852,0.0,POI ESM-2
+poi_esm2_d851,0.0,POI ESM-2
+poi_esm2_d850,0.0,POI ESM-2
+poi_esm2_d849,0.0,POI ESM-2
+poi_esm2_d847,0.0,POI ESM-2
+poi_esm2_d846,0.0,POI ESM-2
+poi_esm2_d836,0.0,POI ESM-2
+poi_esm2_d844,0.0,POI ESM-2
+poi_esm2_d843,0.0,POI ESM-2
+poi_esm2_d842,0.0,POI ESM-2
+poi_esm2_d841,0.0,POI ESM-2
+poi_esm2_d840,0.0,POI ESM-2
+poi_esm2_d839,0.0,POI ESM-2
+poi_esm2_d838,0.0,POI ESM-2
+poi_esm2_d837,0.0,POI ESM-2
+poi_esm2_d845,0.0,POI ESM-2
+poi_esm2_d795,0.0,POI ESM-2
+poi_esm2_d794,0.0,POI ESM-2
+poi_esm2_d793,0.0,POI ESM-2
+poi_esm2_d790,0.0,POI ESM-2
+poi_esm2_d788,0.0,POI ESM-2
+poi_esm2_d787,0.0,POI ESM-2
+poi_esm2_d786,0.0,POI ESM-2
+poi_esm2_d785,0.0,POI ESM-2
+poi_esm2_d815,0.0,POI ESM-2
+poi_esm2_d783,0.0,POI ESM-2
+poi_esm2_d782,0.0,POI ESM-2
+poi_esm2_d781,0.0,POI ESM-2
+poi_esm2_d780,0.0,POI ESM-2
+poi_esm2_d779,0.0,POI ESM-2
+poi_esm2_d778,0.0,POI ESM-2
+poi_esm2_d777,0.0,POI ESM-2
+poi_esm2_d775,0.0,POI ESM-2
+poi_esm2_d784,0.0,POI ESM-2
+poi_esm2_d814,0.0,POI ESM-2
+poi_esm2_d813,0.0,POI ESM-2
+poi_esm2_d812,0.0,POI ESM-2
+poi_esm2_d811,0.0,POI ESM-2
+poi_esm2_d810,0.0,POI ESM-2
+poi_esm2_d809,0.0,POI ESM-2
+poi_esm2_d808,0.0,POI ESM-2
+poi_esm2_d807,0.0,POI ESM-2
+poi_esm2_d796,0.0,POI ESM-2
+poi_esm2_d805,0.0,POI ESM-2
+poi_esm2_d804,0.0,POI ESM-2
+poi_esm2_d803,0.0,POI ESM-2
+poi_esm2_d801,0.0,POI ESM-2
+poi_esm2_d800,0.0,POI ESM-2
+poi_esm2_d799,0.0,POI ESM-2
+poi_esm2_d798,0.0,POI ESM-2
+poi_esm2_d797,0.0,POI ESM-2
+poi_esm2_d806,0.0,POI ESM-2
+poi_esm2_d915,0.0,POI ESM-2
+poi_esm2_d914,0.0,POI ESM-2
+poi_esm2_d913,0.0,POI ESM-2
+poi_esm2_d912,0.0,POI ESM-2
+poi_esm2_d911,0.0,POI ESM-2
+poi_esm2_d910,0.0,POI ESM-2
+poi_esm2_d909,0.0,POI ESM-2
+poi_esm2_d908,0.0,POI ESM-2
+poi_esm2_d855,0.0,POI ESM-2
+poi_esm2_d906,0.0,POI ESM-2
+poi_esm2_d905,0.0,POI ESM-2
+poi_esm2_d903,0.0,POI ESM-2
+poi_esm2_d902,0.0,POI ESM-2
+poi_esm2_d901,0.0,POI ESM-2
+poi_esm2_d900,0.0,POI ESM-2
+poi_esm2_d899,0.0,POI ESM-2
+poi_esm2_d898,0.0,POI ESM-2
+poi_esm2_d907,0.0,POI ESM-2
+poi_esm2_d936,0.0,POI ESM-2
+poi_esm2_d935,0.0,POI ESM-2
+poi_esm2_d934,0.0,POI ESM-2
+poi_esm2_d933,0.0,POI ESM-2
+poi_esm2_d932,0.0,POI ESM-2
+poi_esm2_d931,0.0,POI ESM-2
+poi_esm2_d930,0.0,POI ESM-2
+poi_esm2_d929,0.0,POI ESM-2
+poi_esm2_d917,0.0,POI ESM-2
+poi_esm2_d927,0.0,POI ESM-2
+poi_esm2_d924,0.0,POI ESM-2
+poi_esm2_d923,0.0,POI ESM-2
+poi_esm2_d922,0.0,POI ESM-2
+poi_esm2_d921,0.0,POI ESM-2
+poi_esm2_d920,0.0,POI ESM-2
+poi_esm2_d919,0.0,POI ESM-2
+poi_esm2_d918,0.0,POI ESM-2
+poi_esm2_d928,0.0,POI ESM-2
+poi_esm2_d874,0.0,POI ESM-2
+poi_esm2_d873,0.0,POI ESM-2
+poi_esm2_d872,0.0,POI ESM-2
+poi_esm2_d871,0.0,POI ESM-2
+poi_esm2_d870,0.0,POI ESM-2
+poi_esm2_d868,0.0,POI ESM-2
+poi_esm2_d867,0.0,POI ESM-2
+poi_esm2_d866,0.0,POI ESM-2
+poi_esm2_d897,0.0,POI ESM-2
+poi_esm2_d863,0.0,POI ESM-2
+poi_esm2_d862,0.0,POI ESM-2
+poi_esm2_d861,0.0,POI ESM-2
+poi_esm2_d860,0.0,POI ESM-2
+poi_esm2_d859,0.0,POI ESM-2
+poi_esm2_d858,0.0,POI ESM-2
+poi_esm2_d857,0.0,POI ESM-2
+poi_esm2_d856,0.0,POI ESM-2
+poi_esm2_d865,0.0,POI ESM-2
+poi_esm2_d896,0.0,POI ESM-2
+poi_esm2_d895,0.0,POI ESM-2
+poi_esm2_d893,0.0,POI ESM-2
+poi_esm2_d891,0.0,POI ESM-2
+poi_esm2_d890,0.0,POI ESM-2
+poi_esm2_d888,0.0,POI ESM-2
+poi_esm2_d887,0.0,POI ESM-2
+poi_esm2_d886,0.0,POI ESM-2
+poi_esm2_d875,0.0,POI ESM-2
+poi_esm2_d883,0.0,POI ESM-2
+poi_esm2_d882,0.0,POI ESM-2
+poi_esm2_d881,0.0,POI ESM-2
+poi_esm2_d880,0.0,POI ESM-2
+poi_esm2_d879,0.0,POI ESM-2
+poi_esm2_d878,0.0,POI ESM-2
+poi_esm2_d877,0.0,POI ESM-2
+poi_esm2_d876,0.0,POI ESM-2
+poi_esm2_d884,0.0,POI ESM-2
+poi_esm2_d673,0.0,POI ESM-2
+poi_esm2_d672,0.0,POI ESM-2
+poi_esm2_d671,0.0,POI ESM-2
+poi_esm2_d670,0.0,POI ESM-2
+poi_esm2_d669,0.0,POI ESM-2
+poi_esm2_d668,0.0,POI ESM-2
+poi_esm2_d667,0.0,POI ESM-2
+poi_esm2_d774,0.0,POI ESM-2
+poi_esm2_d665,0.0,POI ESM-2
+poi_esm2_d664,0.0,POI ESM-2
+poi_esm2_d663,0.0,POI ESM-2
+poi_esm2_d661,0.0,POI ESM-2
+poi_esm2_d660,0.0,POI ESM-2
+poi_esm2_d659,0.0,POI ESM-2
+poi_esm2_d658,0.0,POI ESM-2
+poi_esm2_d657,0.0,POI ESM-2
+poi_esm2_d666,0.0,POI ESM-2
+poi_esm2_d695,0.0,POI ESM-2
+poi_esm2_d694,0.0,POI ESM-2
+poi_esm2_d693,0.0,POI ESM-2
+poi_esm2_d692,0.0,POI ESM-2
+poi_esm2_d691,0.0,POI ESM-2
+poi_esm2_d690,0.0,POI ESM-2
+poi_esm2_d689,0.0,POI ESM-2
+poi_esm2_d687,0.0,POI ESM-2
+poi_esm2_d675,0.0,POI ESM-2
+poi_esm2_d685,0.0,POI ESM-2
+poi_esm2_d683,0.0,POI ESM-2
+poi_esm2_d682,0.0,POI ESM-2
+poi_esm2_d681,0.0,POI ESM-2
+poi_esm2_d680,0.0,POI ESM-2
+poi_esm2_d679,0.0,POI ESM-2
+poi_esm2_d678,0.0,POI ESM-2
+poi_esm2_d677,0.0,POI ESM-2
+poi_esm2_d686,0.0,POI ESM-2
+poi_esm2_d636,0.0,POI ESM-2
+poi_esm2_d635,0.0,POI ESM-2
+poi_esm2_d634,0.0,POI ESM-2
+poi_esm2_d633,0.0,POI ESM-2
+poi_esm2_d632,0.0,POI ESM-2
+poi_esm2_d631,0.0,POI ESM-2
+poi_esm2_d630,0.0,POI ESM-2
+poi_esm2_d629,0.0,POI ESM-2
+poi_esm2_d656,0.0,POI ESM-2
+poi_esm2_d627,0.0,POI ESM-2
+poi_esm2_d626,0.0,POI ESM-2
+poi_esm2_d625,0.0,POI ESM-2
+poi_esm2_d624,0.0,POI ESM-2
+poi_esm2_d623,0.0,POI ESM-2
+poi_esm2_d622,0.0,POI ESM-2
+poi_esm2_d621,0.0,POI ESM-2
+poi_esm2_d620,0.0,POI ESM-2
+poi_esm2_d628,0.0,POI ESM-2
+poi_esm2_d655,0.0,POI ESM-2
+poi_esm2_d654,0.0,POI ESM-2
+poi_esm2_d653,0.0,POI ESM-2
+poi_esm2_d652,0.0,POI ESM-2
+poi_esm2_d651,0.0,POI ESM-2
+poi_esm2_d650,0.0,POI ESM-2
+poi_esm2_d648,0.0,POI ESM-2
+poi_esm2_d647,0.0,POI ESM-2
+poi_esm2_d637,0.0,POI ESM-2
+poi_esm2_d645,0.0,POI ESM-2
+poi_esm2_d644,0.0,POI ESM-2
+poi_esm2_d643,0.0,POI ESM-2
+poi_esm2_d642,0.0,POI ESM-2
+poi_esm2_d641,0.0,POI ESM-2
+poi_esm2_d640,0.0,POI ESM-2
+poi_esm2_d639,0.0,POI ESM-2
+poi_esm2_d638,0.0,POI ESM-2
+poi_esm2_d646,0.0,POI ESM-2
+poi_esm2_d754,0.0,POI ESM-2
+poi_esm2_d753,0.0,POI ESM-2
+poi_esm2_d752,0.0,POI ESM-2
+poi_esm2_d751,0.0,POI ESM-2
+poi_esm2_d750,0.0,POI ESM-2
+poi_esm2_d749,0.0,POI ESM-2
+poi_esm2_d748,0.0,POI ESM-2
+poi_esm2_d747,0.0,POI ESM-2
+poi_esm2_d696,0.0,POI ESM-2
+poi_esm2_d745,0.0,POI ESM-2
+poi_esm2_d744,0.0,POI ESM-2
+poi_esm2_d742,0.0,POI ESM-2
+poi_esm2_d741,0.0,POI ESM-2
+poi_esm2_d740,0.0,POI ESM-2
+poi_esm2_d739,0.0,POI ESM-2
+poi_esm2_d738,0.0,POI ESM-2
+poi_esm2_d737,0.0,POI ESM-2
+poi_esm2_d746,0.0,POI ESM-2
+poi_esm2_d773,0.0,POI ESM-2
+poi_esm2_d772,0.0,POI ESM-2
+poi_esm2_d770,0.0,POI ESM-2
+poi_esm2_d769,0.0,POI ESM-2
+poi_esm2_d768,0.0,POI ESM-2
+poi_esm2_d767,0.0,POI ESM-2
+poi_esm2_d766,0.0,POI ESM-2
+poi_esm2_d765,0.0,POI ESM-2
+poi_esm2_d755,0.0,POI ESM-2
+poi_esm2_d763,0.0,POI ESM-2
+poi_esm2_d762,0.0,POI ESM-2
+poi_esm2_d761,0.0,POI ESM-2
+poi_esm2_d760,0.0,POI ESM-2
+poi_esm2_d759,0.0,POI ESM-2
+poi_esm2_d758,0.0,POI ESM-2
+poi_esm2_d757,0.0,POI ESM-2
+poi_esm2_d756,0.0,POI ESM-2
+poi_esm2_d764,0.0,POI ESM-2
+poi_esm2_d715,0.0,POI ESM-2
+poi_esm2_d714,0.0,POI ESM-2
+poi_esm2_d713,0.0,POI ESM-2
+poi_esm2_d712,0.0,POI ESM-2
+poi_esm2_d711,0.0,POI ESM-2
+poi_esm2_d710,0.0,POI ESM-2
+poi_esm2_d708,0.0,POI ESM-2
+poi_esm2_d707,0.0,POI ESM-2
+poi_esm2_d736,0.0,POI ESM-2
+poi_esm2_d705,0.0,POI ESM-2
+poi_esm2_d704,0.0,POI ESM-2
+poi_esm2_d702,0.0,POI ESM-2
+poi_esm2_d701,0.0,POI ESM-2
+poi_esm2_d700,0.0,POI ESM-2
+poi_esm2_d699,0.0,POI ESM-2
+poi_esm2_d698,0.0,POI ESM-2
+poi_esm2_d697,0.0,POI ESM-2
+poi_esm2_d706,0.0,POI ESM-2
+poi_esm2_d735,0.0,POI ESM-2
+poi_esm2_d733,0.0,POI ESM-2
+poi_esm2_d732,0.0,POI ESM-2
+poi_esm2_d731,0.0,POI ESM-2
+poi_esm2_d730,0.0,POI ESM-2
+poi_esm2_d729,0.0,POI ESM-2
+poi_esm2_d728,0.0,POI ESM-2
+poi_esm2_d727,0.0,POI ESM-2
+poi_esm2_d717,0.0,POI ESM-2
+poi_esm2_d725,0.0,POI ESM-2
+poi_esm2_d724,0.0,POI ESM-2
+poi_esm2_d723,0.0,POI ESM-2
+poi_esm2_d722,0.0,POI ESM-2
+poi_esm2_d721,0.0,POI ESM-2
+poi_esm2_d720,0.0,POI ESM-2
+poi_esm2_d719,0.0,POI ESM-2
+poi_esm2_d718,0.0,POI ESM-2
+poi_esm2_d726,0.0,POI ESM-2
+poi_esm2_d1143,0.0,POI ESM-2
+poi_esm2_d1142,0.0,POI ESM-2
+poi_esm2_d1141,0.0,POI ESM-2
+poi_esm2_d1140,0.0,POI ESM-2
+poi_esm2_d1139,0.0,POI ESM-2
+poi_esm2_d1138,0.0,POI ESM-2
+poi_esm2_d1137,0.0,POI ESM-2
+poi_esm2_d937,0.0,POI ESM-2
+poi_esm2_d1135,0.0,POI ESM-2
+poi_esm2_d1134,0.0,POI ESM-2
+poi_esm2_d1133,0.0,POI ESM-2
+poi_esm2_d1132,0.0,POI ESM-2
+poi_esm2_d1131,0.0,POI ESM-2
+poi_esm2_d1130,0.0,POI ESM-2
+poi_esm2_d1129,0.0,POI ESM-2
+poi_esm2_d1128,0.0,POI ESM-2
+poi_esm2_d1136,0.0,POI ESM-2
+poi_esm2_d1163,0.0,POI ESM-2
+poi_esm2_d1162,0.0,POI ESM-2
+poi_esm2_d1161,0.0,POI ESM-2
+poi_esm2_d1160,0.0,POI ESM-2
+poi_esm2_d1159,0.0,POI ESM-2
+poi_esm2_d1157,0.0,POI ESM-2
+poi_esm2_d1155,0.0,POI ESM-2
+poi_esm2_d1154,0.0,POI ESM-2
+poi_esm2_d1144,0.0,POI ESM-2
+poi_esm2_d1152,0.0,POI ESM-2
+poi_esm2_d1151,0.0,POI ESM-2
+poi_esm2_d1150,0.0,POI ESM-2
+poi_esm2_d1149,0.0,POI ESM-2
+poi_esm2_d1148,0.0,POI ESM-2
+poi_esm2_d1147,0.0,POI ESM-2
+poi_esm2_d1146,0.0,POI ESM-2
+poi_esm2_d1145,0.0,POI ESM-2
+poi_esm2_d1153,0.0,POI ESM-2
+poi_esm2_d1108,0.0,POI ESM-2
+poi_esm2_d1107,0.0,POI ESM-2
+poi_esm2_d1106,0.0,POI ESM-2
+poi_esm2_d1105,0.0,POI ESM-2
+poi_esm2_d1104,0.0,POI ESM-2
+poi_esm2_d1103,0.0,POI ESM-2
+poi_esm2_d1102,0.0,POI ESM-2
+poi_esm2_d1101,0.0,POI ESM-2
+poi_esm2_d1127,0.0,POI ESM-2
+poi_esm2_d1099,0.0,POI ESM-2
+poi_esm2_d1098,0.0,POI ESM-2
+poi_esm2_d1097,0.0,POI ESM-2
+poi_esm2_d1096,0.0,POI ESM-2
+poi_esm2_d1095,0.0,POI ESM-2
+poi_esm2_d1094,0.0,POI ESM-2
+poi_esm2_d1093,0.0,POI ESM-2
+poi_esm2_d1092,0.0,POI ESM-2
+poi_esm2_d1100,0.0,POI ESM-2
+poi_esm2_d1126,0.0,POI ESM-2
+poi_esm2_d1125,0.0,POI ESM-2
+poi_esm2_d1124,0.0,POI ESM-2
+poi_esm2_d1123,0.0,POI ESM-2
+poi_esm2_d1122,0.0,POI ESM-2
+poi_esm2_d1121,0.0,POI ESM-2
+poi_esm2_d1120,0.0,POI ESM-2
+poi_esm2_d1119,0.0,POI ESM-2
+poi_esm2_d1109,0.0,POI ESM-2
+poi_esm2_d1117,0.0,POI ESM-2
+poi_esm2_d1116,0.0,POI ESM-2
+poi_esm2_d1115,0.0,POI ESM-2
+poi_esm2_d1114,0.0,POI ESM-2
+poi_esm2_d1113,0.0,POI ESM-2
+poi_esm2_d1112,0.0,POI ESM-2
+poi_esm2_d1111,0.0,POI ESM-2
+poi_esm2_d1110,0.0,POI ESM-2
+poi_esm2_d1118,0.0,POI ESM-2
+poi_esm2_d1223,0.0,POI ESM-2
+poi_esm2_d1222,0.0,POI ESM-2
+poi_esm2_d1220,0.0,POI ESM-2
+poi_esm2_d1219,0.0,POI ESM-2
+poi_esm2_d1218,0.0,POI ESM-2
+poi_esm2_d1217,0.0,POI ESM-2
+poi_esm2_d1216,0.0,POI ESM-2
+poi_esm2_d1215,0.0,POI ESM-2
+poi_esm2_d1164,0.0,POI ESM-2
+poi_esm2_d1213,0.0,POI ESM-2
+poi_esm2_d1212,0.0,POI ESM-2
+poi_esm2_d1211,0.0,POI ESM-2
+poi_esm2_d1209,0.0,POI ESM-2
+poi_esm2_d1208,0.0,POI ESM-2
+poi_esm2_d1207,0.0,POI ESM-2
+poi_esm2_d1206,0.0,POI ESM-2
+poi_esm2_d1205,0.0,POI ESM-2
+poi_esm2_d1214,0.0,POI ESM-2
+poi_esm2_d1243,0.0,POI ESM-2
+poi_esm2_d1242,0.0,POI ESM-2
+poi_esm2_d1241,0.0,POI ESM-2
+poi_esm2_d1240,0.0,POI ESM-2
+poi_esm2_d1239,0.0,POI ESM-2
+poi_esm2_d1238,0.0,POI ESM-2
+poi_esm2_d1237,0.0,POI ESM-2
+poi_esm2_d1236,0.0,POI ESM-2
+poi_esm2_d1224,0.0,POI ESM-2
+poi_esm2_d1234,0.0,POI ESM-2
+poi_esm2_d1232,0.0,POI ESM-2
+poi_esm2_d1231,0.0,POI ESM-2
+poi_esm2_d1230,0.0,POI ESM-2
+poi_esm2_d1229,0.0,POI ESM-2
+poi_esm2_d1227,0.0,POI ESM-2
+poi_esm2_d1226,0.0,POI ESM-2
+poi_esm2_d1225,0.0,POI ESM-2
+poi_esm2_d1235,0.0,POI ESM-2
+poi_esm2_d1185,0.0,POI ESM-2
+poi_esm2_d1184,0.0,POI ESM-2
+poi_esm2_d1183,0.0,POI ESM-2
+poi_esm2_d1181,0.0,POI ESM-2
+poi_esm2_d1180,0.0,POI ESM-2
+poi_esm2_d1179,0.0,POI ESM-2
+poi_esm2_d1176,0.0,POI ESM-2
+poi_esm2_d1175,0.0,POI ESM-2
+poi_esm2_d1204,0.0,POI ESM-2
+poi_esm2_d1172,0.0,POI ESM-2
+poi_esm2_d1171,0.0,POI ESM-2
+poi_esm2_d1170,0.0,POI ESM-2
+poi_esm2_d1169,0.0,POI ESM-2
+poi_esm2_d1168,0.0,POI ESM-2
+poi_esm2_d1167,0.0,POI ESM-2
+poi_esm2_d1166,0.0,POI ESM-2
+poi_esm2_d1165,0.0,POI ESM-2
+poi_esm2_d1174,0.0,POI ESM-2
+poi_esm2_d1203,0.0,POI ESM-2
+poi_esm2_d1202,0.0,POI ESM-2
+poi_esm2_d1201,0.0,POI ESM-2
+poi_esm2_d1200,0.0,POI ESM-2
+poi_esm2_d1199,0.0,POI ESM-2
+poi_esm2_d1198,0.0,POI ESM-2
+poi_esm2_d1197,0.0,POI ESM-2
+poi_esm2_d1196,0.0,POI ESM-2
+poi_esm2_d1186,0.0,POI ESM-2
+poi_esm2_d1194,0.0,POI ESM-2
+poi_esm2_d1193,0.0,POI ESM-2
+poi_esm2_d1192,0.0,POI ESM-2
+poi_esm2_d1191,0.0,POI ESM-2
+poi_esm2_d1190,0.0,POI ESM-2
+poi_esm2_d1189,0.0,POI ESM-2
+poi_esm2_d1188,0.0,POI ESM-2
+poi_esm2_d1187,0.0,POI ESM-2
+poi_esm2_d1195,0.0,POI ESM-2
+poi_esm2_d993,0.0,POI ESM-2
+poi_esm2_d992,0.0,POI ESM-2
+poi_esm2_d991,0.0,POI ESM-2
+poi_esm2_d990,0.0,POI ESM-2
+poi_esm2_d989,0.0,POI ESM-2
+poi_esm2_d988,0.0,POI ESM-2
+poi_esm2_d987,0.0,POI ESM-2
+poi_esm2_d1091,0.0,POI ESM-2
+poi_esm2_d985,0.0,POI ESM-2
+poi_esm2_d984,0.0,POI ESM-2
+poi_esm2_d982,0.0,POI ESM-2
+poi_esm2_d981,0.0,POI ESM-2
+poi_esm2_d980,0.0,POI ESM-2
+poi_esm2_d979,0.0,POI ESM-2
+poi_esm2_d978,0.0,POI ESM-2
+poi_esm2_d977,0.0,POI ESM-2
+poi_esm2_d986,0.0,POI ESM-2
+poi_esm2_d1014,0.0,POI ESM-2
+poi_esm2_d1013,0.0,POI ESM-2
+poi_esm2_d1012,0.0,POI ESM-2
+poi_esm2_d1011,0.0,POI ESM-2
+poi_esm2_d1010,0.0,POI ESM-2
+poi_esm2_d1008,0.0,POI ESM-2
+poi_esm2_d1007,0.0,POI ESM-2
+poi_esm2_d1006,0.0,POI ESM-2
+poi_esm2_d995,0.0,POI ESM-2
+poi_esm2_d1004,0.0,POI ESM-2
+poi_esm2_d1003,0.0,POI ESM-2
+poi_esm2_d1002,0.0,POI ESM-2
+poi_esm2_d1001,0.0,POI ESM-2
+poi_esm2_d1000,0.0,POI ESM-2
+poi_esm2_d999,0.0,POI ESM-2
+poi_esm2_d998,0.0,POI ESM-2
+poi_esm2_d996,0.0,POI ESM-2
+poi_esm2_d1005,0.0,POI ESM-2
+poi_esm2_d955,0.0,POI ESM-2
+poi_esm2_d954,0.0,POI ESM-2
+poi_esm2_d953,0.0,POI ESM-2
+poi_esm2_d952,0.0,POI ESM-2
+poi_esm2_d950,0.0,POI ESM-2
+poi_esm2_d949,0.0,POI ESM-2
+poi_esm2_d948,0.0,POI ESM-2
+poi_esm2_d947,0.0,POI ESM-2
+poi_esm2_d976,0.0,POI ESM-2
+poi_esm2_d945,0.0,POI ESM-2
+poi_esm2_d944,0.0,POI ESM-2
+poi_esm2_d943,0.0,POI ESM-2
+poi_esm2_d942,0.0,POI ESM-2
+poi_esm2_d941,0.0,POI ESM-2
+poi_esm2_d940,0.0,POI ESM-2
+poi_esm2_d939,0.0,POI ESM-2
+poi_esm2_d938,0.0,POI ESM-2
+poi_esm2_d946,0.0,POI ESM-2
+poi_esm2_d975,0.0,POI ESM-2
+poi_esm2_d974,0.0,POI ESM-2
+poi_esm2_d973,0.0,POI ESM-2
+poi_esm2_d972,0.0,POI ESM-2
+poi_esm2_d971,0.0,POI ESM-2
+poi_esm2_d969,0.0,POI ESM-2
+poi_esm2_d968,0.0,POI ESM-2
+poi_esm2_d967,0.0,POI ESM-2
+poi_esm2_d956,0.0,POI ESM-2
+poi_esm2_d965,0.0,POI ESM-2
+poi_esm2_d964,0.0,POI ESM-2
+poi_esm2_d963,0.0,POI ESM-2
+poi_esm2_d962,0.0,POI ESM-2
+poi_esm2_d961,0.0,POI ESM-2
+poi_esm2_d960,0.0,POI ESM-2
+poi_esm2_d959,0.0,POI ESM-2
+poi_esm2_d957,0.0,POI ESM-2
+poi_esm2_d966,0.0,POI ESM-2
+poi_esm2_d1071,0.0,POI ESM-2
+poi_esm2_d1070,0.0,POI ESM-2
+poi_esm2_d1069,0.0,POI ESM-2
+poi_esm2_d1068,0.0,POI ESM-2
+poi_esm2_d1067,0.0,POI ESM-2
+poi_esm2_d1066,0.0,POI ESM-2
+poi_esm2_d1065,0.0,POI ESM-2
+poi_esm2_d1064,0.0,POI ESM-2
+poi_esm2_d1015,0.0,POI ESM-2
+poi_esm2_d1061,0.0,POI ESM-2
+poi_esm2_d1060,0.0,POI ESM-2
+poi_esm2_d1059,0.0,POI ESM-2
+poi_esm2_d1058,0.0,POI ESM-2
+poi_esm2_d1057,0.0,POI ESM-2
+poi_esm2_d1056,0.0,POI ESM-2
+poi_esm2_d1055,0.0,POI ESM-2
+poi_esm2_d1054,0.0,POI ESM-2
+poi_esm2_d1062,0.0,POI ESM-2
+poi_esm2_d1090,0.0,POI ESM-2
+poi_esm2_d1089,0.0,POI ESM-2
+poi_esm2_d1088,0.0,POI ESM-2
+poi_esm2_d1087,0.0,POI ESM-2
+poi_esm2_d1086,0.0,POI ESM-2
+poi_esm2_d1085,0.0,POI ESM-2
+poi_esm2_d1084,0.0,POI ESM-2
+poi_esm2_d1083,0.0,POI ESM-2
+poi_esm2_d1072,0.0,POI ESM-2
+poi_esm2_d1081,0.0,POI ESM-2
+poi_esm2_d1080,0.0,POI ESM-2
+poi_esm2_d1079,0.0,POI ESM-2
+poi_esm2_d1078,0.0,POI ESM-2
+poi_esm2_d1077,0.0,POI ESM-2
+poi_esm2_d1076,0.0,POI ESM-2
+poi_esm2_d1075,0.0,POI ESM-2
+poi_esm2_d1074,0.0,POI ESM-2
+poi_esm2_d1082,0.0,POI ESM-2
+poi_esm2_d1032,0.0,POI ESM-2
+poi_esm2_d1031,0.0,POI ESM-2
+poi_esm2_d1030,0.0,POI ESM-2
+poi_esm2_d1029,0.0,POI ESM-2
+poi_esm2_d1028,0.0,POI ESM-2
+poi_esm2_d1027,0.0,POI ESM-2
+poi_esm2_d1026,0.0,POI ESM-2
+poi_esm2_d1025,0.0,POI ESM-2
+poi_esm2_d1052,0.0,POI ESM-2
+poi_esm2_d1023,0.0,POI ESM-2
+poi_esm2_d1022,0.0,POI ESM-2
+poi_esm2_d1021,0.0,POI ESM-2
+poi_esm2_d1020,0.0,POI ESM-2
+poi_esm2_d1019,0.0,POI ESM-2
+poi_esm2_d1018,0.0,POI ESM-2
+poi_esm2_d1017,0.0,POI ESM-2
+poi_esm2_d1016,0.0,POI ESM-2
+poi_esm2_d1024,0.0,POI ESM-2
+poi_esm2_d1051,0.0,POI ESM-2
+poi_esm2_d1050,0.0,POI ESM-2
+poi_esm2_d1049,0.0,POI ESM-2
+poi_esm2_d1048,0.0,POI ESM-2
+poi_esm2_d1047,0.0,POI ESM-2
+poi_esm2_d1046,0.0,POI ESM-2
+poi_esm2_d1045,0.0,POI ESM-2
+poi_esm2_d1044,0.0,POI ESM-2
+poi_esm2_d1033,0.0,POI ESM-2
+poi_esm2_d1042,0.0,POI ESM-2
+poi_esm2_d1041,0.0,POI ESM-2
+poi_esm2_d1040,0.0,POI ESM-2
+poi_esm2_d1039,0.0,POI ESM-2
+poi_esm2_d1038,0.0,POI ESM-2
+poi_esm2_d1036,0.0,POI ESM-2
+poi_esm2_d1035,0.0,POI ESM-2
+poi_esm2_d1034,0.0,POI ESM-2
+poi_esm2_d1043,0.0,POI ESM-2
+poi_esm2_d217,0.0,POI ESM-2
+poi_esm2_d216,0.0,POI ESM-2
+poi_esm2_d215,0.0,POI ESM-2
+poi_esm2_d214,0.0,POI ESM-2
+poi_esm2_d213,0.0,POI ESM-2
+poi_esm2_d212,0.0,POI ESM-2
+poi_esm2_d211,0.0,POI ESM-2
+poi_esm2_d619,0.0,POI ESM-2
+poi_esm2_d208,0.0,POI ESM-2
+poi_esm2_d207,0.0,POI ESM-2
+poi_esm2_d206,0.0,POI ESM-2
+poi_esm2_d205,0.0,POI ESM-2
+poi_esm2_d204,0.0,POI ESM-2
+poi_esm2_d203,0.0,POI ESM-2
+poi_esm2_d202,0.0,POI ESM-2
+poi_esm2_d201,0.0,POI ESM-2
+poi_esm2_d209,0.0,POI ESM-2
+poi_esm2_d236,0.0,POI ESM-2
+poi_esm2_d235,0.0,POI ESM-2
+poi_esm2_d234,0.0,POI ESM-2
+poi_esm2_d233,0.0,POI ESM-2
+poi_esm2_d232,0.0,POI ESM-2
+poi_esm2_d231,0.0,POI ESM-2
+poi_esm2_d230,0.0,POI ESM-2
+poi_esm2_d229,0.0,POI ESM-2
+poi_esm2_d218,0.0,POI ESM-2
+poi_esm2_d227,0.0,POI ESM-2
+poi_esm2_d226,0.0,POI ESM-2
+poi_esm2_d224,0.0,POI ESM-2
+poi_esm2_d223,0.0,POI ESM-2
+poi_esm2_d222,0.0,POI ESM-2
+poi_esm2_d221,0.0,POI ESM-2
+poi_esm2_d220,0.0,POI ESM-2
+poi_esm2_d219,0.0,POI ESM-2
+poi_esm2_d228,0.0,POI ESM-2
+poi_esm2_d178,0.0,POI ESM-2
+poi_esm2_d177,0.0,POI ESM-2
+poi_esm2_d176,0.0,POI ESM-2
+poi_esm2_d175,0.0,POI ESM-2
+poi_esm2_d174,0.0,POI ESM-2
+poi_esm2_d173,0.0,POI ESM-2
+poi_esm2_d172,0.0,POI ESM-2
+poi_esm2_d171,0.0,POI ESM-2
+poi_esm2_d200,0.0,POI ESM-2
+poi_esm2_d169,0.0,POI ESM-2
+poi_esm2_d168,0.0,POI ESM-2
+poi_esm2_d166,0.0,POI ESM-2
+poi_esm2_d165,0.0,POI ESM-2
+poi_esm2_d163,0.0,POI ESM-2
+poi_esm2_d162,0.0,POI ESM-2
+poi_esm2_d161,0.0,POI ESM-2
+poi_esm2_d160,0.0,POI ESM-2
+poi_esm2_d170,0.0,POI ESM-2
+poi_esm2_d199,0.0,POI ESM-2
+poi_esm2_d198,0.0,POI ESM-2
+poi_esm2_d197,0.0,POI ESM-2
+poi_esm2_d196,0.0,POI ESM-2
+poi_esm2_d195,0.0,POI ESM-2
+poi_esm2_d194,0.0,POI ESM-2
+poi_esm2_d193,0.0,POI ESM-2
+poi_esm2_d192,0.0,POI ESM-2
+poi_esm2_d179,0.0,POI ESM-2
+poi_esm2_d187,0.0,POI ESM-2
+poi_esm2_d186,0.0,POI ESM-2
+poi_esm2_d185,0.0,POI ESM-2
+poi_esm2_d184,0.0,POI ESM-2
+poi_esm2_d183,0.0,POI ESM-2
+poi_esm2_d182,0.0,POI ESM-2
+poi_esm2_d181,0.0,POI ESM-2
+poi_esm2_d180,0.0,POI ESM-2
+poi_esm2_d189,0.0,POI ESM-2
+poi_esm2_d295,0.0,POI ESM-2
+poi_esm2_d293,0.0,POI ESM-2
+poi_esm2_d292,0.0,POI ESM-2
+poi_esm2_d291,0.0,POI ESM-2
+poi_esm2_d290,0.0,POI ESM-2
+poi_esm2_d289,0.0,POI ESM-2
+poi_esm2_d288,0.0,POI ESM-2
+poi_esm2_d287,0.0,POI ESM-2
+poi_esm2_d237,0.0,POI ESM-2
+poi_esm2_d285,0.0,POI ESM-2
+poi_esm2_d283,0.0,POI ESM-2
+poi_esm2_d282,0.0,POI ESM-2
+poi_esm2_d281,0.0,POI ESM-2
+poi_esm2_d280,0.0,POI ESM-2
+poi_esm2_d279,0.0,POI ESM-2
+poi_esm2_d278,0.0,POI ESM-2
+poi_esm2_d277,0.0,POI ESM-2
+poi_esm2_d286,0.0,POI ESM-2
+poi_esm2_d314,0.0,POI ESM-2
+poi_esm2_d313,0.0,POI ESM-2
+poi_esm2_d312,0.0,POI ESM-2
+poi_esm2_d311,0.0,POI ESM-2
+poi_esm2_d310,0.0,POI ESM-2
+poi_esm2_d309,0.0,POI ESM-2
+poi_esm2_d308,0.0,POI ESM-2
+poi_esm2_d306,0.0,POI ESM-2
+poi_esm2_d296,0.0,POI ESM-2
+poi_esm2_d304,0.0,POI ESM-2
+poi_esm2_d303,0.0,POI ESM-2
+poi_esm2_d302,0.0,POI ESM-2
+poi_esm2_d301,0.0,POI ESM-2
+poi_esm2_d300,0.0,POI ESM-2
+poi_esm2_d299,0.0,POI ESM-2
+poi_esm2_d298,0.0,POI ESM-2
+poi_esm2_d297,0.0,POI ESM-2
+poi_esm2_d305,0.0,POI ESM-2
+poi_esm2_d254,0.0,POI ESM-2
+poi_esm2_d253,0.0,POI ESM-2
+poi_esm2_d252,0.0,POI ESM-2
+poi_esm2_d251,0.0,POI ESM-2
+poi_esm2_d250,0.0,POI ESM-2
+poi_esm2_d249,0.0,POI ESM-2
+poi_esm2_d248,0.0,POI ESM-2
+poi_esm2_d247,0.0,POI ESM-2
+poi_esm2_d276,0.0,POI ESM-2
+poi_esm2_d245,0.0,POI ESM-2
+poi_esm2_d244,0.0,POI ESM-2
+poi_esm2_d243,0.0,POI ESM-2
+poi_esm2_d242,0.0,POI ESM-2
+poi_esm2_d241,0.0,POI ESM-2
+poi_esm2_d240,0.0,POI ESM-2
+poi_esm2_d239,0.0,POI ESM-2
+poi_esm2_d238,0.0,POI ESM-2
+poi_esm2_d246,0.0,POI ESM-2
+poi_esm2_d275,0.0,POI ESM-2
+poi_esm2_d274,0.0,POI ESM-2
+poi_esm2_d273,0.0,POI ESM-2
+poi_esm2_d271,0.0,POI ESM-2
+poi_esm2_d270,0.0,POI ESM-2
+poi_esm2_d269,0.0,POI ESM-2
+poi_esm2_d268,0.0,POI ESM-2
+poi_esm2_d267,0.0,POI ESM-2
+poi_esm2_d255,0.0,POI ESM-2
+poi_esm2_d264,0.0,POI ESM-2
+poi_esm2_d263,0.0,POI ESM-2
+poi_esm2_d262,0.0,POI ESM-2
+poi_esm2_d261,0.0,POI ESM-2
+poi_esm2_d260,0.0,POI ESM-2
+poi_esm2_d259,0.0,POI ESM-2
+poi_esm2_d258,0.0,POI ESM-2
+poi_esm2_d256,0.0,POI ESM-2
+poi_esm2_d266,0.0,POI ESM-2
+poi_esm2_d59,0.0,POI ESM-2
+poi_esm2_d58,0.0,POI ESM-2
+poi_esm2_d56,0.0,POI ESM-2
+poi_esm2_d55,0.0,POI ESM-2
+poi_esm2_d54,0.0,POI ESM-2
+Treatment_Hours,0.0,Treatment hours
+poi_esm2_d52,0.0,POI ESM-2
+poi_esm2_d159,0.0,POI ESM-2
+poi_esm2_d50,0.0,POI ESM-2
+poi_esm2_d48,0.0,POI ESM-2
+poi_esm2_d47,0.0,POI ESM-2
+poi_esm2_d46,0.0,POI ESM-2
+poi_esm2_d45,0.0,POI ESM-2
+poi_esm2_d44,0.0,POI ESM-2
+poi_esm2_d43,0.0,POI ESM-2
+poi_esm2_d42,0.0,POI ESM-2
+poi_esm2_d51,0.0,POI ESM-2
+poi_esm2_d80,0.0,POI ESM-2
+poi_esm2_d79,0.0,POI ESM-2
+poi_esm2_d78,0.0,POI ESM-2
+poi_esm2_d77,0.0,POI ESM-2
+poi_esm2_d76,0.0,POI ESM-2
+poi_esm2_d75,0.0,POI ESM-2
+poi_esm2_d74,0.0,POI ESM-2
+poi_esm2_d73,0.0,POI ESM-2
+poi_esm2_d60,0.0,POI ESM-2
+poi_esm2_d71,0.0,POI ESM-2
+poi_esm2_d70,0.0,POI ESM-2
+poi_esm2_d69,0.0,POI ESM-2
+poi_esm2_d68,0.0,POI ESM-2
+poi_esm2_d67,0.0,POI ESM-2
+poi_esm2_d63,0.0,POI ESM-2
+poi_esm2_d62,0.0,POI ESM-2
+poi_esm2_d61,0.0,POI ESM-2
+poi_esm2_d72,0.0,POI ESM-2
+poi_esm2_d53,0.0,POI ESM-2
+poi_esm2_d21,0.0,POI ESM-2
+poi_esm2_d20,0.0,POI ESM-2
+poi_esm2_d19,0.0,POI ESM-2
+poi_esm2_d18,0.0,POI ESM-2
+poi_esm2_d17,0.0,POI ESM-2
+poi_esm2_d16,0.0,POI ESM-2
+poi_esm2_d15,0.0,POI ESM-2
+poi_esm2_d41,0.0,POI ESM-2
+poi_esm2_d13,0.0,POI ESM-2
+poi_esm2_d12,0.0,POI ESM-2
+poi_esm2_d9,0.0,POI ESM-2
+poi_esm2_d8,0.0,POI ESM-2
+poi_esm2_d7,0.0,POI ESM-2
+poi_esm2_d6,0.0,POI ESM-2
+poi_esm2_d5,0.0,POI ESM-2
+poi_esm2_d4,0.0,POI ESM-2
+poi_esm2_d14,0.0,POI ESM-2
+poi_esm2_d40,0.0,POI ESM-2
+poi_esm2_d39,0.0,POI ESM-2
+poi_esm2_d37,0.0,POI ESM-2
+poi_esm2_d36,0.0,POI ESM-2
+poi_esm2_d35,0.0,POI ESM-2
+poi_esm2_d34,0.0,POI ESM-2
+poi_esm2_d33,0.0,POI ESM-2
+poi_esm2_d32,0.0,POI ESM-2
+poi_esm2_d29,0.0,POI ESM-2
+poi_esm2_d30,0.0,POI ESM-2
+poi_esm2_d2,0.0,POI ESM-2
+poi_esm2_d28,0.0,POI ESM-2
+poi_esm2_d27,0.0,POI ESM-2
+poi_esm2_d26,0.0,POI ESM-2
+poi_esm2_d24,0.0,POI ESM-2
+poi_esm2_d23,0.0,POI ESM-2
+poi_esm2_d22,0.0,POI ESM-2
+poi_esm2_d31,0.0,POI ESM-2
+poi_esm2_d136,0.0,POI ESM-2
+poi_esm2_d135,0.0,POI ESM-2
+poi_esm2_d134,0.0,POI ESM-2
+poi_esm2_d133,0.0,POI ESM-2
+poi_esm2_d132,0.0,POI ESM-2
+poi_esm2_d131,0.0,POI ESM-2
+poi_esm2_d130,0.0,POI ESM-2
+poi_esm2_d129,0.0,POI ESM-2
+poi_esm2_d81,0.0,POI ESM-2
+poi_esm2_d127,0.0,POI ESM-2
+poi_esm2_d126,0.0,POI ESM-2
+poi_esm2_d125,0.0,POI ESM-2
+poi_esm2_d124,0.0,POI ESM-2
+poi_esm2_d123,0.0,POI ESM-2
+poi_esm2_d122,0.0,POI ESM-2
+poi_esm2_d121,0.0,POI ESM-2
+poi_esm2_d120,0.0,POI ESM-2
+poi_esm2_d128,0.0,POI ESM-2
+poi_esm2_d158,0.0,POI ESM-2
+poi_esm2_d157,0.0,POI ESM-2
+poi_esm2_d156,0.0,POI ESM-2
+poi_esm2_d155,0.0,POI ESM-2
+poi_esm2_d153,0.0,POI ESM-2
+poi_esm2_d152,0.0,POI ESM-2
+poi_esm2_d150,0.0,POI ESM-2
+poi_esm2_d149,0.0,POI ESM-2
+poi_esm2_d137,0.0,POI ESM-2
+poi_esm2_d147,0.0,POI ESM-2
+poi_esm2_d146,0.0,POI ESM-2
+poi_esm2_d145,0.0,POI ESM-2
+poi_esm2_d144,0.0,POI ESM-2
+poi_esm2_d143,0.0,POI ESM-2
+poi_esm2_d141,0.0,POI ESM-2
+poi_esm2_d140,0.0,POI ESM-2
+poi_esm2_d138,0.0,POI ESM-2
+poi_esm2_d148,0.0,POI ESM-2
+poi_esm2_d99,0.0,POI ESM-2
+poi_esm2_d98,0.0,POI ESM-2
+poi_esm2_d97,0.0,POI ESM-2
+poi_esm2_d96,0.0,POI ESM-2
+poi_esm2_d95,0.0,POI ESM-2
+poi_esm2_d94,0.0,POI ESM-2
+poi_esm2_d93,0.0,POI ESM-2
+poi_esm2_d92,0.0,POI ESM-2
+poi_esm2_d119,0.0,POI ESM-2
+poi_esm2_d90,0.0,POI ESM-2
+poi_esm2_d89,0.0,POI ESM-2
+poi_esm2_d88,0.0,POI ESM-2
+poi_esm2_d87,0.0,POI ESM-2
+poi_esm2_d86,0.0,POI ESM-2
+poi_esm2_d84,0.0,POI ESM-2
+poi_esm2_d83,0.0,POI ESM-2
+poi_esm2_d82,0.0,POI ESM-2
+poi_esm2_d91,0.0,POI ESM-2
+poi_esm2_d118,0.0,POI ESM-2
+poi_esm2_d117,0.0,POI ESM-2
+poi_esm2_d116,0.0,POI ESM-2
+poi_esm2_d115,0.0,POI ESM-2
+poi_esm2_d114,0.0,POI ESM-2
+poi_esm2_d113,0.0,POI ESM-2
+poi_esm2_d112,0.0,POI ESM-2
+poi_esm2_d111,0.0,POI ESM-2
+poi_esm2_d100,0.0,POI ESM-2
+poi_esm2_d108,0.0,POI ESM-2
+poi_esm2_d107,0.0,POI ESM-2
+poi_esm2_d106,0.0,POI ESM-2
+poi_esm2_d105,0.0,POI ESM-2
+poi_esm2_d104,0.0,POI ESM-2
+poi_esm2_d103,0.0,POI ESM-2
+poi_esm2_d102,0.0,POI ESM-2
+poi_esm2_d101,0.0,POI ESM-2
+poi_esm2_d109,0.0,POI ESM-2
+poi_esm2_d519,0.0,POI ESM-2
+poi_esm2_d518,0.0,POI ESM-2
+poi_esm2_d517,0.0,POI ESM-2
+poi_esm2_d516,0.0,POI ESM-2
+poi_esm2_d515,0.0,POI ESM-2
+poi_esm2_d514,0.0,POI ESM-2
+poi_esm2_d513,0.0,POI ESM-2
+poi_esm2_d315,0.0,POI ESM-2
+poi_esm2_d511,0.0,POI ESM-2
+poi_esm2_d510,0.0,POI ESM-2
+poi_esm2_d509,0.0,POI ESM-2
+poi_esm2_d508,0.0,POI ESM-2
+poi_esm2_d507,0.0,POI ESM-2
+poi_esm2_d506,0.0,POI ESM-2
+poi_esm2_d505,0.0,POI ESM-2
+poi_esm2_d504,0.0,POI ESM-2
+poi_esm2_d512,0.0,POI ESM-2
+poi_esm2_d541,0.0,POI ESM-2
+poi_esm2_d539,0.0,POI ESM-2
+poi_esm2_d538,0.0,POI ESM-2
+poi_esm2_d537,0.0,POI ESM-2
+poi_esm2_d536,0.0,POI ESM-2
+poi_esm2_d535,0.0,POI ESM-2
+poi_esm2_d534,0.0,POI ESM-2
+poi_esm2_d533,0.0,POI ESM-2
+poi_esm2_d521,0.0,POI ESM-2
+poi_esm2_d531,0.0,POI ESM-2
+poi_esm2_d528,0.0,POI ESM-2
+poi_esm2_d527,0.0,POI ESM-2
+poi_esm2_d526,0.0,POI ESM-2
+poi_esm2_d525,0.0,POI ESM-2
+poi_esm2_d524,0.0,POI ESM-2
+poi_esm2_d523,0.0,POI ESM-2
+poi_esm2_d522,0.0,POI ESM-2
+poi_esm2_d532,0.0,POI ESM-2
+poi_esm2_d482,0.0,POI ESM-2
+poi_esm2_d481,0.0,POI ESM-2
+poi_esm2_d480,0.0,POI ESM-2
+poi_esm2_d479,0.0,POI ESM-2
+poi_esm2_d478,0.0,POI ESM-2
+poi_esm2_d477,0.0,POI ESM-2
+poi_esm2_d476,0.0,POI ESM-2
+poi_esm2_d475,0.0,POI ESM-2
+poi_esm2_d503,0.0,POI ESM-2
+poi_esm2_d473,0.0,POI ESM-2
+poi_esm2_d472,0.0,POI ESM-2
+poi_esm2_d471,0.0,POI ESM-2
+poi_esm2_d470,0.0,POI ESM-2
+poi_esm2_d469,0.0,POI ESM-2
+poi_esm2_d468,0.0,POI ESM-2
+poi_esm2_d467,0.0,POI ESM-2
+poi_esm2_d466,0.0,POI ESM-2
+poi_esm2_d474,0.0,POI ESM-2
+poi_esm2_d502,0.0,POI ESM-2
+poi_esm2_d501,0.0,POI ESM-2
+poi_esm2_d500,0.0,POI ESM-2
+poi_esm2_d499,0.0,POI ESM-2
+poi_esm2_d498,0.0,POI ESM-2
+poi_esm2_d496,0.0,POI ESM-2
+poi_esm2_d495,0.0,POI ESM-2
+poi_esm2_d494,0.0,POI ESM-2
+poi_esm2_d483,0.0,POI ESM-2
+poi_esm2_d492,0.0,POI ESM-2
+poi_esm2_d490,0.0,POI ESM-2
+poi_esm2_d489,0.0,POI ESM-2
+poi_esm2_d488,0.0,POI ESM-2
+poi_esm2_d487,0.0,POI ESM-2
+poi_esm2_d486,0.0,POI ESM-2
+poi_esm2_d485,0.0,POI ESM-2
+poi_esm2_d484,0.0,POI ESM-2
+poi_esm2_d493,0.0,POI ESM-2
+poi_esm2_d597,0.0,POI ESM-2
+poi_esm2_d595,0.0,POI ESM-2
+poi_esm2_d594,0.0,POI ESM-2
+poi_esm2_d593,0.0,POI ESM-2
+poi_esm2_d592,0.0,POI ESM-2
+poi_esm2_d591,0.0,POI ESM-2
+poi_esm2_d590,0.0,POI ESM-2
+poi_esm2_d589,0.0,POI ESM-2
+poi_esm2_d542,0.0,POI ESM-2
+poi_esm2_d587,0.0,POI ESM-2
+poi_esm2_d586,0.0,POI ESM-2
+poi_esm2_d585,0.0,POI ESM-2
+poi_esm2_d584,0.0,POI ESM-2
+poi_esm2_d583,0.0,POI ESM-2
+poi_esm2_d582,0.0,POI ESM-2
+poi_esm2_d581,0.0,POI ESM-2
+poi_esm2_d580,0.0,POI ESM-2
+poi_esm2_d588,0.0,POI ESM-2
+poi_esm2_d618,0.0,POI ESM-2
+poi_esm2_d617,0.0,POI ESM-2
+poi_esm2_d616,0.0,POI ESM-2
+poi_esm2_d615,0.0,POI ESM-2
+poi_esm2_d614,0.0,POI ESM-2
+poi_esm2_d612,0.0,POI ESM-2
+poi_esm2_d611,0.0,POI ESM-2
+poi_esm2_d610,0.0,POI ESM-2
+poi_esm2_d598,0.0,POI ESM-2
+poi_esm2_d607,0.0,POI ESM-2
+poi_esm2_d606,0.0,POI ESM-2
+poi_esm2_d605,0.0,POI ESM-2
+poi_esm2_d603,0.0,POI ESM-2
+poi_esm2_d602,0.0,POI ESM-2
+poi_esm2_d601,0.0,POI ESM-2
+poi_esm2_d600,0.0,POI ESM-2
+poi_esm2_d599,0.0,POI ESM-2
+poi_esm2_d608,0.0,POI ESM-2
+poi_esm2_d559,0.0,POI ESM-2
+poi_esm2_d558,0.0,POI ESM-2
+poi_esm2_d557,0.0,POI ESM-2
+poi_esm2_d556,0.0,POI ESM-2
+poi_esm2_d555,0.0,POI ESM-2
+poi_esm2_d554,0.0,POI ESM-2
+poi_esm2_d553,0.0,POI ESM-2
+poi_esm2_d552,0.0,POI ESM-2
+poi_esm2_d579,0.0,POI ESM-2
+poi_esm2_d550,0.0,POI ESM-2
+poi_esm2_d549,0.0,POI ESM-2
+poi_esm2_d548,0.0,POI ESM-2
+poi_esm2_d547,0.0,POI ESM-2
+poi_esm2_d546,0.0,POI ESM-2
+poi_esm2_d545,0.0,POI ESM-2
+poi_esm2_d544,0.0,POI ESM-2
+poi_esm2_d543,0.0,POI ESM-2
+poi_esm2_d551,0.0,POI ESM-2
+poi_esm2_d578,0.0,POI ESM-2
+poi_esm2_d577,0.0,POI ESM-2
+poi_esm2_d576,0.0,POI ESM-2
+poi_esm2_d574,0.0,POI ESM-2
+poi_esm2_d573,0.0,POI ESM-2
+poi_esm2_d572,0.0,POI ESM-2
+poi_esm2_d571,0.0,POI ESM-2
+poi_esm2_d570,0.0,POI ESM-2
+poi_esm2_d560,0.0,POI ESM-2
+poi_esm2_d568,0.0,POI ESM-2
+poi_esm2_d567,0.0,POI ESM-2
+poi_esm2_d566,0.0,POI ESM-2
+poi_esm2_d565,0.0,POI ESM-2
+poi_esm2_d564,0.0,POI ESM-2
+poi_esm2_d563,0.0,POI ESM-2
+poi_esm2_d562,0.0,POI ESM-2
+poi_esm2_d561,0.0,POI ESM-2
+poi_esm2_d569,0.0,POI ESM-2
+poi_esm2_d370,0.0,POI ESM-2
+poi_esm2_d369,0.0,POI ESM-2
+poi_esm2_d368,0.0,POI ESM-2
+poi_esm2_d367,0.0,POI ESM-2
+poi_esm2_d366,0.0,POI ESM-2
+poi_esm2_d365,0.0,POI ESM-2
+poi_esm2_d364,0.0,POI ESM-2
+poi_esm2_d465,0.0,POI ESM-2
+poi_esm2_d362,0.0,POI ESM-2
+poi_esm2_d361,0.0,POI ESM-2
+poi_esm2_d360,0.0,POI ESM-2
+poi_esm2_d358,0.0,POI ESM-2
+poi_esm2_d357,0.0,POI ESM-2
+poi_esm2_d356,0.0,POI ESM-2
+poi_esm2_d355,0.0,POI ESM-2
+poi_esm2_d354,0.0,POI ESM-2
+poi_esm2_d363,0.0,POI ESM-2
+poi_esm2_d388,0.0,POI ESM-2
+poi_esm2_d387,0.0,POI ESM-2
+poi_esm2_d386,0.0,POI ESM-2
+poi_esm2_d385,0.0,POI ESM-2
+poi_esm2_d384,0.0,POI ESM-2
+poi_esm2_d383,0.0,POI ESM-2
+poi_esm2_d382,0.0,POI ESM-2
+poi_esm2_d381,0.0,POI ESM-2
+poi_esm2_d371,0.0,POI ESM-2
+poi_esm2_d379,0.0,POI ESM-2
+poi_esm2_d378,0.0,POI ESM-2
+poi_esm2_d377,0.0,POI ESM-2
+poi_esm2_d376,0.0,POI ESM-2
+poi_esm2_d375,0.0,POI ESM-2
+poi_esm2_d374,0.0,POI ESM-2
+poi_esm2_d373,0.0,POI ESM-2
+poi_esm2_d372,0.0,POI ESM-2
+poi_esm2_d380,0.0,POI ESM-2
+poi_esm2_d332,0.0,POI ESM-2
+poi_esm2_d331,0.0,POI ESM-2
+poi_esm2_d330,0.0,POI ESM-2
+poi_esm2_d329,0.0,POI ESM-2
+poi_esm2_d328,0.0,POI ESM-2
+poi_esm2_d327,0.0,POI ESM-2
+poi_esm2_d326,0.0,POI ESM-2
+poi_esm2_d325,0.0,POI ESM-2
+poi_esm2_d352,0.0,POI ESM-2
+poi_esm2_d323,0.0,POI ESM-2
+poi_esm2_d322,0.0,POI ESM-2
+poi_esm2_d321,0.0,POI ESM-2
+poi_esm2_d320,0.0,POI ESM-2
+poi_esm2_d319,0.0,POI ESM-2
+poi_esm2_d318,0.0,POI ESM-2
+poi_esm2_d317,0.0,POI ESM-2
+poi_esm2_d316,0.0,POI ESM-2
+poi_esm2_d324,0.0,POI ESM-2
+poi_esm2_d351,0.0,POI ESM-2
+poi_esm2_d349,0.0,POI ESM-2
+poi_esm2_d348,0.0,POI ESM-2
+poi_esm2_d347,0.0,POI ESM-2
+poi_esm2_d346,0.0,POI ESM-2
+poi_esm2_d345,0.0,POI ESM-2
+poi_esm2_d344,0.0,POI ESM-2
+poi_esm2_d343,0.0,POI ESM-2
+poi_esm2_d333,0.0,POI ESM-2
+poi_esm2_d341,0.0,POI ESM-2
+poi_esm2_d340,0.0,POI ESM-2
+poi_esm2_d339,0.0,POI ESM-2
+poi_esm2_d338,0.0,POI ESM-2
+poi_esm2_d337,0.0,POI ESM-2
+poi_esm2_d336,0.0,POI ESM-2
+poi_esm2_d335,0.0,POI ESM-2
+poi_esm2_d334,0.0,POI ESM-2
+poi_esm2_d342,0.0,POI ESM-2
+poi_esm2_d446,0.0,POI ESM-2
+poi_esm2_d445,0.0,POI ESM-2
+poi_esm2_d443,0.0,POI ESM-2
+poi_esm2_d442,0.0,POI ESM-2
+poi_esm2_d441,0.0,POI ESM-2
+poi_esm2_d440,0.0,POI ESM-2
+poi_esm2_d439,0.0,POI ESM-2
+poi_esm2_d438,0.0,POI ESM-2
+poi_esm2_d391,0.0,POI ESM-2
+poi_esm2_d436,0.0,POI ESM-2
+poi_esm2_d435,0.0,POI ESM-2
+poi_esm2_d434,0.0,POI ESM-2
+poi_esm2_d433,0.0,POI ESM-2
+poi_esm2_d432,0.0,POI ESM-2
+poi_esm2_d431,0.0,POI ESM-2
+poi_esm2_d430,0.0,POI ESM-2
+poi_esm2_d429,0.0,POI ESM-2
+poi_esm2_d437,0.0,POI ESM-2
+poi_esm2_d464,0.0,POI ESM-2
+poi_esm2_d463,0.0,POI ESM-2
+poi_esm2_d462,0.0,POI ESM-2
+poi_esm2_d461,0.0,POI ESM-2
+poi_esm2_d460,0.0,POI ESM-2
+poi_esm2_d459,0.0,POI ESM-2
+poi_esm2_d458,0.0,POI ESM-2
+poi_esm2_d457,0.0,POI ESM-2
+poi_esm2_d447,0.0,POI ESM-2
+poi_esm2_d455,0.0,POI ESM-2
+poi_esm2_d454,0.0,POI ESM-2
+poi_esm2_d453,0.0,POI ESM-2
+poi_esm2_d452,0.0,POI ESM-2
+poi_esm2_d451,0.0,POI ESM-2
+poi_esm2_d450,0.0,POI ESM-2
+poi_esm2_d449,0.0,POI ESM-2
+poi_esm2_d448,0.0,POI ESM-2
+poi_esm2_d456,0.0,POI ESM-2
+poi_esm2_d409,0.0,POI ESM-2
+poi_esm2_d408,0.0,POI ESM-2
+poi_esm2_d407,0.0,POI ESM-2
+poi_esm2_d406,0.0,POI ESM-2
+poi_esm2_d404,0.0,POI ESM-2
+poi_esm2_d403,0.0,POI ESM-2
+poi_esm2_d402,0.0,POI ESM-2
+poi_esm2_d401,0.0,POI ESM-2
+poi_esm2_d428,0.0,POI ESM-2
+poi_esm2_d399,0.0,POI ESM-2
+poi_esm2_d398,0.0,POI ESM-2
+poi_esm2_d397,0.0,POI ESM-2
+poi_esm2_d396,0.0,POI ESM-2
+poi_esm2_d395,0.0,POI ESM-2
+poi_esm2_d394,0.0,POI ESM-2
+poi_esm2_d393,0.0,POI ESM-2
+poi_esm2_d392,0.0,POI ESM-2
+poi_esm2_d400,0.0,POI ESM-2
+poi_esm2_d427,0.0,POI ESM-2
+poi_esm2_d426,0.0,POI ESM-2
+poi_esm2_d425,0.0,POI ESM-2
+poi_esm2_d424,0.0,POI ESM-2
+poi_esm2_d423,0.0,POI ESM-2
+poi_esm2_d422,0.0,POI ESM-2
+poi_esm2_d421,0.0,POI ESM-2
+poi_esm2_d420,0.0,POI ESM-2
+poi_esm2_d410,0.0,POI ESM-2
+poi_esm2_d418,0.0,POI ESM-2
+poi_esm2_d417,0.0,POI ESM-2
+poi_esm2_d416,0.0,POI ESM-2
+poi_esm2_d415,0.0,POI ESM-2
+poi_esm2_d414,0.0,POI ESM-2
+poi_esm2_d413,0.0,POI ESM-2
+poi_esm2_d412,0.0,POI ESM-2
+poi_esm2_d411,0.0,POI ESM-2
+poi_esm2_d419,0.0,POI ESM-2
+e3_esm2_d743,0.0,E3 ESM-2
+e3_esm2_d742,0.0,E3 ESM-2
+e3_esm2_d741,0.0,E3 ESM-2
+e3_esm2_d740,0.0,E3 ESM-2
+e3_esm2_d739,0.0,E3 ESM-2
+e3_esm2_d738,0.0,E3 ESM-2
+e3_esm2_d737,0.0,E3 ESM-2
+poi_esm2_d1244,0.0,POI ESM-2
+e3_esm2_d735,0.0,E3 ESM-2
+e3_esm2_d734,0.0,E3 ESM-2
+e3_esm2_d733,0.0,E3 ESM-2
+e3_esm2_d732,0.0,E3 ESM-2
+e3_esm2_d731,0.0,E3 ESM-2
+e3_esm2_d730,0.0,E3 ESM-2
+e3_esm2_d729,0.0,E3 ESM-2
+e3_esm2_d728,0.0,E3 ESM-2
+e3_esm2_d736,0.0,E3 ESM-2
+e3_esm2_d762,0.0,E3 ESM-2
+e3_esm2_d761,0.0,E3 ESM-2
+e3_esm2_d760,0.0,E3 ESM-2
+e3_esm2_d759,0.0,E3 ESM-2
+e3_esm2_d758,0.0,E3 ESM-2
+e3_esm2_d757,0.0,E3 ESM-2
+e3_esm2_d756,0.0,E3 ESM-2
+e3_esm2_d755,0.0,E3 ESM-2
+e3_esm2_d744,0.0,E3 ESM-2
+e3_esm2_d753,0.0,E3 ESM-2
+e3_esm2_d752,0.0,E3 ESM-2
+e3_esm2_d750,0.0,E3 ESM-2
+e3_esm2_d749,0.0,E3 ESM-2
+e3_esm2_d748,0.0,E3 ESM-2
+e3_esm2_d747,0.0,E3 ESM-2
+e3_esm2_d746,0.0,E3 ESM-2
+e3_esm2_d745,0.0,E3 ESM-2
+e3_esm2_d754,0.0,E3 ESM-2
+e3_esm2_d707,0.0,E3 ESM-2
+e3_esm2_d706,0.0,E3 ESM-2
+e3_esm2_d705,0.0,E3 ESM-2
+e3_esm2_d704,0.0,E3 ESM-2
+e3_esm2_d703,0.0,E3 ESM-2
+e3_esm2_d702,0.0,E3 ESM-2
+e3_esm2_d701,0.0,E3 ESM-2
+e3_esm2_d700,0.0,E3 ESM-2
+e3_esm2_d727,0.0,E3 ESM-2
+e3_esm2_d698,0.0,E3 ESM-2
+e3_esm2_d697,0.0,E3 ESM-2
+e3_esm2_d696,0.0,E3 ESM-2
+e3_esm2_d695,0.0,E3 ESM-2
+e3_esm2_d694,0.0,E3 ESM-2
+e3_esm2_d693,0.0,E3 ESM-2
+e3_esm2_d692,0.0,E3 ESM-2
+e3_esm2_d691,0.0,E3 ESM-2
+e3_esm2_d699,0.0,E3 ESM-2
+e3_esm2_d726,0.0,E3 ESM-2
+e3_esm2_d725,0.0,E3 ESM-2
+e3_esm2_d724,0.0,E3 ESM-2
+e3_esm2_d723,0.0,E3 ESM-2
+e3_esm2_d722,0.0,E3 ESM-2
+e3_esm2_d721,0.0,E3 ESM-2
+e3_esm2_d720,0.0,E3 ESM-2
+e3_esm2_d719,0.0,E3 ESM-2
+e3_esm2_d708,0.0,E3 ESM-2
+e3_esm2_d717,0.0,E3 ESM-2
+e3_esm2_d716,0.0,E3 ESM-2
+e3_esm2_d715,0.0,E3 ESM-2
+e3_esm2_d713,0.0,E3 ESM-2
+e3_esm2_d712,0.0,E3 ESM-2
+e3_esm2_d711,0.0,E3 ESM-2
+e3_esm2_d710,0.0,E3 ESM-2
+e3_esm2_d709,0.0,E3 ESM-2
+e3_esm2_d718,0.0,E3 ESM-2
+e3_esm2_d817,0.0,E3 ESM-2
+e3_esm2_d816,0.0,E3 ESM-2
+e3_esm2_d815,0.0,E3 ESM-2
+e3_esm2_d814,0.0,E3 ESM-2
+e3_esm2_d813,0.0,E3 ESM-2
+e3_esm2_d812,0.0,E3 ESM-2
+e3_esm2_d811,0.0,E3 ESM-2
+e3_esm2_d810,0.0,E3 ESM-2
+e3_esm2_d763,0.0,E3 ESM-2
+e3_esm2_d808,0.0,E3 ESM-2
+e3_esm2_d807,0.0,E3 ESM-2
+e3_esm2_d806,0.0,E3 ESM-2
+e3_esm2_d805,0.0,E3 ESM-2
+e3_esm2_d804,0.0,E3 ESM-2
+e3_esm2_d803,0.0,E3 ESM-2
+e3_esm2_d802,0.0,E3 ESM-2
+e3_esm2_d801,0.0,E3 ESM-2
+e3_esm2_d809,0.0,E3 ESM-2
+e3_esm2_d835,0.0,E3 ESM-2
+e3_esm2_d834,0.0,E3 ESM-2
+e3_esm2_d833,0.0,E3 ESM-2
+e3_esm2_d832,0.0,E3 ESM-2
+e3_esm2_d831,0.0,E3 ESM-2
+e3_esm2_d830,0.0,E3 ESM-2
+e3_esm2_d829,0.0,E3 ESM-2
+e3_esm2_d828,0.0,E3 ESM-2
+e3_esm2_d818,0.0,E3 ESM-2
+e3_esm2_d826,0.0,E3 ESM-2
+e3_esm2_d825,0.0,E3 ESM-2
+e3_esm2_d824,0.0,E3 ESM-2
+e3_esm2_d823,0.0,E3 ESM-2
+e3_esm2_d822,0.0,E3 ESM-2
+e3_esm2_d821,0.0,E3 ESM-2
+e3_esm2_d820,0.0,E3 ESM-2
+e3_esm2_d819,0.0,E3 ESM-2
+e3_esm2_d827,0.0,E3 ESM-2
+e3_esm2_d780,0.0,E3 ESM-2
+e3_esm2_d779,0.0,E3 ESM-2
+e3_esm2_d778,0.0,E3 ESM-2
+e3_esm2_d777,0.0,E3 ESM-2
+e3_esm2_d776,0.0,E3 ESM-2
+e3_esm2_d775,0.0,E3 ESM-2
+e3_esm2_d774,0.0,E3 ESM-2
+e3_esm2_d773,0.0,E3 ESM-2
+e3_esm2_d800,0.0,E3 ESM-2
+e3_esm2_d771,0.0,E3 ESM-2
+e3_esm2_d770,0.0,E3 ESM-2
+e3_esm2_d769,0.0,E3 ESM-2
+e3_esm2_d768,0.0,E3 ESM-2
+e3_esm2_d767,0.0,E3 ESM-2
+e3_esm2_d766,0.0,E3 ESM-2
+e3_esm2_d765,0.0,E3 ESM-2
+e3_esm2_d764,0.0,E3 ESM-2
+e3_esm2_d772,0.0,E3 ESM-2
+e3_esm2_d799,0.0,E3 ESM-2
+e3_esm2_d798,0.0,E3 ESM-2
+e3_esm2_d797,0.0,E3 ESM-2
+e3_esm2_d796,0.0,E3 ESM-2
+e3_esm2_d795,0.0,E3 ESM-2
+e3_esm2_d794,0.0,E3 ESM-2
+e3_esm2_d793,0.0,E3 ESM-2
+e3_esm2_d792,0.0,E3 ESM-2
+e3_esm2_d781,0.0,E3 ESM-2
+e3_esm2_d790,0.0,E3 ESM-2
+e3_esm2_d789,0.0,E3 ESM-2
+e3_esm2_d788,0.0,E3 ESM-2
+e3_esm2_d787,0.0,E3 ESM-2
+e3_esm2_d786,0.0,E3 ESM-2
+e3_esm2_d784,0.0,E3 ESM-2
+e3_esm2_d783,0.0,E3 ESM-2
+e3_esm2_d782,0.0,E3 ESM-2
+e3_esm2_d791,0.0,E3 ESM-2
+e3_esm2_d598,0.0,E3 ESM-2
+e3_esm2_d597,0.0,E3 ESM-2
+e3_esm2_d596,0.0,E3 ESM-2
+e3_esm2_d595,0.0,E3 ESM-2
+e3_esm2_d594,0.0,E3 ESM-2
+e3_esm2_d593,0.0,E3 ESM-2
+e3_esm2_d592,0.0,E3 ESM-2
+e3_esm2_d690,0.0,E3 ESM-2
+e3_esm2_d590,0.0,E3 ESM-2
+e3_esm2_d589,0.0,E3 ESM-2
+e3_esm2_d588,0.0,E3 ESM-2
+e3_esm2_d587,0.0,E3 ESM-2
+e3_esm2_d586,0.0,E3 ESM-2
+e3_esm2_d585,0.0,E3 ESM-2
+e3_esm2_d584,0.0,E3 ESM-2
+e3_esm2_d583,0.0,E3 ESM-2
+e3_esm2_d591,0.0,E3 ESM-2
+e3_esm2_d616,0.0,E3 ESM-2
+e3_esm2_d615,0.0,E3 ESM-2
+e3_esm2_d614,0.0,E3 ESM-2
+e3_esm2_d613,0.0,E3 ESM-2
+e3_esm2_d612,0.0,E3 ESM-2
+e3_esm2_d611,0.0,E3 ESM-2
+e3_esm2_d610,0.0,E3 ESM-2
+e3_esm2_d609,0.0,E3 ESM-2
+e3_esm2_d599,0.0,E3 ESM-2
+e3_esm2_d607,0.0,E3 ESM-2
+e3_esm2_d606,0.0,E3 ESM-2
+e3_esm2_d605,0.0,E3 ESM-2
+e3_esm2_d604,0.0,E3 ESM-2
+e3_esm2_d603,0.0,E3 ESM-2
+e3_esm2_d602,0.0,E3 ESM-2
+e3_esm2_d601,0.0,E3 ESM-2
+e3_esm2_d600,0.0,E3 ESM-2
+e3_esm2_d608,0.0,E3 ESM-2
+e3_esm2_d563,0.0,E3 ESM-2
+e3_esm2_d562,0.0,E3 ESM-2
+e3_esm2_d561,0.0,E3 ESM-2
+e3_esm2_d560,0.0,E3 ESM-2
+e3_esm2_d559,0.0,E3 ESM-2
+e3_esm2_d558,0.0,E3 ESM-2
+e3_esm2_d557,0.0,E3 ESM-2
+e3_esm2_d556,0.0,E3 ESM-2
+e3_esm2_d582,0.0,E3 ESM-2
+e3_esm2_d554,0.0,E3 ESM-2
+e3_esm2_d553,0.0,E3 ESM-2
+e3_esm2_d552,0.0,E3 ESM-2
+e3_esm2_d551,0.0,E3 ESM-2
+e3_esm2_d550,0.0,E3 ESM-2
+e3_esm2_d549,0.0,E3 ESM-2
+e3_esm2_d548,0.0,E3 ESM-2
+e3_esm2_d547,0.0,E3 ESM-2
+e3_esm2_d555,0.0,E3 ESM-2
+e3_esm2_d581,0.0,E3 ESM-2
+e3_esm2_d580,0.0,E3 ESM-2
+e3_esm2_d579,0.0,E3 ESM-2
+e3_esm2_d578,0.0,E3 ESM-2
+e3_esm2_d577,0.0,E3 ESM-2
+e3_esm2_d576,0.0,E3 ESM-2
+e3_esm2_d575,0.0,E3 ESM-2
+e3_esm2_d574,0.0,E3 ESM-2
+e3_esm2_d564,0.0,E3 ESM-2
+e3_esm2_d572,0.0,E3 ESM-2
+e3_esm2_d571,0.0,E3 ESM-2
+e3_esm2_d570,0.0,E3 ESM-2
+e3_esm2_d569,0.0,E3 ESM-2
+e3_esm2_d568,0.0,E3 ESM-2
+e3_esm2_d567,0.0,E3 ESM-2
+e3_esm2_d566,0.0,E3 ESM-2
+e3_esm2_d565,0.0,E3 ESM-2
+e3_esm2_d573,0.0,E3 ESM-2
+e3_esm2_d671,0.0,E3 ESM-2
+e3_esm2_d670,0.0,E3 ESM-2
+e3_esm2_d669,0.0,E3 ESM-2
+e3_esm2_d668,0.0,E3 ESM-2
+e3_esm2_d667,0.0,E3 ESM-2
+e3_esm2_d666,0.0,E3 ESM-2
+e3_esm2_d665,0.0,E3 ESM-2
+e3_esm2_d664,0.0,E3 ESM-2
+e3_esm2_d617,0.0,E3 ESM-2
+e3_esm2_d662,0.0,E3 ESM-2
+e3_esm2_d661,0.0,E3 ESM-2
+e3_esm2_d660,0.0,E3 ESM-2
+e3_esm2_d659,0.0,E3 ESM-2
+e3_esm2_d658,0.0,E3 ESM-2
+e3_esm2_d657,0.0,E3 ESM-2
+e3_esm2_d656,0.0,E3 ESM-2
+e3_esm2_d655,0.0,E3 ESM-2
+e3_esm2_d663,0.0,E3 ESM-2
+e3_esm2_d689,0.0,E3 ESM-2
+e3_esm2_d688,0.0,E3 ESM-2
+e3_esm2_d687,0.0,E3 ESM-2
+e3_esm2_d686,0.0,E3 ESM-2
+e3_esm2_d685,0.0,E3 ESM-2
+e3_esm2_d684,0.0,E3 ESM-2
+e3_esm2_d683,0.0,E3 ESM-2
+e3_esm2_d682,0.0,E3 ESM-2
+e3_esm2_d672,0.0,E3 ESM-2
+e3_esm2_d680,0.0,E3 ESM-2
+e3_esm2_d679,0.0,E3 ESM-2
+e3_esm2_d678,0.0,E3 ESM-2
+e3_esm2_d677,0.0,E3 ESM-2
+e3_esm2_d676,0.0,E3 ESM-2
+e3_esm2_d675,0.0,E3 ESM-2
+e3_esm2_d674,0.0,E3 ESM-2
+e3_esm2_d673,0.0,E3 ESM-2
+e3_esm2_d681,0.0,E3 ESM-2
+e3_esm2_d634,0.0,E3 ESM-2
+e3_esm2_d633,0.0,E3 ESM-2
+e3_esm2_d632,0.0,E3 ESM-2
+e3_esm2_d631,0.0,E3 ESM-2
+e3_esm2_d630,0.0,E3 ESM-2
+e3_esm2_d629,0.0,E3 ESM-2
+e3_esm2_d628,0.0,E3 ESM-2
+e3_esm2_d627,0.0,E3 ESM-2
+e3_esm2_d654,0.0,E3 ESM-2
+e3_esm2_d625,0.0,E3 ESM-2
+e3_esm2_d624,0.0,E3 ESM-2
+e3_esm2_d623,0.0,E3 ESM-2
+e3_esm2_d622,0.0,E3 ESM-2
+e3_esm2_d621,0.0,E3 ESM-2
+e3_esm2_d620,0.0,E3 ESM-2
+e3_esm2_d619,0.0,E3 ESM-2
+e3_esm2_d618,0.0,E3 ESM-2
+e3_esm2_d626,0.0,E3 ESM-2
+e3_esm2_d653,0.0,E3 ESM-2
+e3_esm2_d651,0.0,E3 ESM-2
+e3_esm2_d650,0.0,E3 ESM-2
+e3_esm2_d649,0.0,E3 ESM-2
+e3_esm2_d648,0.0,E3 ESM-2
+e3_esm2_d647,0.0,E3 ESM-2
+e3_esm2_d646,0.0,E3 ESM-2
+e3_esm2_d645,0.0,E3 ESM-2
+e3_esm2_d635,0.0,E3 ESM-2
+e3_esm2_d643,0.0,E3 ESM-2
+e3_esm2_d642,0.0,E3 ESM-2
+e3_esm2_d641,0.0,E3 ESM-2
+e3_esm2_d640,0.0,E3 ESM-2
+e3_esm2_d639,0.0,E3 ESM-2
+e3_esm2_d638,0.0,E3 ESM-2
+e3_esm2_d637,0.0,E3 ESM-2
+e3_esm2_d636,0.0,E3 ESM-2
+e3_esm2_d644,0.0,E3 ESM-2
+e3_esm2_d1033,0.0,E3 ESM-2
+e3_esm2_d1032,0.0,E3 ESM-2
+e3_esm2_d1031,0.0,E3 ESM-2
+e3_esm2_d1030,0.0,E3 ESM-2
+e3_esm2_d1029,0.0,E3 ESM-2
+e3_esm2_d1028,0.0,E3 ESM-2
+e3_esm2_d1027,0.0,E3 ESM-2
+e3_esm2_d836,0.0,E3 ESM-2
+e3_esm2_d1025,0.0,E3 ESM-2
+e3_esm2_d1024,0.0,E3 ESM-2
+e3_esm2_d1023,0.0,E3 ESM-2
+e3_esm2_d1022,0.0,E3 ESM-2
+e3_esm2_d1021,0.0,E3 ESM-2
+e3_esm2_d1020,0.0,E3 ESM-2
+e3_esm2_d1019,0.0,E3 ESM-2
+e3_esm2_d1018,0.0,E3 ESM-2
+e3_esm2_d1026,0.0,E3 ESM-2
+e3_esm2_d1051,0.0,E3 ESM-2
+e3_esm2_d1050,0.0,E3 ESM-2
+e3_esm2_d1049,0.0,E3 ESM-2
+e3_esm2_d1048,0.0,E3 ESM-2
+e3_esm2_d1047,0.0,E3 ESM-2
+e3_esm2_d1046,0.0,E3 ESM-2
+e3_esm2_d1045,0.0,E3 ESM-2
+e3_esm2_d1044,0.0,E3 ESM-2
+e3_esm2_d1034,0.0,E3 ESM-2
+e3_esm2_d1042,0.0,E3 ESM-2
+e3_esm2_d1041,0.0,E3 ESM-2
+e3_esm2_d1040,0.0,E3 ESM-2
+e3_esm2_d1039,0.0,E3 ESM-2
+e3_esm2_d1038,0.0,E3 ESM-2
+e3_esm2_d1037,0.0,E3 ESM-2
+e3_esm2_d1036,0.0,E3 ESM-2
+e3_esm2_d1035,0.0,E3 ESM-2
+e3_esm2_d1043,0.0,E3 ESM-2
+e3_esm2_d998,0.0,E3 ESM-2
+e3_esm2_d996,0.0,E3 ESM-2
+e3_esm2_d995,0.0,E3 ESM-2
+e3_esm2_d994,0.0,E3 ESM-2
+e3_esm2_d993,0.0,E3 ESM-2
+e3_esm2_d992,0.0,E3 ESM-2
+e3_esm2_d991,0.0,E3 ESM-2
+e3_esm2_d990,0.0,E3 ESM-2
+e3_esm2_d1017,0.0,E3 ESM-2
+e3_esm2_d988,0.0,E3 ESM-2
+e3_esm2_d987,0.0,E3 ESM-2
+e3_esm2_d986,0.0,E3 ESM-2
+e3_esm2_d985,0.0,E3 ESM-2
+e3_esm2_d984,0.0,E3 ESM-2
+e3_esm2_d983,0.0,E3 ESM-2
+e3_esm2_d982,0.0,E3 ESM-2
+e3_esm2_d981,0.0,E3 ESM-2
+e3_esm2_d989,0.0,E3 ESM-2
+e3_esm2_d1016,0.0,E3 ESM-2
+e3_esm2_d1015,0.0,E3 ESM-2
+e3_esm2_d1014,0.0,E3 ESM-2
+e3_esm2_d1013,0.0,E3 ESM-2
+e3_esm2_d1012,0.0,E3 ESM-2
+e3_esm2_d1011,0.0,E3 ESM-2
+e3_esm2_d1010,0.0,E3 ESM-2
+e3_esm2_d1009,0.0,E3 ESM-2
+e3_esm2_d999,0.0,E3 ESM-2
+e3_esm2_d1007,0.0,E3 ESM-2
+e3_esm2_d1006,0.0,E3 ESM-2
+e3_esm2_d1005,0.0,E3 ESM-2
+e3_esm2_d1004,0.0,E3 ESM-2
+e3_esm2_d1003,0.0,E3 ESM-2
+e3_esm2_d1002,0.0,E3 ESM-2
+e3_esm2_d1001,0.0,E3 ESM-2
+e3_esm2_d1000,0.0,E3 ESM-2
+e3_esm2_d1008,0.0,E3 ESM-2
+e3_esm2_d1106,0.0,E3 ESM-2
+e3_esm2_d1105,0.0,E3 ESM-2
+e3_esm2_d1104,0.0,E3 ESM-2
+e3_esm2_d1103,0.0,E3 ESM-2
+e3_esm2_d1102,0.0,E3 ESM-2
+e3_esm2_d1101,0.0,E3 ESM-2
+e3_esm2_d1100,0.0,E3 ESM-2
+e3_esm2_d1099,0.0,E3 ESM-2
+e3_esm2_d1052,0.0,E3 ESM-2
+e3_esm2_d1097,0.0,E3 ESM-2
+e3_esm2_d1096,0.0,E3 ESM-2
+e3_esm2_d1095,0.0,E3 ESM-2
+e3_esm2_d1094,0.0,E3 ESM-2
+e3_esm2_d1093,0.0,E3 ESM-2
+e3_esm2_d1092,0.0,E3 ESM-2
+e3_esm2_d1091,0.0,E3 ESM-2
+e3_esm2_d1090,0.0,E3 ESM-2
+e3_esm2_d1098,0.0,E3 ESM-2
+e3_esm2_d1124,0.0,E3 ESM-2
+e3_esm2_d1123,0.0,E3 ESM-2
+e3_esm2_d1122,0.0,E3 ESM-2
+e3_esm2_d1121,0.0,E3 ESM-2
+e3_esm2_d1120,0.0,E3 ESM-2
+e3_esm2_d1119,0.0,E3 ESM-2
+e3_esm2_d1118,0.0,E3 ESM-2
+e3_esm2_d1117,0.0,E3 ESM-2
+e3_esm2_d1107,0.0,E3 ESM-2
+e3_esm2_d1115,0.0,E3 ESM-2
+e3_esm2_d1114,0.0,E3 ESM-2
+e3_esm2_d1113,0.0,E3 ESM-2
+e3_esm2_d1112,0.0,E3 ESM-2
+e3_esm2_d1111,0.0,E3 ESM-2
+e3_esm2_d1110,0.0,E3 ESM-2
+e3_esm2_d1109,0.0,E3 ESM-2
+e3_esm2_d1108,0.0,E3 ESM-2
+e3_esm2_d1116,0.0,E3 ESM-2
+e3_esm2_d1070,0.0,E3 ESM-2
+e3_esm2_d1069,0.0,E3 ESM-2
+e3_esm2_d1067,0.0,E3 ESM-2
+poi_esm2_d3,0.0,POI ESM-2
+e3_esm2_d1065,0.0,E3 ESM-2
+e3_esm2_d1064,0.0,E3 ESM-2
+e3_esm2_d1063,0.0,E3 ESM-2
+e3_esm2_d1062,0.0,E3 ESM-2
+e3_esm2_d1089,0.0,E3 ESM-2
+e3_esm2_d1060,0.0,E3 ESM-2
+e3_esm2_d1059,0.0,E3 ESM-2
+e3_esm2_d1058,0.0,E3 ESM-2
+e3_esm2_d1057,0.0,E3 ESM-2
+e3_esm2_d1056,0.0,E3 ESM-2
+e3_esm2_d1055,0.0,E3 ESM-2
+e3_esm2_d1054,0.0,E3 ESM-2
+e3_esm2_d1053,0.0,E3 ESM-2
+e3_esm2_d1061,0.0,E3 ESM-2
+e3_esm2_d1088,0.0,E3 ESM-2
+e3_esm2_d1087,0.0,E3 ESM-2
+e3_esm2_d1086,0.0,E3 ESM-2
+e3_esm2_d1085,0.0,E3 ESM-2
+e3_esm2_d1084,0.0,E3 ESM-2
+e3_esm2_d1083,0.0,E3 ESM-2
+e3_esm2_d1082,0.0,E3 ESM-2
+e3_esm2_d1081,0.0,E3 ESM-2
+e3_esm2_d1071,0.0,E3 ESM-2
+e3_esm2_d1079,0.0,E3 ESM-2
+e3_esm2_d1078,0.0,E3 ESM-2
+e3_esm2_d1077,0.0,E3 ESM-2
+e3_esm2_d1076,0.0,E3 ESM-2
+e3_esm2_d1075,0.0,E3 ESM-2
+e3_esm2_d1074,0.0,E3 ESM-2
+e3_esm2_d1073,0.0,E3 ESM-2
+e3_esm2_d1072,0.0,E3 ESM-2
+e3_esm2_d1080,0.0,E3 ESM-2
+e3_esm2_d889,0.0,E3 ESM-2
+e3_esm2_d888,0.0,E3 ESM-2
+e3_esm2_d887,0.0,E3 ESM-2
+e3_esm2_d886,0.0,E3 ESM-2
+e3_esm2_d885,0.0,E3 ESM-2
+e3_esm2_d884,0.0,E3 ESM-2
+e3_esm2_d883,0.0,E3 ESM-2
+e3_esm2_d980,0.0,E3 ESM-2
+e3_esm2_d881,0.0,E3 ESM-2
+e3_esm2_d880,0.0,E3 ESM-2
+e3_esm2_d879,0.0,E3 ESM-2
+e3_esm2_d878,0.0,E3 ESM-2
+e3_esm2_d877,0.0,E3 ESM-2
+e3_esm2_d875,0.0,E3 ESM-2
+e3_esm2_d874,0.0,E3 ESM-2
+e3_esm2_d873,0.0,E3 ESM-2
+e3_esm2_d882,0.0,E3 ESM-2
+e3_esm2_d907,0.0,E3 ESM-2
+e3_esm2_d906,0.0,E3 ESM-2
+e3_esm2_d905,0.0,E3 ESM-2
+e3_esm2_d904,0.0,E3 ESM-2
+e3_esm2_d903,0.0,E3 ESM-2
+e3_esm2_d902,0.0,E3 ESM-2
+e3_esm2_d901,0.0,E3 ESM-2
+e3_esm2_d900,0.0,E3 ESM-2
+e3_esm2_d890,0.0,E3 ESM-2
+e3_esm2_d898,0.0,E3 ESM-2
+e3_esm2_d897,0.0,E3 ESM-2
+e3_esm2_d896,0.0,E3 ESM-2
+e3_esm2_d895,0.0,E3 ESM-2
+e3_esm2_d894,0.0,E3 ESM-2
+e3_esm2_d893,0.0,E3 ESM-2
+e3_esm2_d892,0.0,E3 ESM-2
+e3_esm2_d891,0.0,E3 ESM-2
+e3_esm2_d899,0.0,E3 ESM-2
+e3_esm2_d853,0.0,E3 ESM-2
+e3_esm2_d852,0.0,E3 ESM-2
+e3_esm2_d851,0.0,E3 ESM-2
+e3_esm2_d850,0.0,E3 ESM-2
+e3_esm2_d849,0.0,E3 ESM-2
+e3_esm2_d848,0.0,E3 ESM-2
+e3_esm2_d847,0.0,E3 ESM-2
+e3_esm2_d846,0.0,E3 ESM-2
+e3_esm2_d872,0.0,E3 ESM-2
+e3_esm2_d844,0.0,E3 ESM-2
+e3_esm2_d843,0.0,E3 ESM-2
+e3_esm2_d842,0.0,E3 ESM-2
+e3_esm2_d841,0.0,E3 ESM-2
+e3_esm2_d840,0.0,E3 ESM-2
+e3_esm2_d839,0.0,E3 ESM-2
+e3_esm2_d838,0.0,E3 ESM-2
+e3_esm2_d837,0.0,E3 ESM-2
+e3_esm2_d845,0.0,E3 ESM-2
+e3_esm2_d871,0.0,E3 ESM-2
+e3_esm2_d870,0.0,E3 ESM-2
+e3_esm2_d869,0.0,E3 ESM-2
+e3_esm2_d868,0.0,E3 ESM-2
+e3_esm2_d867,0.0,E3 ESM-2
+e3_esm2_d866,0.0,E3 ESM-2
+e3_esm2_d865,0.0,E3 ESM-2
+e3_esm2_d864,0.0,E3 ESM-2
+e3_esm2_d854,0.0,E3 ESM-2
+e3_esm2_d862,0.0,E3 ESM-2
+e3_esm2_d861,0.0,E3 ESM-2
+e3_esm2_d860,0.0,E3 ESM-2
+e3_esm2_d859,0.0,E3 ESM-2
+e3_esm2_d858,0.0,E3 ESM-2
+e3_esm2_d857,0.0,E3 ESM-2
+e3_esm2_d856,0.0,E3 ESM-2
+e3_esm2_d855,0.0,E3 ESM-2
+e3_esm2_d863,0.0,E3 ESM-2
+e3_esm2_d961,0.0,E3 ESM-2
+e3_esm2_d960,0.0,E3 ESM-2
+e3_esm2_d959,0.0,E3 ESM-2
+e3_esm2_d958,0.0,E3 ESM-2
+e3_esm2_d957,0.0,E3 ESM-2
+e3_esm2_d956,0.0,E3 ESM-2
+e3_esm2_d955,0.0,E3 ESM-2
+e3_esm2_d954,0.0,E3 ESM-2
+e3_esm2_d908,0.0,E3 ESM-2
+e3_esm2_d952,0.0,E3 ESM-2
+e3_esm2_d951,0.0,E3 ESM-2
+e3_esm2_d950,0.0,E3 ESM-2
+e3_esm2_d949,0.0,E3 ESM-2
+e3_esm2_d948,0.0,E3 ESM-2
+e3_esm2_d947,0.0,E3 ESM-2
+e3_esm2_d946,0.0,E3 ESM-2
+e3_esm2_d945,0.0,E3 ESM-2
+e3_esm2_d953,0.0,E3 ESM-2
+e3_esm2_d979,0.0,E3 ESM-2
+e3_esm2_d978,0.0,E3 ESM-2
+e3_esm2_d977,0.0,E3 ESM-2
+e3_esm2_d976,0.0,E3 ESM-2
+e3_esm2_d975,0.0,E3 ESM-2
+e3_esm2_d974,0.0,E3 ESM-2
+e3_esm2_d973,0.0,E3 ESM-2
+e3_esm2_d972,0.0,E3 ESM-2
+e3_esm2_d962,0.0,E3 ESM-2
+e3_esm2_d970,0.0,E3 ESM-2
+e3_esm2_d969,0.0,E3 ESM-2
+e3_esm2_d968,0.0,E3 ESM-2
+e3_esm2_d967,0.0,E3 ESM-2
+e3_esm2_d966,0.0,E3 ESM-2
+e3_esm2_d965,0.0,E3 ESM-2
+e3_esm2_d964,0.0,E3 ESM-2
+e3_esm2_d963,0.0,E3 ESM-2
+e3_esm2_d971,0.0,E3 ESM-2
+e3_esm2_d925,0.0,E3 ESM-2
+e3_esm2_d924,0.0,E3 ESM-2
+e3_esm2_d923,0.0,E3 ESM-2
+e3_esm2_d922,0.0,E3 ESM-2
+e3_esm2_d921,0.0,E3 ESM-2
+e3_esm2_d920,0.0,E3 ESM-2
+e3_esm2_d919,0.0,E3 ESM-2
+e3_esm2_d918,0.0,E3 ESM-2
+e3_esm2_d944,0.0,E3 ESM-2
+e3_esm2_d916,0.0,E3 ESM-2
+e3_esm2_d915,0.0,E3 ESM-2
+e3_esm2_d914,0.0,E3 ESM-2
+e3_esm2_d913,0.0,E3 ESM-2
+e3_esm2_d912,0.0,E3 ESM-2
+e3_esm2_d911,0.0,E3 ESM-2
+e3_esm2_d910,0.0,E3 ESM-2
+e3_esm2_d909,0.0,E3 ESM-2
+e3_esm2_d917,0.0,E3 ESM-2
+e3_esm2_d943,0.0,E3 ESM-2
+e3_esm2_d942,0.0,E3 ESM-2
+e3_esm2_d941,0.0,E3 ESM-2
+e3_esm2_d940,0.0,E3 ESM-2
+e3_esm2_d939,0.0,E3 ESM-2
+e3_esm2_d938,0.0,E3 ESM-2
+e3_esm2_d937,0.0,E3 ESM-2
+e3_esm2_d936,0.0,E3 ESM-2
+e3_esm2_d926,0.0,E3 ESM-2
+e3_esm2_d934,0.0,E3 ESM-2
+e3_esm2_d933,0.0,E3 ESM-2
+e3_esm2_d932,0.0,E3 ESM-2
+e3_esm2_d931,0.0,E3 ESM-2
+e3_esm2_d930,0.0,E3 ESM-2
+e3_esm2_d929,0.0,E3 ESM-2
+e3_esm2_d928,0.0,E3 ESM-2
+e3_esm2_d927,0.0,E3 ESM-2
+e3_esm2_d935,0.0,E3 ESM-2
+e3_esm2_d164,0.0,E3 ESM-2
+e3_esm2_d162,0.0,E3 ESM-2
+e3_esm2_d161,0.0,E3 ESM-2
+e3_esm2_d160,0.0,E3 ESM-2
+e3_esm2_d159,0.0,E3 ESM-2
+e3_esm2_d158,0.0,E3 ESM-2
+e3_esm2_d157,0.0,E3 ESM-2
+e3_esm2_d546,0.0,E3 ESM-2
+e3_esm2_d155,0.0,E3 ESM-2
+e3_esm2_d154,0.0,E3 ESM-2
+e3_esm2_d153,0.0,E3 ESM-2
+e3_esm2_d152,0.0,E3 ESM-2
+e3_esm2_d151,0.0,E3 ESM-2
+e3_esm2_d150,0.0,E3 ESM-2
+e3_esm2_d149,0.0,E3 ESM-2
+e3_esm2_d148,0.0,E3 ESM-2
+e3_esm2_d156,0.0,E3 ESM-2
+e3_esm2_d182,0.0,E3 ESM-2
+e3_esm2_d181,0.0,E3 ESM-2
+e3_esm2_d180,0.0,E3 ESM-2
+e3_esm2_d179,0.0,E3 ESM-2
+e3_esm2_d178,0.0,E3 ESM-2
+e3_esm2_d177,0.0,E3 ESM-2
+e3_esm2_d176,0.0,E3 ESM-2
+e3_esm2_d175,0.0,E3 ESM-2
+e3_esm2_d165,0.0,E3 ESM-2
+e3_esm2_d173,0.0,E3 ESM-2
+e3_esm2_d172,0.0,E3 ESM-2
+e3_esm2_d171,0.0,E3 ESM-2
+e3_esm2_d170,0.0,E3 ESM-2
+e3_esm2_d169,0.0,E3 ESM-2
+e3_esm2_d168,0.0,E3 ESM-2
+e3_esm2_d167,0.0,E3 ESM-2
+e3_esm2_d166,0.0,E3 ESM-2
+e3_esm2_d174,0.0,E3 ESM-2
+e3_esm2_d128,0.0,E3 ESM-2
+e3_esm2_d127,0.0,E3 ESM-2
+e3_esm2_d126,0.0,E3 ESM-2
+e3_esm2_d125,0.0,E3 ESM-2
+e3_esm2_d124,0.0,E3 ESM-2
+e3_esm2_d123,0.0,E3 ESM-2
+e3_esm2_d122,0.0,E3 ESM-2
+e3_esm2_d121,0.0,E3 ESM-2
+e3_esm2_d147,0.0,E3 ESM-2
+e3_esm2_d119,0.0,E3 ESM-2
+e3_esm2_d118,0.0,E3 ESM-2
+e3_esm2_d117,0.0,E3 ESM-2
+e3_esm2_d116,0.0,E3 ESM-2
+e3_esm2_d115,0.0,E3 ESM-2
+e3_esm2_d113,0.0,E3 ESM-2
+e3_esm2_d112,0.0,E3 ESM-2
+e3_esm2_d111,0.0,E3 ESM-2
+e3_esm2_d120,0.0,E3 ESM-2
+e3_esm2_d146,0.0,E3 ESM-2
+e3_esm2_d145,0.0,E3 ESM-2
+e3_esm2_d144,0.0,E3 ESM-2
+e3_esm2_d143,0.0,E3 ESM-2
+e3_esm2_d142,0.0,E3 ESM-2
+e3_esm2_d141,0.0,E3 ESM-2
+e3_esm2_d140,0.0,E3 ESM-2
+e3_esm2_d139,0.0,E3 ESM-2
+e3_esm2_d129,0.0,E3 ESM-2
+e3_esm2_d137,0.0,E3 ESM-2
+e3_esm2_d136,0.0,E3 ESM-2
+e3_esm2_d135,0.0,E3 ESM-2
+e3_esm2_d134,0.0,E3 ESM-2
+e3_esm2_d133,0.0,E3 ESM-2
+e3_esm2_d132,0.0,E3 ESM-2
+e3_esm2_d131,0.0,E3 ESM-2
+e3_esm2_d130,0.0,E3 ESM-2
+e3_esm2_d138,0.0,E3 ESM-2
+e3_esm2_d237,0.0,E3 ESM-2
+e3_esm2_d236,0.0,E3 ESM-2
+e3_esm2_d235,0.0,E3 ESM-2
+e3_esm2_d234,0.0,E3 ESM-2
+e3_esm2_d233,0.0,E3 ESM-2
+e3_esm2_d232,0.0,E3 ESM-2
+e3_esm2_d231,0.0,E3 ESM-2
+e3_esm2_d230,0.0,E3 ESM-2
+e3_esm2_d184,0.0,E3 ESM-2
+e3_esm2_d228,0.0,E3 ESM-2
+e3_esm2_d227,0.0,E3 ESM-2
+e3_esm2_d226,0.0,E3 ESM-2
+e3_esm2_d225,0.0,E3 ESM-2
+e3_esm2_d224,0.0,E3 ESM-2
+e3_esm2_d223,0.0,E3 ESM-2
+e3_esm2_d222,0.0,E3 ESM-2
+e3_esm2_d221,0.0,E3 ESM-2
+e3_esm2_d229,0.0,E3 ESM-2
+e3_esm2_d255,0.0,E3 ESM-2
+e3_esm2_d254,0.0,E3 ESM-2
+e3_esm2_d253,0.0,E3 ESM-2
+e3_esm2_d252,0.0,E3 ESM-2
+e3_esm2_d251,0.0,E3 ESM-2
+e3_esm2_d250,0.0,E3 ESM-2
+e3_esm2_d249,0.0,E3 ESM-2
+e3_esm2_d248,0.0,E3 ESM-2
+e3_esm2_d238,0.0,E3 ESM-2
+e3_esm2_d246,0.0,E3 ESM-2
+e3_esm2_d245,0.0,E3 ESM-2
+e3_esm2_d244,0.0,E3 ESM-2
+e3_esm2_d243,0.0,E3 ESM-2
+e3_esm2_d242,0.0,E3 ESM-2
+e3_esm2_d241,0.0,E3 ESM-2
+e3_esm2_d240,0.0,E3 ESM-2
+e3_esm2_d239,0.0,E3 ESM-2
+e3_esm2_d247,0.0,E3 ESM-2
+e3_esm2_d201,0.0,E3 ESM-2
+e3_esm2_d200,0.0,E3 ESM-2
+e3_esm2_d199,0.0,E3 ESM-2
+e3_esm2_d198,0.0,E3 ESM-2
+e3_esm2_d197,0.0,E3 ESM-2
+e3_esm2_d196,0.0,E3 ESM-2
+e3_esm2_d195,0.0,E3 ESM-2
+e3_esm2_d194,0.0,E3 ESM-2
+e3_esm2_d220,0.0,E3 ESM-2
+e3_esm2_d192,0.0,E3 ESM-2
+e3_esm2_d191,0.0,E3 ESM-2
+e3_esm2_d190,0.0,E3 ESM-2
+e3_esm2_d189,0.0,E3 ESM-2
+e3_esm2_d188,0.0,E3 ESM-2
+e3_esm2_d187,0.0,E3 ESM-2
+e3_esm2_d186,0.0,E3 ESM-2
+e3_esm2_d185,0.0,E3 ESM-2
+e3_esm2_d193,0.0,E3 ESM-2
+e3_esm2_d219,0.0,E3 ESM-2
+e3_esm2_d218,0.0,E3 ESM-2
+e3_esm2_d217,0.0,E3 ESM-2
+e3_esm2_d216,0.0,E3 ESM-2
+e3_esm2_d215,0.0,E3 ESM-2
+e3_esm2_d214,0.0,E3 ESM-2
+e3_esm2_d213,0.0,E3 ESM-2
+e3_esm2_d212,0.0,E3 ESM-2
+e3_esm2_d202,0.0,E3 ESM-2
+e3_esm2_d210,0.0,E3 ESM-2
+e3_esm2_d209,0.0,E3 ESM-2
+e3_esm2_d208,0.0,E3 ESM-2
+e3_esm2_d207,0.0,E3 ESM-2
+e3_esm2_d206,0.0,E3 ESM-2
+e3_esm2_d205,0.0,E3 ESM-2
+e3_esm2_d204,0.0,E3 ESM-2
+e3_esm2_d203,0.0,E3 ESM-2
+e3_esm2_d211,0.0,E3 ESM-2
+e3_esm2_d18,0.0,E3 ESM-2
+e3_esm2_d17,0.0,E3 ESM-2
+e3_esm2_d16,0.0,E3 ESM-2
+e3_esm2_d15,0.0,E3 ESM-2
+e3_esm2_d14,0.0,E3 ESM-2
+e3_esm2_d13,0.0,E3 ESM-2
+e3_esm2_d12,0.0,E3 ESM-2
+e3_esm2_d110,0.0,E3 ESM-2
+e3_esm2_d10,0.0,E3 ESM-2
+e3_esm2_d9,0.0,E3 ESM-2
+e3_esm2_d8,0.0,E3 ESM-2
+e3_esm2_d7,0.0,E3 ESM-2
+e3_esm2_d6,0.0,E3 ESM-2
+e3_esm2_d5,0.0,E3 ESM-2
+e3_esm2_d4,0.0,E3 ESM-2
+e3_esm2_d3,0.0,E3 ESM-2
+e3_esm2_d11,0.0,E3 ESM-2
+e3_esm2_d36,0.0,E3 ESM-2
+e3_esm2_d35,0.0,E3 ESM-2
+e3_esm2_d34,0.0,E3 ESM-2
+e3_esm2_d33,0.0,E3 ESM-2
+e3_esm2_d32,0.0,E3 ESM-2
+e3_esm2_d31,0.0,E3 ESM-2
+e3_esm2_d30,0.0,E3 ESM-2
+e3_esm2_d29,0.0,E3 ESM-2
+e3_esm2_d19,0.0,E3 ESM-2
+e3_esm2_d27,0.0,E3 ESM-2
+e3_esm2_d26,0.0,E3 ESM-2
+e3_esm2_d25,0.0,E3 ESM-2
+e3_esm2_d24,0.0,E3 ESM-2
+e3_esm2_d23,0.0,E3 ESM-2
+e3_esm2_d22,0.0,E3 ESM-2
+e3_esm2_d21,0.0,E3 ESM-2
+e3_esm2_d20,0.0,E3 ESM-2
+e3_esm2_d28,0.0,E3 ESM-2
+poi_esm2_d1262,0.0,POI ESM-2
+poi_esm2_d1261,0.0,POI ESM-2
+poi_esm2_d1260,0.0,POI ESM-2
+poi_esm2_d1259,0.0,POI ESM-2
+poi_esm2_d1258,0.0,POI ESM-2
+poi_esm2_d1257,0.0,POI ESM-2
+poi_esm2_d1256,0.0,POI ESM-2
+poi_esm2_d1255,0.0,POI ESM-2
+e3_esm2_d2,0.0,E3 ESM-2
+poi_esm2_d1252,0.0,POI ESM-2
+poi_esm2_d1251,0.0,POI ESM-2
+poi_esm2_d1250,0.0,POI ESM-2
+poi_esm2_d1249,0.0,POI ESM-2
+poi_esm2_d1248,0.0,POI ESM-2
+poi_esm2_d1247,0.0,POI ESM-2
+poi_esm2_d1246,0.0,POI ESM-2
+poi_esm2_d1245,0.0,POI ESM-2
+poi_esm2_d1253,0.0,POI ESM-2
+e3_esm2_d1,0.0,E3 ESM-2
+e3_esm2_d0,0.0,E3 ESM-2
+poi_esm2_d1279,0.0,POI ESM-2
+poi_esm2_d1278,0.0,POI ESM-2
+poi_esm2_d1277,0.0,POI ESM-2
+poi_esm2_d1275,0.0,POI ESM-2
+poi_esm2_d1274,0.0,POI ESM-2
+poi_esm2_d1273,0.0,POI ESM-2
+poi_esm2_d1263,0.0,POI ESM-2
+poi_esm2_d1271,0.0,POI ESM-2
+poi_esm2_d1270,0.0,POI ESM-2
+poi_esm2_d1269,0.0,POI ESM-2
+poi_esm2_d1268,0.0,POI ESM-2
+poi_esm2_d1267,0.0,POI ESM-2
+poi_esm2_d1266,0.0,POI ESM-2
+poi_esm2_d1265,0.0,POI ESM-2
+poi_esm2_d1264,0.0,POI ESM-2
+poi_esm2_d1272,0.0,POI ESM-2
+e3_esm2_d90,0.0,E3 ESM-2
+e3_esm2_d89,0.0,E3 ESM-2
+e3_esm2_d88,0.0,E3 ESM-2
+e3_esm2_d87,0.0,E3 ESM-2
+e3_esm2_d86,0.0,E3 ESM-2
+e3_esm2_d85,0.0,E3 ESM-2
+e3_esm2_d84,0.0,E3 ESM-2
+e3_esm2_d83,0.0,E3 ESM-2
+e3_esm2_d37,0.0,E3 ESM-2
+e3_esm2_d81,0.0,E3 ESM-2
+e3_esm2_d80,0.0,E3 ESM-2
+e3_esm2_d79,0.0,E3 ESM-2
+e3_esm2_d78,0.0,E3 ESM-2
+e3_esm2_d77,0.0,E3 ESM-2
+e3_esm2_d76,0.0,E3 ESM-2
+e3_esm2_d75,0.0,E3 ESM-2
+e3_esm2_d74,0.0,E3 ESM-2
+e3_esm2_d82,0.0,E3 ESM-2
+e3_esm2_d109,0.0,E3 ESM-2
+e3_esm2_d108,0.0,E3 ESM-2
+e3_esm2_d107,0.0,E3 ESM-2
+e3_esm2_d106,0.0,E3 ESM-2
+e3_esm2_d105,0.0,E3 ESM-2
+e3_esm2_d104,0.0,E3 ESM-2
+e3_esm2_d103,0.0,E3 ESM-2
+e3_esm2_d102,0.0,E3 ESM-2
+e3_esm2_d91,0.0,E3 ESM-2
+e3_esm2_d100,0.0,E3 ESM-2
+e3_esm2_d99,0.0,E3 ESM-2
+e3_esm2_d97,0.0,E3 ESM-2
+e3_esm2_d96,0.0,E3 ESM-2
+e3_esm2_d95,0.0,E3 ESM-2
+e3_esm2_d94,0.0,E3 ESM-2
+e3_esm2_d93,0.0,E3 ESM-2
+e3_esm2_d92,0.0,E3 ESM-2
+e3_esm2_d101,0.0,E3 ESM-2
+e3_esm2_d54,0.0,E3 ESM-2
+e3_esm2_d53,0.0,E3 ESM-2
+e3_esm2_d52,0.0,E3 ESM-2
+e3_esm2_d51,0.0,E3 ESM-2
+e3_esm2_d50,0.0,E3 ESM-2
+e3_esm2_d49,0.0,E3 ESM-2
+e3_esm2_d48,0.0,E3 ESM-2
+e3_esm2_d47,0.0,E3 ESM-2
+e3_esm2_d73,0.0,E3 ESM-2
+e3_esm2_d45,0.0,E3 ESM-2
+e3_esm2_d44,0.0,E3 ESM-2
+e3_esm2_d43,0.0,E3 ESM-2
+e3_esm2_d42,0.0,E3 ESM-2
+e3_esm2_d41,0.0,E3 ESM-2
+e3_esm2_d40,0.0,E3 ESM-2
+e3_esm2_d39,0.0,E3 ESM-2
+e3_esm2_d38,0.0,E3 ESM-2
+e3_esm2_d46,0.0,E3 ESM-2
+e3_esm2_d72,0.0,E3 ESM-2
+e3_esm2_d71,0.0,E3 ESM-2
+e3_esm2_d70,0.0,E3 ESM-2
+e3_esm2_d69,0.0,E3 ESM-2
+e3_esm2_d68,0.0,E3 ESM-2
+e3_esm2_d67,0.0,E3 ESM-2
+e3_esm2_d66,0.0,E3 ESM-2
+e3_esm2_d65,0.0,E3 ESM-2
+e3_esm2_d55,0.0,E3 ESM-2
+e3_esm2_d63,0.0,E3 ESM-2
+e3_esm2_d62,0.0,E3 ESM-2
+e3_esm2_d61,0.0,E3 ESM-2
+e3_esm2_d60,0.0,E3 ESM-2
+e3_esm2_d59,0.0,E3 ESM-2
+e3_esm2_d58,0.0,E3 ESM-2
+e3_esm2_d57,0.0,E3 ESM-2
+e3_esm2_d56,0.0,E3 ESM-2
+e3_esm2_d64,0.0,E3 ESM-2
+e3_esm2_d455,0.0,E3 ESM-2
+e3_esm2_d454,0.0,E3 ESM-2
+e3_esm2_d453,0.0,E3 ESM-2
+e3_esm2_d452,0.0,E3 ESM-2
+e3_esm2_d451,0.0,E3 ESM-2
+e3_esm2_d450,0.0,E3 ESM-2
+e3_esm2_d449,0.0,E3 ESM-2
+e3_esm2_d256,0.0,E3 ESM-2
+e3_esm2_d447,0.0,E3 ESM-2
+e3_esm2_d446,0.0,E3 ESM-2
+e3_esm2_d445,0.0,E3 ESM-2
+e3_esm2_d444,0.0,E3 ESM-2
+e3_esm2_d443,0.0,E3 ESM-2
+e3_esm2_d442,0.0,E3 ESM-2
+e3_esm2_d441,0.0,E3 ESM-2
+e3_esm2_d440,0.0,E3 ESM-2
+e3_esm2_d448,0.0,E3 ESM-2
+e3_esm2_d473,0.0,E3 ESM-2
+e3_esm2_d472,0.0,E3 ESM-2
+e3_esm2_d471,0.0,E3 ESM-2
+e3_esm2_d470,0.0,E3 ESM-2
+e3_esm2_d469,0.0,E3 ESM-2
+e3_esm2_d468,0.0,E3 ESM-2
+e3_esm2_d467,0.0,E3 ESM-2
+e3_esm2_d466,0.0,E3 ESM-2
+e3_esm2_d456,0.0,E3 ESM-2
+e3_esm2_d464,0.0,E3 ESM-2
+e3_esm2_d463,0.0,E3 ESM-2
+e3_esm2_d462,0.0,E3 ESM-2
+e3_esm2_d461,0.0,E3 ESM-2
+e3_esm2_d460,0.0,E3 ESM-2
+e3_esm2_d459,0.0,E3 ESM-2
+e3_esm2_d458,0.0,E3 ESM-2
+e3_esm2_d457,0.0,E3 ESM-2
+e3_esm2_d465,0.0,E3 ESM-2
+e3_esm2_d420,0.0,E3 ESM-2
+e3_esm2_d419,0.0,E3 ESM-2
+e3_esm2_d418,0.0,E3 ESM-2
+e3_esm2_d416,0.0,E3 ESM-2
+e3_esm2_d415,0.0,E3 ESM-2
+e3_esm2_d414,0.0,E3 ESM-2
+e3_esm2_d413,0.0,E3 ESM-2
+e3_esm2_d412,0.0,E3 ESM-2
+e3_esm2_d439,0.0,E3 ESM-2
+e3_esm2_d410,0.0,E3 ESM-2
+e3_esm2_d409,0.0,E3 ESM-2
+e3_esm2_d408,0.0,E3 ESM-2
+e3_esm2_d407,0.0,E3 ESM-2
+e3_esm2_d406,0.0,E3 ESM-2
+e3_esm2_d405,0.0,E3 ESM-2
+e3_esm2_d404,0.0,E3 ESM-2
+e3_esm2_d403,0.0,E3 ESM-2
+e3_esm2_d411,0.0,E3 ESM-2
+e3_esm2_d438,0.0,E3 ESM-2
+e3_esm2_d437,0.0,E3 ESM-2
+e3_esm2_d436,0.0,E3 ESM-2
+e3_esm2_d435,0.0,E3 ESM-2
+e3_esm2_d434,0.0,E3 ESM-2
+e3_esm2_d433,0.0,E3 ESM-2
+e3_esm2_d432,0.0,E3 ESM-2
+e3_esm2_d431,0.0,E3 ESM-2
+e3_esm2_d421,0.0,E3 ESM-2
+e3_esm2_d429,0.0,E3 ESM-2
+e3_esm2_d428,0.0,E3 ESM-2
+e3_esm2_d427,0.0,E3 ESM-2
+e3_esm2_d426,0.0,E3 ESM-2
+e3_esm2_d425,0.0,E3 ESM-2
+e3_esm2_d424,0.0,E3 ESM-2
+e3_esm2_d423,0.0,E3 ESM-2
+e3_esm2_d422,0.0,E3 ESM-2
+e3_esm2_d430,0.0,E3 ESM-2
+e3_esm2_d527,0.0,E3 ESM-2
+e3_esm2_d526,0.0,E3 ESM-2
+e3_esm2_d525,0.0,E3 ESM-2
+e3_esm2_d524,0.0,E3 ESM-2
+e3_esm2_d523,0.0,E3 ESM-2
+e3_esm2_d522,0.0,E3 ESM-2
+e3_esm2_d521,0.0,E3 ESM-2
+e3_esm2_d520,0.0,E3 ESM-2
+e3_esm2_d474,0.0,E3 ESM-2
+e3_esm2_d518,0.0,E3 ESM-2
+e3_esm2_d517,0.0,E3 ESM-2
+e3_esm2_d516,0.0,E3 ESM-2
+e3_esm2_d515,0.0,E3 ESM-2
+e3_esm2_d514,0.0,E3 ESM-2
+e3_esm2_d513,0.0,E3 ESM-2
+e3_esm2_d512,0.0,E3 ESM-2
+e3_esm2_d511,0.0,E3 ESM-2
+e3_esm2_d519,0.0,E3 ESM-2
+e3_esm2_d545,0.0,E3 ESM-2
+e3_esm2_d544,0.0,E3 ESM-2
+e3_esm2_d543,0.0,E3 ESM-2
+e3_esm2_d542,0.0,E3 ESM-2
+e3_esm2_d541,0.0,E3 ESM-2
+e3_esm2_d540,0.0,E3 ESM-2
+e3_esm2_d539,0.0,E3 ESM-2
+e3_esm2_d538,0.0,E3 ESM-2
+e3_esm2_d528,0.0,E3 ESM-2
+e3_esm2_d536,0.0,E3 ESM-2
+e3_esm2_d535,0.0,E3 ESM-2
+e3_esm2_d534,0.0,E3 ESM-2
+e3_esm2_d533,0.0,E3 ESM-2
+e3_esm2_d532,0.0,E3 ESM-2
+e3_esm2_d531,0.0,E3 ESM-2
+e3_esm2_d530,0.0,E3 ESM-2
+e3_esm2_d529,0.0,E3 ESM-2
+e3_esm2_d537,0.0,E3 ESM-2
+e3_esm2_d491,0.0,E3 ESM-2
+e3_esm2_d490,0.0,E3 ESM-2
+e3_esm2_d489,0.0,E3 ESM-2
+e3_esm2_d488,0.0,E3 ESM-2
+e3_esm2_d487,0.0,E3 ESM-2
+e3_esm2_d486,0.0,E3 ESM-2
+e3_esm2_d485,0.0,E3 ESM-2
+e3_esm2_d484,0.0,E3 ESM-2
+e3_esm2_d510,0.0,E3 ESM-2
+e3_esm2_d482,0.0,E3 ESM-2
+e3_esm2_d481,0.0,E3 ESM-2
+e3_esm2_d480,0.0,E3 ESM-2
+e3_esm2_d479,0.0,E3 ESM-2
+e3_esm2_d478,0.0,E3 ESM-2
+e3_esm2_d477,0.0,E3 ESM-2
+e3_esm2_d476,0.0,E3 ESM-2
+e3_esm2_d475,0.0,E3 ESM-2
+e3_esm2_d483,0.0,E3 ESM-2
+e3_esm2_d509,0.0,E3 ESM-2
+e3_esm2_d508,0.0,E3 ESM-2
+e3_esm2_d507,0.0,E3 ESM-2
+e3_esm2_d506,0.0,E3 ESM-2
+e3_esm2_d505,0.0,E3 ESM-2
+e3_esm2_d504,0.0,E3 ESM-2
+e3_esm2_d503,0.0,E3 ESM-2
+e3_esm2_d502,0.0,E3 ESM-2
+e3_esm2_d492,0.0,E3 ESM-2
+e3_esm2_d500,0.0,E3 ESM-2
+e3_esm2_d499,0.0,E3 ESM-2
+e3_esm2_d498,0.0,E3 ESM-2
+e3_esm2_d497,0.0,E3 ESM-2
+e3_esm2_d496,0.0,E3 ESM-2
+e3_esm2_d495,0.0,E3 ESM-2
+e3_esm2_d494,0.0,E3 ESM-2
+e3_esm2_d493,0.0,E3 ESM-2
+e3_esm2_d501,0.0,E3 ESM-2
+e3_esm2_d311,0.0,E3 ESM-2
+e3_esm2_d310,0.0,E3 ESM-2
+e3_esm2_d309,0.0,E3 ESM-2
+e3_esm2_d308,0.0,E3 ESM-2
+e3_esm2_d307,0.0,E3 ESM-2
+e3_esm2_d306,0.0,E3 ESM-2
+e3_esm2_d305,0.0,E3 ESM-2
+e3_esm2_d304,0.0,E3 ESM-2
+e3_esm2_d402,0.0,E3 ESM-2
+e3_esm2_d302,0.0,E3 ESM-2
+e3_esm2_d301,0.0,E3 ESM-2
+e3_esm2_d299,0.0,E3 ESM-2
+e3_esm2_d298,0.0,E3 ESM-2
+e3_esm2_d296,0.0,E3 ESM-2
+e3_esm2_d295,0.0,E3 ESM-2
+e3_esm2_d294,0.0,E3 ESM-2
+e3_esm2_d293,0.0,E3 ESM-2
+e3_esm2_d303,0.0,E3 ESM-2
+e3_esm2_d329,0.0,E3 ESM-2
+e3_esm2_d328,0.0,E3 ESM-2
+e3_esm2_d327,0.0,E3 ESM-2
+e3_esm2_d326,0.0,E3 ESM-2
+e3_esm2_d325,0.0,E3 ESM-2
+e3_esm2_d324,0.0,E3 ESM-2
+e3_esm2_d323,0.0,E3 ESM-2
+e3_esm2_d322,0.0,E3 ESM-2
+e3_esm2_d312,0.0,E3 ESM-2
+e3_esm2_d320,0.0,E3 ESM-2
+e3_esm2_d319,0.0,E3 ESM-2
+e3_esm2_d318,0.0,E3 ESM-2
+e3_esm2_d317,0.0,E3 ESM-2
+e3_esm2_d316,0.0,E3 ESM-2
+e3_esm2_d315,0.0,E3 ESM-2
+e3_esm2_d314,0.0,E3 ESM-2
+e3_esm2_d313,0.0,E3 ESM-2
+e3_esm2_d321,0.0,E3 ESM-2
+e3_esm2_d273,0.0,E3 ESM-2
+e3_esm2_d272,0.0,E3 ESM-2
+e3_esm2_d271,0.0,E3 ESM-2
+e3_esm2_d270,0.0,E3 ESM-2
+e3_esm2_d269,0.0,E3 ESM-2
+e3_esm2_d268,0.0,E3 ESM-2
+e3_esm2_d267,0.0,E3 ESM-2
+e3_esm2_d266,0.0,E3 ESM-2
+e3_esm2_d292,0.0,E3 ESM-2
+e3_esm2_d264,0.0,E3 ESM-2
+e3_esm2_d263,0.0,E3 ESM-2
+e3_esm2_d262,0.0,E3 ESM-2
+e3_esm2_d261,0.0,E3 ESM-2
+e3_esm2_d260,0.0,E3 ESM-2
+e3_esm2_d259,0.0,E3 ESM-2
+e3_esm2_d258,0.0,E3 ESM-2
+e3_esm2_d257,0.0,E3 ESM-2
+e3_esm2_d265,0.0,E3 ESM-2
+e3_esm2_d291,0.0,E3 ESM-2
+e3_esm2_d290,0.0,E3 ESM-2
+e3_esm2_d289,0.0,E3 ESM-2
+e3_esm2_d288,0.0,E3 ESM-2
+e3_esm2_d287,0.0,E3 ESM-2
+e3_esm2_d286,0.0,E3 ESM-2
+e3_esm2_d285,0.0,E3 ESM-2
+e3_esm2_d284,0.0,E3 ESM-2
+e3_esm2_d274,0.0,E3 ESM-2
+e3_esm2_d282,0.0,E3 ESM-2
+e3_esm2_d281,0.0,E3 ESM-2
+e3_esm2_d280,0.0,E3 ESM-2
+e3_esm2_d279,0.0,E3 ESM-2
+e3_esm2_d278,0.0,E3 ESM-2
+e3_esm2_d277,0.0,E3 ESM-2
+e3_esm2_d276,0.0,E3 ESM-2
+e3_esm2_d275,0.0,E3 ESM-2
+e3_esm2_d283,0.0,E3 ESM-2
+e3_esm2_d383,0.0,E3 ESM-2
+e3_esm2_d382,0.0,E3 ESM-2
+e3_esm2_d381,0.0,E3 ESM-2
+e3_esm2_d380,0.0,E3 ESM-2
+e3_esm2_d379,0.0,E3 ESM-2
+e3_esm2_d378,0.0,E3 ESM-2
+e3_esm2_d377,0.0,E3 ESM-2
+e3_esm2_d376,0.0,E3 ESM-2
+e3_esm2_d330,0.0,E3 ESM-2
+e3_esm2_d374,0.0,E3 ESM-2
+e3_esm2_d373,0.0,E3 ESM-2
+e3_esm2_d372,0.0,E3 ESM-2
+e3_esm2_d371,0.0,E3 ESM-2
+e3_esm2_d370,0.0,E3 ESM-2
+e3_esm2_d369,0.0,E3 ESM-2
+e3_esm2_d368,0.0,E3 ESM-2
+e3_esm2_d367,0.0,E3 ESM-2
+e3_esm2_d375,0.0,E3 ESM-2
+e3_esm2_d401,0.0,E3 ESM-2
+e3_esm2_d400,0.0,E3 ESM-2
+e3_esm2_d399,0.0,E3 ESM-2
+e3_esm2_d398,0.0,E3 ESM-2
+e3_esm2_d397,0.0,E3 ESM-2
+e3_esm2_d396,0.0,E3 ESM-2
+e3_esm2_d395,0.0,E3 ESM-2
+e3_esm2_d394,0.0,E3 ESM-2
+e3_esm2_d384,0.0,E3 ESM-2
+e3_esm2_d392,0.0,E3 ESM-2
+e3_esm2_d391,0.0,E3 ESM-2
+e3_esm2_d390,0.0,E3 ESM-2
+e3_esm2_d389,0.0,E3 ESM-2
+e3_esm2_d388,0.0,E3 ESM-2
+e3_esm2_d387,0.0,E3 ESM-2
+e3_esm2_d386,0.0,E3 ESM-2
+e3_esm2_d385,0.0,E3 ESM-2
+e3_esm2_d393,0.0,E3 ESM-2
+e3_esm2_d347,0.0,E3 ESM-2
+e3_esm2_d346,0.0,E3 ESM-2
+e3_esm2_d345,0.0,E3 ESM-2
+e3_esm2_d344,0.0,E3 ESM-2
+e3_esm2_d343,0.0,E3 ESM-2
+e3_esm2_d342,0.0,E3 ESM-2
+e3_esm2_d341,0.0,E3 ESM-2
+e3_esm2_d340,0.0,E3 ESM-2
+e3_esm2_d366,0.0,E3 ESM-2
+e3_esm2_d338,0.0,E3 ESM-2
+e3_esm2_d337,0.0,E3 ESM-2
+e3_esm2_d336,0.0,E3 ESM-2
+e3_esm2_d335,0.0,E3 ESM-2
+e3_esm2_d334,0.0,E3 ESM-2
+e3_esm2_d333,0.0,E3 ESM-2
+e3_esm2_d332,0.0,E3 ESM-2
+e3_esm2_d331,0.0,E3 ESM-2
+e3_esm2_d339,0.0,E3 ESM-2
+e3_esm2_d365,0.0,E3 ESM-2
+e3_esm2_d364,0.0,E3 ESM-2
+e3_esm2_d363,0.0,E3 ESM-2
+e3_esm2_d362,0.0,E3 ESM-2
+e3_esm2_d361,0.0,E3 ESM-2
+e3_esm2_d360,0.0,E3 ESM-2
+e3_esm2_d359,0.0,E3 ESM-2
+e3_esm2_d358,0.0,E3 ESM-2
+e3_esm2_d348,0.0,E3 ESM-2
+e3_esm2_d356,0.0,E3 ESM-2
+e3_esm2_d355,0.0,E3 ESM-2
+e3_esm2_d354,0.0,E3 ESM-2
+e3_esm2_d353,0.0,E3 ESM-2
+e3_esm2_d352,0.0,E3 ESM-2
+e3_esm2_d351,0.0,E3 ESM-2
+e3_esm2_d350,0.0,E3 ESM-2
+e3_esm2_d349,0.0,E3 ESM-2
+e3_esm2_d357,0.0,E3 ESM-2
